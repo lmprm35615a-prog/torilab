@@ -1,0 +1,2802 @@
+{
+  "schema": 1,
+  "revision": 3,
+  "questions": [
+    {
+      "id": "v8k018",
+      "category": "分布・渡り",
+      "level": 1,
+      "prompt": "[春|はる]に[日本|にほん]へ[来|き]て、[日本|にほん]で[子育|こそだ]てする[鳥|とり]の[呼|よ]び[方|かた]は？",
+      "options": [
+        {
+          "label": "[冬鳥|ふゆどり]",
+          "explanation": "おもに[冬|ふゆ]を[日本|にほん]で[過|す]ごす。"
+        },
+        {
+          "label": "[留鳥|りゅうちょう]",
+          "explanation": "ふだん[長距離|ちょうきょり]の[季節移動|きせついどう]をしない。"
+        },
+        {
+          "label": "[旅鳥|たびどり]",
+          "explanation": "[日本|にほん]を[移動|いどう]の[中継地|ちゅうけいち]として[使|つか]う。"
+        },
+        {
+          "label": "[夏鳥|なつどり]",
+          "explanation": "おもに[春|はる]から[夏|なつ]に[日本|にほん]で[繁殖|はんしょく]する。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "サントリー「[渡|わた]り[鳥|どり]ってどんな[鳥|とり]？」",
+        "url": "https://www.suntory.co.jp/eco/birds/questions/05_migration/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k019",
+      "category": "分布・渡り",
+      "level": 1,
+      "prompt": "[秋|あき]に[日本|にほん]へやってきて、[春|はる]に[北|きた]へ[帰|かえ]る[鳥|とり]を、[日本|にほん]ではどう[呼|よ]ぶ？",
+      "options": [
+        {
+          "label": "[冬鳥|ふゆどり]",
+          "explanation": "おもに[冬|ふゆ]を[日本|にほん]で[過|す]ごす。"
+        },
+        {
+          "label": "[夏鳥|なつどり]",
+          "explanation": "おもに[春|はる]から[夏|なつ]に[日本|にほん]で[繁殖|はんしょく]する。"
+        },
+        {
+          "label": "[留鳥|りゅうちょう]",
+          "explanation": "ふだん[長距離|ちょうきょり]の[季節移動|きせついどう]をしない。"
+        },
+        {
+          "label": "[旅鳥|たびどり]",
+          "explanation": "[日本|にほん]を[移動|いどう]の[中継地|ちゅうけいち]として[使|つか]う。"
+        }
+      ],
+      "correct": 0,
+      "source": {
+        "title": "サントリー「[渡|わた]り[鳥|どり]ってどんな[鳥|とり]？」",
+        "url": "https://www.suntory.co.jp/eco/birds/questions/05_migration/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k020",
+      "category": "分布・渡り",
+      "level": 1,
+      "prompt": "[春|はる]は[北|きた]へ、[秋|あき]は[南|みなみ]へ[向|む]かう[途中|とちゅう]にだけ、[日本|にほん]で[休|やす]んでいく[鳥|とり]は？",
+      "options": [
+        {
+          "label": "[夏鳥|なつどり]",
+          "explanation": "おもに[春|はる]から[夏|なつ]に[日本|にほん]で[繁殖|はんしょく]する。"
+        },
+        {
+          "label": "[旅鳥|たびどり]",
+          "explanation": "[日本|にほん]を[移動|いどう]の[中継地|ちゅうけいち]として[使|つか]う。"
+        },
+        {
+          "label": "[留鳥|りゅうちょう]",
+          "explanation": "ふだん[長距離|ちょうきょり]の[季節移動|きせついどう]をしない。"
+        },
+        {
+          "label": "[冬鳥|ふゆどり]",
+          "explanation": "おもに[冬|ふゆ]を[日本|にほん]で[過|す]ごす。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "サントリー「[渡|わた]り[鳥|どり]ってどんな[鳥|とり]？」",
+        "url": "https://www.suntory.co.jp/eco/birds/questions/05_migration/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k001",
+      "category": "形態・部位",
+      "level": 1,
+      "prompt": "[現在|げんざい]の[動物|どうぶつ]の[中|なか]で、[鳥類|ちょうるい]だけが[持|も]つものはどれ？",
+      "options": [
+        {
+          "label": "[体毛|たいもう]",
+          "explanation": "[哺乳類|ほにゅうるい]の[特徴|とくちょう]。[鳥|とり]の[羽毛|うもう]とは[異|こと]なる。"
+        },
+        {
+          "label": "[硬|かた]い[甲羅|こうら]",
+          "explanation": "カメなどの[特徴|とくちょう]で、[鳥類|ちょうるい]の[体|からだ]にはない。"
+        },
+        {
+          "label": "うろこ",
+          "explanation": "[鳥|とり]の[足|あし]にもあるが、[魚類|ぎょるい]や[爬虫類|はちゅうるい]も[持|も]つ。"
+        },
+        {
+          "label": "[羽毛|うもう]",
+          "explanation": "[鳥類|ちょうるい]を[特徴|とくちょう]づける[構造|こうぞう]で、[体温|たいおん]を[保|たも]つことにも[役立|やくだ]つ。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "[富山市科学博物館|とやましかがくはくぶつかん]「[富山県|とやまけん]の[鳥類|ちょうるい]」",
+        "url": "https://www.tsm.toyama.toyama.jp/?tid=103432",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k003",
+      "category": "形態・部位",
+      "level": 1,
+      "prompt": "[鳥|とり]が[翼|つばさ]をたたむときの[動|うご]きに、[骨|ほね]のつくりがいちばん[近|ちか]いのは？",
+      "options": [
+        {
+          "label": "ひじと[手首|てくび]を[曲|ま]げる",
+          "explanation": "[前|まえ]あしが[翼|つばさ]へと[変化|へんか]したもの。"
+        },
+        {
+          "label": "[首|くび]を[横|よこ]に[曲|ま]げる",
+          "explanation": "[首|くび]の[骨|ほね]は[頭|あたま]と[胴体|どうたい]をつなぐ。"
+        },
+        {
+          "label": "[背中|せなか]を[丸|まる]める",
+          "explanation": "[背骨|せぼね]は[体|からだ]の[中心|ちゅうしん]を[支|ささ]える。"
+        },
+        {
+          "label": "ひざと[足首|あしくび]を[曲|ま]げる",
+          "explanation": "ひざと[足首|あしくび]は[鳥|とり]の[脚|あし]にもある。"
+        }
+      ],
+      "correct": 0,
+      "source": {
+        "title": "[講談社|こうだんしゃ] MOVE「[鳥|とり]が[飛|と]べる[理由|りゆう]」",
+        "url": "https://cocreco.kodansha.co.jp/move/news/column/nLMqD",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k005",
+      "category": "形態・部位",
+      "level": 1,
+      "prompt": "[寒|さむ]い[朝|あさ]、[枝|えだ]で[休|やす]む[小鳥|ことり]が[羽|はね]をふくらませている。どんな[効果|こうか]がある？",
+      "options": [
+        {
+          "label": "[背中|せなか]の[皮膚|ひふ]に[日光|にっこう]を[当|あ]てる",
+          "explanation": "[日|ひ]が[当|あ]たらないときにも[保温|ほおん]できる。"
+        },
+        {
+          "label": "[体|からだ]の[熱|ねつ]を[逃|に]がしにくくする",
+          "explanation": "[空気|くうき]の[層|そう]が[体|からだ]の[熱|ねつ]を[逃|に]がしにくくする。"
+        },
+        {
+          "label": "[羽|はね]のすきまの[空気|くうき]を[追|お]い[出|だ]す",
+          "explanation": "ふくらませると[空気|くうき]をためこめる。"
+        },
+        {
+          "label": "[風|かぜ]の[抵抗|ていこう]を[減|へ]らす",
+          "explanation": "[風|かぜ]を[受|う]ける[面積|めんせき]はむしろ[大|おお]きくなる。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "[京都市動物園|きょうとしどうぶつえん]「[鳥|とり]って[不思議|ふしぎ]３ [羽|はね]」",
+        "url": "https://zoo.city.kyoto.lg.jp/zoo/enjoy/blog/rescue-blog/20200327-38994.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k027",
+      "category": "生態・行動",
+      "level": 1,
+      "prompt": "[鳥|とり]が[砂|すな]の[上|うえ]で[体|からだ]を[震|ふる]わせて[砂|すな]を[浴|あ]びる[行動|こうどう]には、どんな[役割|やくわり]がある？",
+      "options": [
+        {
+          "label": "[卵|たまご]を[産|う]むくぼみを[掘|ほ]る",
+          "explanation": "[巣|す]を[作|つく]るときと[違|ちが]い、[砂|すな]を[羽|はね]の[間|あいだ]に[入|い]れる。"
+        },
+        {
+          "label": "[羽毛|うもう]の[余分|よぶん]な[脂|あぶら]や[寄生虫|きせいちゅう]などを[落|お]とす",
+          "explanation": "[砂浴|すなあ]びは[羽|はね]の[手入|てい]れの[一種|いっしゅ]。"
+        },
+        {
+          "label": "[砂|すな]でくちばしの[先|さき]を[研|と]ぐ",
+          "explanation": "[砂|すな]を[浴|あ]びるのはおもに[体|からだ]の[羽|はね]。"
+        },
+        {
+          "label": "[砂|すな]の[粒|つぶ]で[食|た]べ[物|もの]を[砕|くだ]く",
+          "explanation": "[消化|しょうか]に[使|つか]う[小石|こいし]は[飲|の]みこむ。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "[平塚市博物館|ひらつかしはくぶつかん]「[砂|すな]を[浴|あ]びる」",
+        "url": "https://www.hirahaku.jp/hakubutsukan_archive/seibutsu/00000059/71.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k013",
+      "category": "繁殖・子育て",
+      "level": 1,
+      "prompt": "[鳥|とり]にとって、[巣|す]のいちばん[大切|たいせつ]な[役割|やくわり]は？",
+      "options": [
+        {
+          "label": "[冬|ふゆ]のえさをためこむ",
+          "explanation": "えさを[隠|かく]す[場所|ばしょ]と[子育|こそだ]ての[場所|ばしょ]は[別|べつ]。"
+        },
+        {
+          "label": "[親鳥|おやどり]が[毎晩|まいばん][眠|ねむ]る",
+          "explanation": "[子育|こそだ]てが[終|お]わると[巣|す]を[離|はな]れる[鳥|とり]も[多|おお]い。"
+        },
+        {
+          "label": "[卵|たまご]やひなを[育|そだ]てる[場所|ばしょ]になる",
+          "explanation": "[巣|す]は[主|おも]に[繁殖|はんしょく]のために[使|つか]う。"
+        },
+        {
+          "label": "[群|む]れが[集合|しゅうごう]する",
+          "explanation": "[群|む]れの[集|あつ]まりと[子育|こそだ]ては[別|べつ]の[行動|こうどう]。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "Cornell Lab – How Nest Designs Protect Eggs and Baby Birds",
+        "url": "https://academy.allaboutbirds.org/understand-how-nest-designs-protect-baby-birds/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k014",
+      "category": "繁殖・子育て",
+      "level": 1,
+      "prompt": "[卵|たまご]の[中|なか]で[育|そだ]つひなは、どうやって[酸素|さんそ]を[取|と]り[入|い]れる？",
+      "options": [
+        {
+          "label": "[黄身|きみ]にためた[空気|くうき]から",
+          "explanation": "[黄身|きみ]はおもに[栄養|えいよう]のもと。"
+        },
+        {
+          "label": "[親鳥|おやどり]のおなかの[血管|けっかん]から",
+          "explanation": "[親鳥|おやどり]と[卵|たまご]は[血管|けっかん]でつながっていない。"
+        },
+        {
+          "label": "[殻|から]にできたひびから",
+          "explanation": "ひびが[入|はい]る[前|まえ]から[酸素|さんそ]が[必要|ひつよう]。"
+        },
+        {
+          "label": "[殻|から]にある[小|ちい]さな[穴|あな]を[通|とお]して",
+          "explanation": "[殻|から]の[細|こま]かな[穴|あな]で[気体|きたい]の[交換|こうかん]が[行|おこな]われる。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "[農林水産省|のうりんすいさんしょう]「たまごのチカラ」",
+        "url": "https://www.maff.go.jp/j/pr/aff/1809/characterinformation.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k015",
+      "category": "繁殖・子育て",
+      "level": 1,
+      "prompt": "[卵|たまご]の[黄色|きいろ]い[黄身|きみ]は、[中|なか]で[育|そだ]つひなにとって[何|なに]のためにある？",
+      "options": [
+        {
+          "label": "[外|そと]からの[力|ちから]を[受|う]け[止|と]める",
+          "explanation": "[外側|そとがわ]のかたい[殻|から]が[中身|なかみ]を[守|まも]る。"
+        },
+        {
+          "label": "[卵|たまご]の[中|なか]に[空気|くうき]をためる",
+          "explanation": "[黄身|きみ]は[空気|くうき]の[袋|ふくろ]ではない。"
+        },
+        {
+          "label": "[外|そと]から[酸素|さんそ]を[取|と]りこむ",
+          "explanation": "[酸素|さんそ]は[殻|から]の[穴|あな]を[通|とお]る。"
+        },
+        {
+          "label": "[栄養|えいよう]を[供給|きょうきゅう]する",
+          "explanation": "[卵黄|らんおう]は[成長|せいちょう]に[使|つか]う[栄養|えいよう]を[蓄|たくわ]えている。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "[農林水産省|のうりんすいさんしょう]「たまごのチカラ」",
+        "url": "https://www.maff.go.jp/j/pr/aff/1809/characterinformation.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k009",
+      "category": "食べ物・採食",
+      "level": 1,
+      "prompt": "かたい[種|たね]の[殻|から]を[割|わ]るのに[向|む]いているくちばしは？",
+      "options": [
+        {
+          "label": "[先|さき]がかぎのように[曲|ま]がったくちばし",
+          "explanation": "[肉|にく]を[切|き]り[分|わ]けるのに[向|む]く。"
+        },
+        {
+          "label": "[平|ひら]たく[幅|はば]の[広|ひろ]いくちばし",
+          "explanation": "[水中|すいちゅう]や[水面|すいめん]でえさを[取|と]るのに[役立|やくだ]つ。"
+        },
+        {
+          "label": "[細長|ほそなが]くとがったくちばし",
+          "explanation": "[魚|さかな]を[素早|すばや]くはさみやすい。"
+        },
+        {
+          "label": "[太|ふと]く[短|みじか]いくちばし",
+          "explanation": "[強|つよ]い[力|ちから]で[殻|から]を[割|わ]りやすい。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "[富山市科学博物館|とやましかがくはくぶつかん]「[富山県|とやまけん]の[鳥類|ちょうるい]」",
+        "url": "https://www.tsm.toyama.toyama.jp/?tid=103432",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k010",
+      "category": "食べ物・採食",
+      "level": 1,
+      "prompt": "[浅瀬|あさせ]で[首|くび]をすばやく[伸|の]ばし、[魚|さかな]を[突|つ]くのに[向|む]くのは？",
+      "options": [
+        {
+          "label": "[平|ひら]たく[幅|はば]の[広|ひろ]いくちばし",
+          "explanation": "[水中|すいちゅう]や[水面|すいめん]でえさを[取|と]るのに[役立|やくだ]つ。"
+        },
+        {
+          "label": "[太|ふと]く[短|みじか]いくちばし",
+          "explanation": "[強|つよ]い[力|ちから]で[殻|から]を[割|わ]りやすい。"
+        },
+        {
+          "label": "[細長|ほそなが]くとがったくちばし",
+          "explanation": "[魚|さかな]を[素早|すばや]くはさみやすい。"
+        },
+        {
+          "label": "[先|さき]がかぎのように[曲|ま]がったくちばし",
+          "explanation": "[肉|にく]を[切|き]り[分|わ]けるのに[向|む]く。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "[富山市科学博物館|とやましかがくはくぶつかん]「[富山県|とやまけん]の[鳥類|ちょうるい]」",
+        "url": "https://www.tsm.toyama.toyama.jp/?tid=103432",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k011",
+      "category": "食べ物・採食",
+      "level": 1,
+      "prompt": "[獲物|えもの]の[肉|にく]を[引|ひ]きちぎるのに[適|てき]したくちばしは？",
+      "options": [
+        {
+          "label": "[先|さき]がかぎのように[曲|ま]がったくちばし",
+          "explanation": "[肉|にく]を[切|き]り[分|わ]けるのに[向|む]く。"
+        },
+        {
+          "label": "[太|ふと]く[短|みじか]いくちばし",
+          "explanation": "[強|つよ]い[力|ちから]で[殻|から]を[割|わ]りやすい。"
+        },
+        {
+          "label": "[平|ひら]たく[幅|はば]の[広|ひろ]いくちばし",
+          "explanation": "[水中|すいちゅう]や[水面|すいめん]でえさを[取|と]るのに[役立|やくだ]つ。"
+        },
+        {
+          "label": "[細長|ほそなが]くとがったくちばし",
+          "explanation": "[魚|さかな]を[素早|すばや]くはさみやすい。"
+        }
+      ],
+      "correct": 0,
+      "source": {
+        "title": "[富山市科学博物館|とやましかがくはくぶつかん]「[富山県|とやまけん]の[鳥類|ちょうるい]」",
+        "url": "https://www.tsm.toyama.toyama.jp/?tid=103432",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k012",
+      "category": "食べ物・採食",
+      "level": 1,
+      "prompt": "[水草|みずくさ]などをはさむのに[都合|つごう]がよいくちばしは？",
+      "options": [
+        {
+          "label": "[細長|ほそなが]くとがったくちばし",
+          "explanation": "[魚|さかな]を[素早|すばや]くはさみやすい。"
+        },
+        {
+          "label": "[平|ひら]たく[幅|はば]の[広|ひろ]いくちばし",
+          "explanation": "[水中|すいちゅう]や[水面|すいめん]でえさを[取|と]るのに[役立|やくだ]つ。"
+        },
+        {
+          "label": "[太|ふと]く[短|みじか]いくちばし",
+          "explanation": "[強|つよ]い[力|ちから]で[殻|から]を[割|わ]りやすい。"
+        },
+        {
+          "label": "[先|さき]がかぎのように[曲|ま]がったくちばし",
+          "explanation": "[肉|にく]を[切|き]り[分|わ]けるのに[向|む]く。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "[富山市科学博物館|とやましかがくはくぶつかん]「[富山県|とやまけん]の[鳥類|ちょうるい]」",
+        "url": "https://www.tsm.toyama.toyama.jp/?tid=103432",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k021",
+      "category": "鳴き声",
+      "level": 1,
+      "prompt": "[空|そら]に[大|おお]きな[鳥|とり]が[現|あらわ]れ、[一羽|いちわ]が[鋭|するど]く[鳴|な]くと、[群|む]れが[一斉|いっせい]にやぶに[隠|かく]れた。この[声|こえ]の[役割|やくわり]は？",
+      "options": [
+        {
+          "label": "[相手|あいて]を[引|ひ]きつける",
+          "explanation": "つがいの[相手|あいて]を[見|み]つけるのに[役立|やくだ]つ。"
+        },
+        {
+          "label": "[危険|きけん]を[伝|つた]える",
+          "explanation": "[仲間|なかま]が[警戒|けいかい]したり[逃|に]げたりするきっかけになる。"
+        },
+        {
+          "label": "[仲間|なかま]と[位置|いち]を[確|たし]かめ[合|あ]う",
+          "explanation": "お[互|たが]いの[居場所|いばしょ]を[知|し]るために[鳴|な]くことがある。"
+        },
+        {
+          "label": "えさを[求|もと]める",
+          "explanation": "[親|おや]の[給餌|きゅうじ]を[促|うなが]す[声|こえ]がある。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "Cornell Lab – [鳥|とり]の[声|こえ]によるコミュニケーション",
+        "url": "https://academy.allaboutbirds.org/live-event/of-islands-and-undergrads-bird-study-in-the-isles-of-shoals/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k022",
+      "category": "鳴き声",
+      "level": 1,
+      "prompt": "ひなが[親|おや]に[向|む]かって[鳴|な]き、[口|くち]を[開|あ]けるのは？",
+      "options": [
+        {
+          "label": "[仲間|なかま]と[位置|いち]を[確|たし]かめ[合|あ]う",
+          "explanation": "お[互|たが]いの[居場所|いばしょ]を[知|し]るために[鳴|な]くことがある。"
+        },
+        {
+          "label": "えさを[求|もと]める",
+          "explanation": "[親|おや]の[給餌|きゅうじ]を[促|うなが]す[声|こえ]がある。"
+        },
+        {
+          "label": "[危険|きけん]を[伝|つた]える",
+          "explanation": "[仲間|なかま]が[警戒|けいかい]したり[逃|に]げたりするきっかけになる。"
+        },
+        {
+          "label": "[相手|あいて]を[引|ひ]きつける",
+          "explanation": "つがいの[相手|あいて]を[見|み]つけるのに[役立|やくだ]つ。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "Cornell Lab – [鳥|とり]の[声|こえ]によるコミュニケーション",
+        "url": "https://academy.allaboutbirds.org/live-event/of-islands-and-undergrads-bird-study-in-the-isles-of-shoals/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k024",
+      "category": "鳴き声",
+      "level": 1,
+      "prompt": "[茂|しげ]みを[進|すす]む[群|む]れが、[姿|すがた]が[見|み]えにくくなると[短|みじか]い[声|こえ]を[交|か]わしながら[同|おな]じ[方向|ほうこう]へ[進|すす]んだ。この[声|こえ]の[役割|やくわり]は？",
+      "options": [
+        {
+          "label": "えさを[求|もと]める",
+          "explanation": "[親|おや]の[給餌|きゅうじ]を[促|うなが]す[声|こえ]がある。"
+        },
+        {
+          "label": "[仲間|なかま]と[位置|いち]を[確|たし]かめ[合|あ]う",
+          "explanation": "お[互|たが]いの[居場所|いばしょ]を[知|し]るために[鳴|な]くことがある。"
+        },
+        {
+          "label": "[危険|きけん]を[伝|つた]える",
+          "explanation": "[仲間|なかま]が[警戒|けいかい]したり[逃|に]げたりするきっかけになる。"
+        },
+        {
+          "label": "[相手|あいて]を[引|ひ]きつける",
+          "explanation": "つがいの[相手|あいて]を[見|み]つけるのに[役立|やくだ]つ。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "Cornell Lab – [鳥|とり]の[声|こえ]によるコミュニケーション",
+        "url": "https://academy.allaboutbirds.org/live-event/of-islands-and-undergrads-bird-study-in-the-isles-of-shoals/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k059",
+      "category": "分布・渡り",
+      "level": 2,
+      "prompt": "[一年中|いちねんじゅう][同|おな]じ[地域|ちいき]で[生活|せいかつ]できる[鳥|とり]は？",
+      "options": [
+        {
+          "label": "[旅鳥|たびどり]",
+          "explanation": "[日本|にほん]を[移動|いどう]の[中継地|ちゅうけいち]として[使|つか]う。"
+        },
+        {
+          "label": "[夏鳥|なつどり]",
+          "explanation": "おもに[春|はる]から[夏|なつ]に[日本|にほん]で[繁殖|はんしょく]する。"
+        },
+        {
+          "label": "[留鳥|りゅうちょう]",
+          "explanation": "ふだん[長距離|ちょうきょり]の[季節移動|きせついどう]をしない。"
+        },
+        {
+          "label": "[冬鳥|ふゆどり]",
+          "explanation": "おもに[冬|ふゆ]を[日本|にほん]で[過|す]ごす。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "Cornell Lab – The Basics of Bird Migration",
+        "url": "https://www.allaboutbirds.org/news/the-basics-how-why-and-where-of-bird-migration/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k101",
+      "category": "分布・渡り",
+      "level": 2,
+      "prompt": "[渡|わた]りの[途中|とちゅう]でえさを[食|た]べて[休|やす]むために[立|た]ち[寄|よ]る[場所|ばしょ]を[何|なん]という？",
+      "options": [
+        {
+          "label": "[中継地|ちゅうけいち]",
+          "explanation": "[渡|わた]りの[途中|とちゅう]で[休息|きゅうそく]やエネルギー[補給|ほきゅう]をする[場所|ばしょ]。"
+        },
+        {
+          "label": "[縄張|なわば]り",
+          "explanation": "[繁殖|はんしょく]やえさのために[守|まも]る[区域|くいき]。"
+        },
+        {
+          "label": "[繁殖地|はんしょくち]",
+          "explanation": "[卵|たまご]を[産|う]み、ひなを[育|そだ]てる[地域|ちいき]。"
+        },
+        {
+          "label": "[越冬地|えっとうち]",
+          "explanation": "[冬|ふゆ]に[生活|せいかつ]する[地域|ちいき]。"
+        }
+      ],
+      "correct": 0,
+      "source": {
+        "title": "Cornell Lab – How Do Tired Birds Choose Where to Stop During Migration?",
+        "url": "https://www.allaboutbirds.org/news/how-do-tired-birds-choose-where-to-stop-during-migration/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k102",
+      "category": "分布・渡り",
+      "level": 2,
+      "prompt": "[渡|わた]り[鳥|どり]がつがいになり、[巣|す]をつくってひなを[育|そだ]てる[地域|ちいき]は？",
+      "options": [
+        {
+          "label": "[繁殖地|はんしょくち]",
+          "explanation": "[卵|たまご]を[産|う]み、ひなを[育|そだ]てる[地域|ちいき]。"
+        },
+        {
+          "label": "[越冬地|えっとうち]",
+          "explanation": "[冬|ふゆ]に[生活|せいかつ]する[地域|ちいき]。"
+        },
+        {
+          "label": "[縄張|なわば]り",
+          "explanation": "[繁殖|はんしょく]やえさのために[守|まも]る[区域|くいき]。"
+        },
+        {
+          "label": "[中継地|ちゅうけいち]",
+          "explanation": "[渡|わた]りの[途中|とちゅう]で[休息|きゅうそく]やエネルギー[補給|ほきゅう]をする[場所|ばしょ]。"
+        }
+      ],
+      "correct": 0,
+      "source": {
+        "title": "Cornell Lab – How Do Tired Birds Choose Where to Stop During Migration?",
+        "url": "https://www.allaboutbirds.org/news/how-do-tired-birds-choose-where-to-stop-during-migration/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k103",
+      "category": "分布・渡り",
+      "level": 2,
+      "prompt": "[秋|あき]の[渡|わた]りの[目的地|もくてきち]で、[春|はる]に[戻|もど]るまで[過|す]ごす[地域|ちいき]は？",
+      "options": [
+        {
+          "label": "[越冬地|えっとうち]",
+          "explanation": "[冬|ふゆ]に[生活|せいかつ]する[地域|ちいき]。"
+        },
+        {
+          "label": "[繁殖地|はんしょくち]",
+          "explanation": "[卵|たまご]を[産|う]み、ひなを[育|そだ]てる[地域|ちいき]。"
+        },
+        {
+          "label": "[縄張|なわば]り",
+          "explanation": "[繁殖|はんしょく]やえさのために[守|まも]る[区域|くいき]。"
+        },
+        {
+          "label": "[中継地|ちゅうけいち]",
+          "explanation": "[渡|わた]りの[途中|とちゅう]で[休息|きゅうそく]やエネルギー[補給|ほきゅう]をする[場所|ばしょ]。"
+        }
+      ],
+      "correct": 0,
+      "source": {
+        "title": "Cornell Lab – How Do Tired Birds Choose Where to Stop During Migration?",
+        "url": "https://www.allaboutbirds.org/news/how-do-tired-birds-choose-where-to-stop-during-migration/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k044",
+      "category": "形態・部位",
+      "level": 2,
+      "prompt": "[鳥|とり]がくちばしを[使|つか]って[体|からだ]の[羽|はね]を[整|ととの]えるのは？",
+      "options": [
+        {
+          "label": "モビング",
+          "explanation": "[複数|ふくすう]の[鳥|とり]が[敵|てき]を[威嚇|いかく]したり[追|お]い[払|はら]ったりする。"
+        },
+        {
+          "label": "[換羽|かんう]",
+          "explanation": "[傷|いた]んだ[羽|はね]を[更新|こうしん]し、[飛行|ひこう]や[体|からだ]の[保護|ほご]を[保|たも]つ。"
+        },
+        {
+          "label": "[羽|は]づくろい",
+          "explanation": "[羽|はね]の[状態|じょうたい]をととのえる[行動|こうどう]。"
+        },
+        {
+          "label": "[求愛|きゅうあい]",
+          "explanation": "[繁殖|はんしょく]の[相手|あいて]を[引|ひ]きつける[行動|こうどう]。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "[講談社|こうだんしゃ] MOVE「[鳥|とり]が[飛|と]べる[理由|りゆう]」",
+        "url": "https://cocreco.kodansha.co.jp/move/news/column/nLMqD",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k061",
+      "category": "換羽・羽衣",
+      "level": 2,
+      "prompt": "[古|ふる]くなった[羽毛|うもう]が[新|あたら]しい[羽毛|うもう]に[替|か]わることを[何|なん]という？",
+      "options": [
+        {
+          "label": "モビング",
+          "explanation": "[複数|ふくすう]の[鳥|とり]が[敵|てき]を[威嚇|いかく]したり[追|お]い[払|はら]ったりする。"
+        },
+        {
+          "label": "[求愛|きゅうあい]",
+          "explanation": "[繁殖|はんしょく]の[相手|あいて]を[引|ひ]きつける[行動|こうどう]。"
+        },
+        {
+          "label": "[換羽|かんう]",
+          "explanation": "[傷|いた]んだ[羽|はね]を[更新|こうしん]し、[飛行|ひこう]や[体|からだ]の[保護|ほご]を[保|たも]つ。"
+        },
+        {
+          "label": "[羽|は]づくろい",
+          "explanation": "[羽|はね]の[状態|じょうたい]をととのえる[行動|こうどう]。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "Cornell Lab – The Basics: Feather Molt",
+        "url": "https://www.allaboutbirds.org/news/the-basics-feather-molt/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k053",
+      "category": "生態・行動",
+      "level": 2,
+      "prompt": "[鳥|とり]がほかの[個体|こたい]を[追|お]い[払|はら]い、[自分|じぶん]の[利用|りよう]する[範囲|はんい]を[守|まも]るとき、その[範囲|はんい]を[何|なん]という？",
+      "options": [
+        {
+          "label": "[縄張|なわば]り",
+          "explanation": "[繁殖|はんしょく]やえさのために[守|まも]る[区域|くいき]。"
+        },
+        {
+          "label": "[繁殖地|はんしょくち]",
+          "explanation": "[卵|たまご]を[産|う]み、ひなを[育|そだ]てる[地域|ちいき]。"
+        },
+        {
+          "label": "[越冬地|えっとうち]",
+          "explanation": "[冬|ふゆ]に[生活|せいかつ]する[地域|ちいき]。"
+        },
+        {
+          "label": "[中継地|ちゅうけいち]",
+          "explanation": "[渡|わた]りの[途中|とちゅう]で[休息|きゅうそく]やエネルギー[補給|ほきゅう]をする[場所|ばしょ]。"
+        }
+      ],
+      "correct": 0,
+      "source": {
+        "title": "Cornell Lab – How and Why Birds Sing",
+        "url": "https://academy.allaboutbirds.org/birdsong/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k054",
+      "category": "生態・行動",
+      "level": 2,
+      "prompt": "[鳥|とり]がつがいの[相手|あいて]に[声|こえ]や[姿|すがた]を[見|み]せてアピールする[行動|こうどう]は？",
+      "options": [
+        {
+          "label": "モビング",
+          "explanation": "[複数|ふくすう]の[鳥|とり]が[敵|てき]を[威嚇|いかく]したり[追|お]い[払|はら]ったりする。"
+        },
+        {
+          "label": "[求愛|きゅうあい]",
+          "explanation": "[繁殖|はんしょく]の[相手|あいて]を[引|ひ]きつける[行動|こうどう]。"
+        },
+        {
+          "label": "[羽|は]づくろい",
+          "explanation": "[羽|はね]の[状態|じょうたい]をととのえる[行動|こうどう]。"
+        },
+        {
+          "label": "[換羽|かんう]",
+          "explanation": "[傷|いた]んだ[羽|はね]を[更新|こうしん]し、[飛行|ひこう]や[体|からだ]の[保護|ほご]を[保|たも]つ。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "Cornell Lab – How and Why Birds Sing",
+        "url": "https://academy.allaboutbirds.org/birdsong/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k055",
+      "category": "生態・行動",
+      "level": 2,
+      "prompt": "[相手|あいて]を[呼|よ]ぶためなどに[発|はっ]する、[比較的|ひかくてき][複雑|ふくざつ]な[声|こえ]は？",
+      "options": [
+        {
+          "label": "[模倣|もほう]",
+          "explanation": "[聞|き]いた[声|こえ]や[音|おと]をまねる。"
+        },
+        {
+          "label": "[地鳴|じな]き",
+          "explanation": "[連絡|れんらく]や[警戒|けいかい]に[使|つか]う[声|こえ]。さえずりと[明確|めいかく]に[分|わ]かれない[鳥|とり]もいる。"
+        },
+        {
+          "label": "さえずり",
+          "explanation": "[縄張|なわば]りの[主張|しゅちょう]や[求愛|きゅうあい]に[使|つか]うことが[多|おお]い。"
+        },
+        {
+          "label": "[方言|ほうげん]",
+          "explanation": "さえずりの[違|ちが]いが[地域|ちいき]ごとに[受|う]け[継|つ]がれることがある。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "Cornell Lab – How and Why Birds Sing",
+        "url": "https://academy.allaboutbirds.org/birdsong/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k056",
+      "category": "生態・行動",
+      "level": 2,
+      "prompt": "[日常|にちじょう]の[連絡|れんらく]などに[使|つか]われる、[比較的|ひかくてき][短|みじか]い[声|こえ]は？",
+      "options": [
+        {
+          "label": "[方言|ほうげん]",
+          "explanation": "さえずりの[違|ちが]いが[地域|ちいき]ごとに[受|う]け[継|つ]がれることがある。"
+        },
+        {
+          "label": "さえずり",
+          "explanation": "[縄張|なわば]りの[主張|しゅちょう]や[求愛|きゅうあい]に[使|つか]うことが[多|おお]い。"
+        },
+        {
+          "label": "[地鳴|じな]き",
+          "explanation": "[連絡|れんらく]や[警戒|けいかい]に[使|つか]う[声|こえ]。さえずりと[明確|めいかく]に[分|わ]かれない[鳥|とり]もいる。"
+        },
+        {
+          "label": "[模倣|もほう]",
+          "explanation": "[聞|き]いた[声|こえ]や[音|おと]をまねる。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "Cornell Lab – How and Why Birds Sing",
+        "url": "https://academy.allaboutbirds.org/birdsong/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k067",
+      "category": "生態・行動",
+      "level": 2,
+      "prompt": "[小鳥|ことり]の[集団|しゅうだん]が[猛禽類|もうきんるい]などに[向|む]かって[鳴|な]き、[追|お]い[払|はら]おうとする[行動|こうどう]は？",
+      "options": [
+        {
+          "label": "[羽|は]づくろい",
+          "explanation": "[羽|はね]の[状態|じょうたい]をととのえる[行動|こうどう]。"
+        },
+        {
+          "label": "[換羽|かんう]",
+          "explanation": "[傷|いた]んだ[羽|はね]を[更新|こうしん]し、[飛行|ひこう]や[体|からだ]の[保護|ほご]を[保|たも]つ。"
+        },
+        {
+          "label": "モビング",
+          "explanation": "[複数|ふくすう]の[鳥|とり]が[敵|てき]を[威嚇|いかく]したり[追|お]い[払|はら]ったりする。"
+        },
+        {
+          "label": "[求愛|きゅうあい]",
+          "explanation": "[繁殖|はんしょく]の[相手|あいて]を[引|ひ]きつける[行動|こうどう]。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "Cornell Lab – Alarm Calls",
+        "url": "https://www.allaboutbirds.org/news/chick-a-dee-dee-dee-alarm-calls-are-a-lingua-franca-of-the-bird-world/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k048",
+      "category": "繁殖・子育て",
+      "level": 2,
+      "prompt": "[草|くさ]などで[屋根|やね]をつくり、[上|うえ]から[卵|たまご]が[見|み]えない[巣|す]は？",
+      "options": [
+        {
+          "label": "ドーム[形|がた]の[巣|す]",
+          "explanation": "[覆|おお]いが[卵|たまご]やひなを[隠|かく]す。"
+        },
+        {
+          "label": "おわん[形|がた]の[巣|す]",
+          "explanation": "[上|うえ]が[開|あ]いており、[卵|たまご]を[中|なか]に[置|お]く。"
+        },
+        {
+          "label": "[木|き]の[穴|あな]の[巣|す]",
+          "explanation": "[樹洞|じゅどう]などの[空間|くうかん]を[利用|りよう]する。"
+        },
+        {
+          "label": "[地面|じめん]のくぼみ",
+          "explanation": "[巣材|すざい]をあまり[使|つか]わない[単純|たんじゅん]な[巣|す]。"
+        }
+      ],
+      "correct": 0,
+      "source": {
+        "title": "Cornell Lab – How Nest Designs Protect Eggs and Baby Birds",
+        "url": "https://academy.allaboutbirds.org/understand-how-nest-designs-protect-baby-birds/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k049",
+      "category": "繁殖・子育て",
+      "level": 2,
+      "prompt": "[親|おや]の[鳥|とり]が[卵|たまご]を[温|あたた]める[行動|こうどう]を[何|なん]という？",
+      "options": [
+        {
+          "label": "[給餌|きゅうじ]",
+          "explanation": "[親|おや]がひななどにえさを[渡|わた]すこと。"
+        },
+        {
+          "label": "[孵化|ふか]",
+          "explanation": "[殻|から]を[破|やぶ]って[卵|たまご]から[出|で]ること。"
+        },
+        {
+          "label": "[抱卵|ほうらん]",
+          "explanation": "[卵|たまご]の[中|なか]でひなが[育|そだ]つよう[温|あたた]めること。"
+        },
+        {
+          "label": "[巣立|すだ]ち",
+          "explanation": "[巣|す]を[離|はな]れること。[親|おや]からえさをもらうこともある。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "Cornell Lab – Bird Cams Lesson Glossary",
+        "url": "https://info.allaboutbirds.org/hs-fs/hub/95627/file-656525205-pdf/docs/birdcamslesson_2014_final.pdf#page=17",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k050",
+      "category": "繁殖・子育て",
+      "level": 2,
+      "prompt": "[卵|たまご]からひながかえることを[何|なん]という？",
+      "options": [
+        {
+          "label": "[巣立|すだ]ち",
+          "explanation": "[巣|す]を[離|はな]れること。[親|おや]からえさをもらうこともある。"
+        },
+        {
+          "label": "[孵化|ふか]",
+          "explanation": "[殻|から]を[破|やぶ]って[卵|たまご]から[出|で]ること。"
+        },
+        {
+          "label": "[抱卵|ほうらん]",
+          "explanation": "[卵|たまご]の[中|なか]でひなが[育|そだ]つよう[温|あたた]めること。"
+        },
+        {
+          "label": "[給餌|きゅうじ]",
+          "explanation": "[親|おや]がひななどにえさを[渡|わた]すこと。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "Cornell Lab – Bird Cams Lesson Glossary",
+        "url": "https://info.allaboutbirds.org/hs-fs/hub/95627/file-656525205-pdf/docs/birdcamslesson_2014_final.pdf#page=17",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k051",
+      "category": "繁殖・子育て",
+      "level": 2,
+      "prompt": "[成長|せいちょう]したひなが[巣|す]を[離|はな]れることを[何|なん]という？",
+      "options": [
+        {
+          "label": "[孵化|ふか]",
+          "explanation": "[殻|から]を[破|やぶ]って[卵|たまご]から[出|で]ること。"
+        },
+        {
+          "label": "[抱卵|ほうらん]",
+          "explanation": "[卵|たまご]の[中|なか]でひなが[育|そだ]つよう[温|あたた]めること。"
+        },
+        {
+          "label": "[巣立|すだ]ち",
+          "explanation": "[巣|す]を[離|はな]れること。[親|おや]からえさをもらうこともある。"
+        },
+        {
+          "label": "[給餌|きゅうじ]",
+          "explanation": "[親|おや]がひななどにえさを[渡|わた]すこと。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "Cornell Lab – Bird Cams Lesson Glossary",
+        "url": "https://info.allaboutbirds.org/hs-fs/hub/95627/file-656525205-pdf/docs/birdcamslesson_2014_final.pdf#page=17",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k052",
+      "category": "繁殖・子育て",
+      "level": 2,
+      "prompt": "ひなにえさを[与|あた]えることを[何|なん]という？",
+      "options": [
+        {
+          "label": "[孵化|ふか]",
+          "explanation": "[殻|から]を[破|やぶ]って[卵|たまご]から[出|で]ること。"
+        },
+        {
+          "label": "[巣立|すだ]ち",
+          "explanation": "[巣|す]を[離|はな]れること。[親|おや]からえさをもらうこともある。"
+        },
+        {
+          "label": "[抱卵|ほうらん]",
+          "explanation": "[卵|たまご]の[中|なか]でひなが[育|そだ]つよう[温|あたた]めること。"
+        },
+        {
+          "label": "[給餌|きゅうじ]",
+          "explanation": "[親|おや]がひななどにえさを[渡|わた]すこと。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "Cornell Lab – Bird Cams Lesson Glossary",
+        "url": "https://info.allaboutbirds.org/hs-fs/hub/95627/file-656525205-pdf/docs/birdcamslesson_2014_final.pdf#page=17",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k065",
+      "category": "食べ物・採食",
+      "level": 2,
+      "prompt": "[鳥|とり]が[木|き]の[実|み]などをすぐには[食|た]べず、[物陰|ものかげ]へ[隠|かく]す[行動|こうどう]を[何|なん]という？",
+      "options": [
+        {
+          "label": "[貯食|ちょしょく]",
+          "explanation": "あとで[食|た]べるために[食物|しょくもつ]をたくわえる。"
+        },
+        {
+          "label": "[求愛|きゅうあい]",
+          "explanation": "[繁殖|はんしょく]の[相手|あいて]を[引|ひ]きつける[行動|こうどう]。"
+        },
+        {
+          "label": "[換羽|かんう]",
+          "explanation": "[羽毛|うもう]が[生|は]え[替|か]わること。"
+        },
+        {
+          "label": "[抱卵|ほうらん]",
+          "explanation": "[卵|たまご]を[温|あたた]める[行動|こうどう]。"
+        }
+      ],
+      "correct": 0,
+      "source": {
+        "title": "[相模原市立博物館|さがみはらしりつはくぶつかん]「ヤマガラの[貯食|ちょしょく]」",
+        "url": "https://www.sagami-portal.com/city/scmblog/archives/21746",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "p001",
+      "category": "写真で部位当て",
+      "level": 3,
+      "prompt": "スズメの[丸|まる]で[示|しめ]した[部分|ぶぶん]の[名称|めいしょう]は？",
+      "options": [
+        {
+          "label": "[頭頂|とうちょう]",
+          "explanation": "[頭|あたま]のいちばん[上|うえ]の[部分|ぶぶん]。"
+        },
+        {
+          "label": "[尾羽|おばね]",
+          "explanation": "[尾|お]をつくる[羽|はね]。"
+        },
+        {
+          "label": "[頬|ほお]",
+          "explanation": "[目|め]の[下|した]から[横|よこ]の[部分|ぶぶん]。"
+        },
+        {
+          "label": "[喉|のど]",
+          "explanation": "[嘴|くちばし]の[下|した]から[胸|むね]の[上|うえ]の[部分|ぶぶん]。"
+        }
+      ],
+      "correct": 0,
+      "source": {
+        "title": "BIRDER「[鳥体|ちょうたい][各部|かくぶ]の[名称|めいしょう]」",
+        "url": "https://birder.jp/keitai-shikibetsu-01/",
+        "checked": "2026-12-17"
+      },
+      "visual": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/EurasianTree_Sparrow.jpg/960px-EurasianTree_Sparrow.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:EurasianTree_Sparrow.jpg",
+        "author": "Ranieljosecastaneda",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "x": 0.55,
+        "y": 0.135
+      }
+    },
+    {
+      "id": "p002",
+      "category": "写真で部位当て",
+      "level": 3,
+      "prompt": "スズメの[丸|まる]で[示|しめ]した[部分|ぶぶん]の[名称|めいしょう]は？",
+      "options": [
+        {
+          "label": "[尾羽|おばね]",
+          "explanation": "[尾|お]をつくる[羽|はね]。"
+        },
+        {
+          "label": "[頬|ほお]",
+          "explanation": "[目|め]の[下|した]から[横|よこ]の[部分|ぶぶん]。"
+        },
+        {
+          "label": "[喉|のど]",
+          "explanation": "[嘴|くちばし]の[下|した]から[胸|むね]の[上|うえ]の[部分|ぶぶん]。"
+        },
+        {
+          "label": "[頭頂|とうちょう]",
+          "explanation": "[頭|あたま]のいちばん[上|うえ]の[部分|ぶぶん]。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "BIRDER「[鳥体|ちょうたい][各部|かくぶ]の[名称|めいしょう]」",
+        "url": "https://birder.jp/keitai-shikibetsu-01/",
+        "checked": "2026-12-17"
+      },
+      "visual": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/EurasianTree_Sparrow.jpg/960px-EurasianTree_Sparrow.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:EurasianTree_Sparrow.jpg",
+        "author": "Ranieljosecastaneda",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "x": 0.565,
+        "y": 0.24
+      }
+    },
+    {
+      "id": "p003",
+      "category": "写真で部位当て",
+      "level": 3,
+      "prompt": "スズメの[丸|まる]で[示|しめ]した[部分|ぶぶん]の[名称|めいしょう]は？",
+      "options": [
+        {
+          "label": "[尾羽|おばね]",
+          "explanation": "[尾|お]をつくる[羽|はね]。"
+        },
+        {
+          "label": "[頬|ほお]",
+          "explanation": "[目|め]の[下|した]から[横|よこ]の[部分|ぶぶん]。"
+        },
+        {
+          "label": "[喉|のど]",
+          "explanation": "[嘴|くちばし]の[下|した]から[胸|むね]の[上|うえ]の[部分|ぶぶん]。"
+        },
+        {
+          "label": "[頭頂|とうちょう]",
+          "explanation": "[頭|あたま]のいちばん[上|うえ]の[部分|ぶぶん]。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "BIRDER「[鳥体|ちょうたい][各部|かくぶ]の[名称|めいしょう]」",
+        "url": "https://birder.jp/keitai-shikibetsu-01/",
+        "checked": "2026-12-17"
+      },
+      "visual": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/EurasianTree_Sparrow.jpg/960px-EurasianTree_Sparrow.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:EurasianTree_Sparrow.jpg",
+        "author": "Ranieljosecastaneda",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "x": 0.613,
+        "y": 0.26
+      }
+    },
+    {
+      "id": "p004",
+      "category": "写真で部位当て",
+      "level": 3,
+      "prompt": "スズメの[丸|まる]で[示|しめ]した[部分|ぶぶん]の[名称|めいしょう]は？",
+      "options": [
+        {
+          "label": "[頬|ほお]",
+          "explanation": "[目|め]の[下|した]から[横|よこ]の[部分|ぶぶん]。"
+        },
+        {
+          "label": "[頭頂|とうちょう]",
+          "explanation": "[頭|あたま]のいちばん[上|うえ]の[部分|ぶぶん]。"
+        },
+        {
+          "label": "[喉|のど]",
+          "explanation": "[嘴|くちばし]の[下|した]から[胸|むね]の[上|うえ]の[部分|ぶぶん]。"
+        },
+        {
+          "label": "[尾羽|おばね]",
+          "explanation": "[尾|お]をつくる[羽|はね]。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "BIRDER「[鳥体|ちょうたい][各部|かくぶ]の[名称|めいしょう]」",
+        "url": "https://birder.jp/keitai-shikibetsu-01/",
+        "checked": "2026-12-17"
+      },
+      "visual": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/EurasianTree_Sparrow.jpg/960px-EurasianTree_Sparrow.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:EurasianTree_Sparrow.jpg",
+        "author": "Ranieljosecastaneda",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "x": 0.193,
+        "y": 0.83
+      }
+    },
+    {
+      "id": "v8k073",
+      "category": "形態・部位",
+      "level": 3,
+      "prompt": "[翼|つばさ]の[先端側|せんたんがわ]の、[手|て]の[骨|ほね]に[付|つ]く[風切|かざきり]は？",
+      "options": [
+        {
+          "label": "[次列風切|じれつかざきり]",
+          "explanation": "[胴体|どうたい]により[近|ちか]い[風切羽|かざきりばね]で、[翼|つばさ]の[面|めん]を[作|つく]る。"
+        },
+        {
+          "label": "[小翼羽|しょうよくう]",
+          "explanation": "[翼|つばさ]の[前側|まえがわ]にある[小|ちい]さな[羽|はね]の[集|あつ]まり。"
+        },
+        {
+          "label": "[雨覆|あまおおい]",
+          "explanation": "[風切羽|かざきりばね]の[根元|ねもと]を[覆|おお]い、[翼|つばさ]をなめらかにする。"
+        },
+        {
+          "label": "[初列風切|しょれつかざきり]",
+          "explanation": "[翼|つばさ]の[外側|そとがわ]にある[風切羽|かざきりばね]で、[推進力|すいしんりょく]にも[関|かか]わる。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "[環境省生物多様性|かんきょうしょうせいぶつたようせい]センター「[鳥類標識調査|ちょうるいひょうしきちょうさ]マニュアル」",
+        "url": "https://www.biodic.go.jp/banding/pdf/banding_manual.pdf#page=63",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k074",
+      "category": "形態・部位",
+      "level": 3,
+      "prompt": "[翼|つばさ]の[内側|うちがわ]で、[前腕|ぜんわん]の[骨|ほね]に[付|つ]く[風切|かざきり]は？",
+      "options": [
+        {
+          "label": "[小翼羽|しょうよくう]",
+          "explanation": "[翼|つばさ]の[前側|まえがわ]にある[小|ちい]さな[羽|はね]の[集|あつ]まり。"
+        },
+        {
+          "label": "[初列風切|しょれつかざきり]",
+          "explanation": "[翼|つばさ]の[外側|そとがわ]にある[風切羽|かざきりばね]で、[推進力|すいしんりょく]にも[関|かか]わる。"
+        },
+        {
+          "label": "[雨覆|あまおおい]",
+          "explanation": "[風切羽|かざきりばね]の[根元|ねもと]を[覆|おお]い、[翼|つばさ]をなめらかにする。"
+        },
+        {
+          "label": "[次列風切|じれつかざきり]",
+          "explanation": "[胴体|どうたい]により[近|ちか]い[風切羽|かざきりばね]で、[翼|つばさ]の[面|めん]を[作|つく]る。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "[環境省生物多様性|かんきょうしょうせいぶつたようせい]センター「[鳥類標識調査|ちょうるいひょうしきちょうさ]マニュアル」",
+        "url": "https://www.biodic.go.jp/banding/pdf/banding_manual.pdf#page=63",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k075",
+      "category": "形態・部位",
+      "level": 3,
+      "prompt": "[風切羽|かざきりばね]の[付|つ]け[根|ね]の[上|うえ]などを[覆|おお]う[羽|はね]は？",
+      "options": [
+        {
+          "label": "[初列風切|しょれつかざきり]",
+          "explanation": "[翼|つばさ]の[外側|そとがわ]にある[風切羽|かざきりばね]で、[推進力|すいしんりょく]にも[関|かか]わる。"
+        },
+        {
+          "label": "[雨覆|あまおおい]",
+          "explanation": "[風切羽|かざきりばね]の[根元|ねもと]を[覆|おお]い、[翼|つばさ]をなめらかにする。"
+        },
+        {
+          "label": "[小翼羽|しょうよくう]",
+          "explanation": "[翼|つばさ]の[前側|まえがわ]にある[小|ちい]さな[羽|はね]の[集|あつ]まり。"
+        },
+        {
+          "label": "[次列風切|じれつかざきり]",
+          "explanation": "[胴体|どうたい]により[近|ちか]い[風切羽|かざきりばね]で、[翼|つばさ]の[面|めん]を[作|つく]る。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "[環境省生物多様性|かんきょうしょうせいぶつたようせい]センター「[鳥類標識調査|ちょうるいひょうしきちょうさ]マニュアル」",
+        "url": "https://www.biodic.go.jp/banding/pdf/banding_manual.pdf#page=63",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k076",
+      "category": "形態・部位",
+      "level": 3,
+      "prompt": "[翼|つばさ]の[第|だい]１[指|し]に[付|つ]く[羽|はね]は？",
+      "options": [
+        {
+          "label": "[次列風切|じれつかざきり]",
+          "explanation": "[胴体|どうたい]により[近|ちか]い[風切羽|かざきりばね]で、[翼|つばさ]の[面|めん]を[作|つく]る。"
+        },
+        {
+          "label": "[初列風切|しょれつかざきり]",
+          "explanation": "[翼|つばさ]の[外側|そとがわ]にある[風切羽|かざきりばね]で、[推進力|すいしんりょく]にも[関|かか]わる。"
+        },
+        {
+          "label": "[雨覆|あまおおい]",
+          "explanation": "[風切羽|かざきりばね]の[根元|ねもと]を[覆|おお]い、[翼|つばさ]をなめらかにする。"
+        },
+        {
+          "label": "[小翼羽|しょうよくう]",
+          "explanation": "[翼|つばさ]の[前側|まえがわ]にある[小|ちい]さな[羽|はね]の[集|あつ]まり。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "[環境省生物多様性|かんきょうしょうせいぶつたようせい]センター「[鳥類標識調査|ちょうるいひょうしきちょうさ]マニュアル」",
+        "url": "https://www.biodic.go.jp/banding/pdf/banding_manual.pdf#page=63",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k089",
+      "category": "換羽・羽衣",
+      "level": 3,
+      "prompt": "[孵化|ふか]して[成長|せいちょう]した[若|わか]い[鳥|とり]が、[初|はじ]めにそろえる[羽衣|うい]は？",
+      "options": [
+        {
+          "label": "[冬羽|ふゆばね]",
+          "explanation": "[一般|いっぱん]に[非繁殖期|ひはんしょくき]の[姿|すがた]を[指|さ]す。"
+        },
+        {
+          "label": "[成鳥羽|せいちょうう]",
+          "explanation": "[成鳥|せいちょう]の[特徴|とくちょう]をもつ[羽衣|うい]。"
+        },
+        {
+          "label": "[夏羽|なつばね]",
+          "explanation": "[一般|いっぱん]に[繁殖期|はんしょくき]に[対応|たいおう]する[姿|すがた]。その[時期|じき]は[種|しゅ]で[異|こと]なる。"
+        },
+        {
+          "label": "[幼羽|ようう]",
+          "explanation": "ひなの[綿毛|わたげ]の[後|あと]などに[現|あらわ]れる[初期|しょき]の[羽衣|うい]。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "[日本大百科全書|にっぽんだいひゃっかぜんしょ]「[換羽|かんう]」",
+        "url": "https://kotobank.jp/word/%E6%8F%9B%E7%BE%BD-48449",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k090",
+      "category": "換羽・羽衣",
+      "level": 3,
+      "prompt": "[成熟|せいじゅく]した[個体|こたい]に[特有|とくゆう]の[羽衣|うい]は？",
+      "options": [
+        {
+          "label": "[冬羽|ふゆばね]",
+          "explanation": "[一般|いっぱん]に[非繁殖期|ひはんしょくき]の[姿|すがた]を[指|さ]す。"
+        },
+        {
+          "label": "[幼羽|ようう]",
+          "explanation": "ひなの[綿毛|わたげ]の[後|あと]などに[現|あらわ]れる[初期|しょき]の[羽衣|うい]。"
+        },
+        {
+          "label": "[夏羽|なつばね]",
+          "explanation": "[一般|いっぱん]に[繁殖期|はんしょくき]に[対応|たいおう]する[姿|すがた]。その[時期|じき]は[種|しゅ]で[異|こと]なる。"
+        },
+        {
+          "label": "[成鳥羽|せいちょうう]",
+          "explanation": "[成鳥|せいちょう]の[特徴|とくちょう]をもつ[羽衣|うい]。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "[日本大百科全書|にっぽんだいひゃっかぜんしょ]「[換羽|かんう]」",
+        "url": "https://kotobank.jp/word/%E6%8F%9B%E7%BE%BD-48449",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k091",
+      "category": "換羽・羽衣",
+      "level": 3,
+      "prompt": "[繁殖期|はんしょくき]などに[見|み]られる[季節的|きせつてき]な[羽衣|うい]を[一般|いっぱん]に[何|なん]と[呼|よ]ぶ？",
+      "options": [
+        {
+          "label": "[夏羽|なつばね]",
+          "explanation": "[一般|いっぱん]に[繁殖期|はんしょくき]に[対応|たいおう]する[姿|すがた]。その[時期|じき]は[種|しゅ]で[異|こと]なる。"
+        },
+        {
+          "label": "[成鳥羽|せいちょうう]",
+          "explanation": "[成鳥|せいちょう]の[特徴|とくちょう]をもつ[羽衣|うい]。"
+        },
+        {
+          "label": "[幼羽|ようう]",
+          "explanation": "ひなの[綿毛|わたげ]の[後|あと]などに[現|あらわ]れる[初期|しょき]の[羽衣|うい]。"
+        },
+        {
+          "label": "[冬羽|ふゆばね]",
+          "explanation": "[一般|いっぱん]に[非繁殖期|ひはんしょくき]の[姿|すがた]を[指|さ]す。"
+        }
+      ],
+      "correct": 0,
+      "source": {
+        "title": "[日本大百科全書|にっぽんだいひゃっかぜんしょ]「[換羽|かんう]」",
+        "url": "https://kotobank.jp/word/%E6%8F%9B%E7%BE%BD-48449",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k092",
+      "category": "換羽・羽衣",
+      "level": 3,
+      "prompt": "[繁殖期|はんしょくき]とは[別|べつ]の[季節|きせつ]に[見|み]られる[羽衣|うい]を[一般|いっぱん]に[何|なん]という？",
+      "options": [
+        {
+          "label": "[冬羽|ふゆばね]",
+          "explanation": "[一般|いっぱん]に[非繁殖期|ひはんしょくき]の[姿|すがた]を[指|さ]す。"
+        },
+        {
+          "label": "[幼羽|ようう]",
+          "explanation": "ひなの[綿毛|わたげ]の[後|あと]などに[現|あらわ]れる[初期|しょき]の[羽衣|うい]。"
+        },
+        {
+          "label": "[夏羽|なつばね]",
+          "explanation": "[一般|いっぱん]に[繁殖期|はんしょくき]に[対応|たいおう]する[姿|すがた]。その[時期|じき]は[種|しゅ]で[異|こと]なる。"
+        },
+        {
+          "label": "[成鳥羽|せいちょうう]",
+          "explanation": "[成鳥|せいちょう]の[特徴|とくちょう]をもつ[羽衣|うい]。"
+        }
+      ],
+      "correct": 0,
+      "source": {
+        "title": "[日本大百科全書|にっぽんだいひゃっかぜんしょ]「[換羽|かんう]」",
+        "url": "https://kotobank.jp/word/%E6%8F%9B%E7%BE%BD-48449",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "k009",
+      "category": "生態・行動",
+      "level": 3,
+      "prompt": "コガモのオスがメスの[前|まえ]で[首|くび]を[動|うご]かし、[尻|しり]を[上|あ]げる[行動|こうどう]の[目的|もくてき]は？",
+      "options": [
+        {
+          "label": "[採餌|さいじ]",
+          "explanation": "えさを[得|え]る[行動|こうどう]とは[異|こと]なる。"
+        },
+        {
+          "label": "[休息|きゅうそく]",
+          "explanation": "この[動作|どうさ]は[休|やす]むためではない。"
+        },
+        {
+          "label": "[換羽|かんう]",
+          "explanation": "[羽|はね]が[生|は]え[替|か]わること。"
+        },
+        {
+          "label": "[求愛|きゅうあい]",
+          "explanation": "メスへのアピール。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "[新潟県|にいがたけん]「[展示鳥類剥製|てんじちょうるいはくせい]（コガモ）」",
+        "url": "https://www.pref.niigata.lg.jp/sec/kankyotaisaku/1356908739508.html",
+        "checked": "2026-12-17"
+      }
+    },
+    {
+      "id": "k015",
+      "category": "生態・行動",
+      "level": 3,
+      "prompt": "[秋|あき]に[聞|き]かれるモズの[高鳴|たかな]きは[何|なん]のため？",
+      "options": [
+        {
+          "label": "[群|む]れの[仲間|なかま]を[呼|よ]び[寄|よ]せる",
+          "explanation": "[秋|あき]はむしろ[他|ほか]のモズに[距離|きょり]をとらせる。"
+        },
+        {
+          "label": "[冬|ふゆ]の[縄張|なわば]りを[守|まも]る",
+          "explanation": "[高|たか]い[枝|えだ]などから[声|こえ]を[響|ひび]かせ、ほかのモズに[自分|じぶん]の[居場所|いばしょ]を[知|し]らせる。"
+        },
+        {
+          "label": "ひなにえさの[場所|ばしょ]を[教|おし]える",
+          "explanation": "[秋|あき]の[高鳴|たかな]きは[子育|こそだ]ての[時期|じき]から[外|はず]れる。"
+        },
+        {
+          "label": "つがいの[相手|あいて]を[呼|よ]ぶ",
+          "explanation": "[秋|あき]にはオスもメスもそれぞれ[場所|ばしょ]を[確保|かくほ]する。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "[日本野鳥|にほんやちょう]の[会|かい]「[身近|みぢか]な[野鳥|やちょう]と[季節|きせつ]の[野鳥|やちょう]」",
+        "url": "https://www.wbsj.org/activity/spread-and-education/bbw/enjoy/",
+        "checked": "2026-12-17"
+      }
+    },
+    {
+      "id": "v8k081",
+      "category": "生態・行動",
+      "level": 3,
+      "prompt": "[翼|つばさ]をあまり[動|うご]かさず、[高度|こうど]を[少|すこ]しずつ[失|うしな]いながら[前進|ぜんしん]する[飛|と]び[方|かた]は？",
+      "options": [
+        {
+          "label": "[帆翔|はんしょう]",
+          "explanation": "[上昇気流|じょうしょうきりゅう]を[利用|りよう]して[高度|こうど]を[保|たも]ったり[上|あ]げたりする。"
+        },
+        {
+          "label": "ホバリング",
+          "explanation": "[羽|は]ばたきや[風|かぜ]を[使|つか]い[位置|いち]を[保|たも]つ。"
+        },
+        {
+          "label": "[滑空|かっくう]",
+          "explanation": "[翼|つばさ]を[広|ひろ]げて[空気|くうき]の[中|なか]を[滑|すべ]るように[飛|と]ぶ。"
+        },
+        {
+          "label": "はばたき[飛行|ひこう]",
+          "explanation": "[翼|つばさ]を[上下|じょうげ]させて[前進|ぜんしん]する。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "[北海道大学|ほっかいどうだいがく]「[鳥類|ちょうるい]」",
+        "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/bird-j.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k082",
+      "category": "生態・行動",
+      "level": 3,
+      "prompt": "[上昇気流|じょうしょうきりゅう]に[乗|の]って、[長|なが]く[羽|は]ばたかず[飛|と]ぶことは？",
+      "options": [
+        {
+          "label": "[滑空|かっくう]",
+          "explanation": "[翼|つばさ]を[広|ひろ]げて[空気|くうき]の[中|なか]を[滑|すべ]るように[飛|と]ぶ。"
+        },
+        {
+          "label": "[帆翔|はんしょう]",
+          "explanation": "[上昇気流|じょうしょうきりゅう]を[利用|りよう]して[高度|こうど]を[保|たも]ったり[上|あ]げたりする。"
+        },
+        {
+          "label": "ホバリング",
+          "explanation": "[羽|は]ばたきや[風|かぜ]を[使|つか]い[位置|いち]を[保|たも]つ。"
+        },
+        {
+          "label": "はばたき[飛行|ひこう]",
+          "explanation": "[翼|つばさ]を[上下|じょうげ]させて[前進|ぜんしん]する。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "[北海道大学|ほっかいどうだいがく]「[鳥類|ちょうるい]」",
+        "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/bird-j.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k083",
+      "category": "生態・行動",
+      "level": 3,
+      "prompt": "[獲物|えもの]をねらい、[地上|ちじょう]から[見|み]てほぼ[同|おな]じ[位置|いち]にとどまる[飛|と]び[方|かた]は？",
+      "options": [
+        {
+          "label": "ホバリング",
+          "explanation": "[羽|は]ばたきや[風|かぜ]を[使|つか]い[位置|いち]を[保|たも]つ。"
+        },
+        {
+          "label": "はばたき[飛行|ひこう]",
+          "explanation": "[翼|つばさ]を[上下|じょうげ]させて[前進|ぜんしん]する。"
+        },
+        {
+          "label": "[滑空|かっくう]",
+          "explanation": "[翼|つばさ]を[広|ひろ]げて[空気|くうき]の[中|なか]を[滑|すべ]るように[飛|と]ぶ。"
+        },
+        {
+          "label": "[帆翔|はんしょう]",
+          "explanation": "[上昇気流|じょうしょうきりゅう]を[利用|りよう]して[高度|こうど]を[保|たも]ったり[上|あ]げたりする。"
+        }
+      ],
+      "correct": 0,
+      "source": {
+        "title": "[北海道大学|ほっかいどうだいがく]「[鳥類|ちょうるい]」",
+        "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/bird-j.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k097",
+      "category": "繁殖・子育て",
+      "level": 3,
+      "prompt": "カイツブリの[代表的|だいひょうてき]な[巣|す]の[作|つく]り[方|かた]は？",
+      "options": [
+        {
+          "label": "[木|き]の[穴|あな]に[巣材|すざい]を[運|はこ]ぶ",
+          "explanation": "[自然|しぜん]の[樹洞|じゅどう]や[他|ほか]の[鳥|とり]が[開|あ]けた[穴|あな]を[利用|りよう]する。"
+        },
+        {
+          "label": "クモの[糸|いと]などで[草|くさ]をまとめる",
+          "explanation": "[草地|くさち]の[葉|は]などを[利用|りよう]した[巣|す]をつくる。"
+        },
+        {
+          "label": "[水草|みずくさ]を[積|つ]んで[水面|すいめん]に[巣|す]をつくる",
+          "explanation": "[浮|う]き[巣|す]を[利用|りよう]する。"
+        },
+        {
+          "label": "[泥|どろ]などを[集|あつ]め、[崖|がけ]や[建物|たてもの]につける",
+          "explanation": "[崖|がけ]や[橋|はし]、[建物|たてもの]などに[集団|しゅうだん]で[繁殖|はんしょく]することがある。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "サントリー「カイツブリ」",
+        "url": "https://www.suntory.co.jp/eco/birds/encyclopedia/detail/1402.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k098",
+      "category": "繁殖・子育て",
+      "level": 3,
+      "prompt": "ヤマガラが[巣|す]に[利用|りよう]することが[多|おお]いのは？",
+      "options": [
+        {
+          "label": "[木|き]の[穴|あな]に[巣材|すざい]を[運|はこ]ぶ",
+          "explanation": "[自然|しぜん]の[樹洞|じゅどう]や[他|ほか]の[鳥|とり]が[開|あ]けた[穴|あな]を[利用|りよう]する。"
+        },
+        {
+          "label": "[水草|みずくさ]を[積|つ]んで[水面|すいめん]に[巣|す]をつくる",
+          "explanation": "[浮|う]き[巣|す]を[利用|りよう]する。"
+        },
+        {
+          "label": "[泥|どろ]などを[集|あつ]め、[崖|がけ]や[建物|たてもの]につける",
+          "explanation": "[崖|がけ]や[橋|はし]、[建物|たてもの]などに[集団|しゅうだん]で[繁殖|はんしょく]することがある。"
+        },
+        {
+          "label": "クモの[糸|いと]などで[草|くさ]をまとめる",
+          "explanation": "[草地|くさち]の[葉|は]などを[利用|りよう]した[巣|す]をつくる。"
+        }
+      ],
+      "correct": 0,
+      "source": {
+        "title": "サントリー「ヤマガラ」",
+        "url": "https://www.suntory.co.jp/eco/birds/encyclopedia/detail/4085.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k099",
+      "category": "繁殖・子育て",
+      "level": 3,
+      "prompt": "セッカが[草地|くさち]で[巣|す]をつくるときに[行|おこな]うのは？",
+      "options": [
+        {
+          "label": "[水草|みずくさ]を[積|つ]んで[水面|すいめん]に[巣|す]をつくる",
+          "explanation": "[浮|う]き[巣|す]を[利用|りよう]する。"
+        },
+        {
+          "label": "[泥|どろ]などを[集|あつ]め、[崖|がけ]や[建物|たてもの]につける",
+          "explanation": "[崖|がけ]や[橋|はし]、[建物|たてもの]などに[集団|しゅうだん]で[繁殖|はんしょく]することがある。"
+        },
+        {
+          "label": "クモの[糸|いと]などで[草|くさ]をまとめる",
+          "explanation": "[草地|くさち]の[葉|は]などを[利用|りよう]した[巣|す]をつくる。"
+        },
+        {
+          "label": "[木|き]の[穴|あな]に[巣材|すざい]を[運|はこ]ぶ",
+          "explanation": "[自然|しぜん]の[樹洞|じゅどう]や[他|ほか]の[鳥|とり]が[開|あ]けた[穴|あな]を[利用|りよう]する。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "サントリー「セッカ」",
+        "url": "https://www.suntory.co.jp/eco/birds/encyclopedia/detail/4535.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k100",
+      "category": "繁殖・子育て",
+      "level": 3,
+      "prompt": "イワツバメの[典型的|てんけいてき]な[巣|す]の[材料|ざいりょう]と[場所|ばしょ]は？",
+      "options": [
+        {
+          "label": "[水草|みずくさ]を[積|つ]んで[水面|すいめん]に[巣|す]をつくる",
+          "explanation": "[浮|う]き[巣|す]を[利用|りよう]する。"
+        },
+        {
+          "label": "クモの[糸|いと]などで[草|くさ]をまとめる",
+          "explanation": "[草地|くさち]の[葉|は]などを[利用|りよう]した[巣|す]をつくる。"
+        },
+        {
+          "label": "[泥|どろ]などを[集|あつ]め、[崖|がけ]や[建物|たてもの]につける",
+          "explanation": "[崖|がけ]や[橋|はし]、[建物|たてもの]などに[集団|しゅうだん]で[繁殖|はんしょく]することがある。"
+        },
+        {
+          "label": "[木|き]の[穴|あな]に[巣材|すざい]を[運|はこ]ぶ",
+          "explanation": "[自然|しぜん]の[樹洞|じゅどう]や[他|ほか]の[鳥|とり]が[開|あ]けた[穴|あな]を[利用|りよう]する。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "サントリー「イワツバメ」",
+        "url": "https://www.suntory.co.jp/eco/birds/encyclopedia/detail/4525.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "k025",
+      "category": "識別・比較",
+      "level": 3,
+      "prompt": "ハシボソガラスのほうがハシブトガラスより、[横|よこ]から[見|み]たときにどう[見|み]える？",
+      "options": [
+        {
+          "label": "[嘴|くちばし]が[太|ふと]く[額|ひたい]が[出|で]っぱる",
+          "explanation": "ハシブトガラスに[多|おお]い[組|く]み[合|あ]わせ。"
+        },
+        {
+          "label": "[嘴|くちばし]が[細|ほそ]く[額|ひたい]の[出|で]っぱりが[少|すく]ない",
+          "explanation": "[横顔|よこがお]を[見比|みくら]べると[手掛|てが]かりになる。"
+        },
+        {
+          "label": "[嘴|くちばし]が[細|ほそ]く[額|ひたい]が[出|で]っぱる",
+          "explanation": "[嘴|くちばし]の[太|ふと]さは[合|あ]うが、[額|ひたい]はなだらか。"
+        },
+        {
+          "label": "[嘴|くちばし]が[太|ふと]く[額|ひたい]がなだらか",
+          "explanation": "[額|ひたい]は[合|あ]うが、[嘴|くちばし]はより[細|ほそ]い。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "BIRD FAN「ハシボソガラス」",
+        "url": "https://www.birdfan.net/corvus_corone/",
+        "checked": "2026-12-17"
+      }
+    },
+    {
+      "id": "v8k077",
+      "category": "識別・比較",
+      "level": 3,
+      "prompt": "[鳥|とり]の[目|め]の[上|うえ]を[前後|ぜんご]に[走|はし]る[線状|せんじょう]の[模様|もよう]は？",
+      "options": [
+        {
+          "label": "[過眼線|かがんせん]",
+          "explanation": "[目|め]を[横切|よこぎ]るような[線|せん]。"
+        },
+        {
+          "label": "[翼帯|よくたい]",
+          "explanation": "[翼|つばさ]に[横切|よこぎ]る[帯状|おびじょう]の[模様|もよう]。"
+        },
+        {
+          "label": "[眉斑|びはん]",
+          "explanation": "[目|め]の[上|うえ]の[色|いろ]の[帯|おび]。"
+        },
+        {
+          "label": "アイリング",
+          "explanation": "[目|め]の[周囲|しゅうい]を[囲|かこ]む[模様|もよう]。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "[北海道大学|ほっかいどうだいがく]「[鳥類|ちょうるい]」",
+        "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/bird-j.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k078",
+      "category": "識別・比較",
+      "level": 3,
+      "prompt": "[目|め]を[通|とお]って[後頭部|こうとうぶ]の[方|ほう]にのびる[線|せん]は？",
+      "options": [
+        {
+          "label": "[眉斑|びはん]",
+          "explanation": "[目|め]の[上|うえ]の[色|いろ]の[帯|おび]。"
+        },
+        {
+          "label": "アイリング",
+          "explanation": "[目|め]の[周囲|しゅうい]を[囲|かこ]む[模様|もよう]。"
+        },
+        {
+          "label": "[過眼線|かがんせん]",
+          "explanation": "[目|め]を[横切|よこぎ]るような[線|せん]。"
+        },
+        {
+          "label": "[翼帯|よくたい]",
+          "explanation": "[翼|つばさ]に[横切|よこぎ]る[帯状|おびじょう]の[模様|もよう]。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "[北海道大学|ほっかいどうだいがく]「[鳥類|ちょうるい]」",
+        "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/bird-j.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k079",
+      "category": "識別・比較",
+      "level": 3,
+      "prompt": "[鳥|とり]の[目|め]の[周囲|しゅうい]にある[輪状|りんじょう]の[模様|もよう]は？",
+      "options": [
+        {
+          "label": "[翼帯|よくたい]",
+          "explanation": "[翼|つばさ]に[横切|よこぎ]る[帯状|おびじょう]の[模様|もよう]。"
+        },
+        {
+          "label": "アイリング",
+          "explanation": "[目|め]の[周囲|しゅうい]を[囲|かこ]む[模様|もよう]。"
+        },
+        {
+          "label": "[眉斑|びはん]",
+          "explanation": "[目|め]の[上|うえ]の[色|いろ]の[帯|おび]。"
+        },
+        {
+          "label": "[過眼線|かがんせん]",
+          "explanation": "[目|め]を[横切|よこぎ]るような[線|せん]。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "[北海道大学|ほっかいどうだいがく]「[鳥類|ちょうるい]」",
+        "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/dct/bird-j.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k080",
+      "category": "識別・比較",
+      "level": 3,
+      "prompt": "[雨覆|あまおおい]の[先端|せんたん]などが[一列|いちれつ]に[並|なら]んで、たたんだ[翼|つばさ]に[現|あらわ]れる[筋|すじ]をどう[呼|よ]ぶ？",
+      "options": [
+        {
+          "label": "[翼帯|よくたい]",
+          "explanation": "[翼|つばさ]に[横切|よこぎ]る[帯状|おびじょう]の[模様|もよう]。"
+        },
+        {
+          "label": "[眉斑|びはん]",
+          "explanation": "[目|め]の[上|うえ]の[色|いろ]の[帯|おび]。"
+        },
+        {
+          "label": "[過眼線|かがんせん]",
+          "explanation": "[目|め]を[横切|よこぎ]るような[線|せん]。"
+        },
+        {
+          "label": "アイリング",
+          "explanation": "[目|め]の[周囲|しゅうい]を[囲|かこ]む[模様|もよう]。"
+        }
+      ],
+      "correct": 0,
+      "source": {
+        "title": "Cornell Lab – Bird ID Skills: Field Marks",
+        "url": "https://www.allaboutbirds.org/news/bird-id-skills-field-marks/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k093",
+      "category": "食べ物・採食",
+      "level": 3,
+      "prompt": "カワセミに[典型的|てんけいてき]なえさのとり[方|かた]は？",
+      "options": [
+        {
+          "label": "[水|みず]に[飛|と]び[込|こ]み、くちばしで[捕|と]る",
+          "explanation": "カワセミは[水中|すいちゅう]の[魚|さかな]などを[口|くち]でくわえる。"
+        },
+        {
+          "label": "[幹|みき]を[下|した]から[上|うえ]へ[登|のぼ]り、[隙間|すきま]を[探|さぐ]る",
+          "explanation": "[樹皮|じゅひ]にひそむ[虫|むし]などを[探|さが]す。"
+        },
+        {
+          "label": "[空中|くうちゅう]から[急降下|きゅうこうか]して[足|あし]でつかむ",
+          "explanation": "ミサゴは[魚食|ぎょしょく]の[猛禽類|もうきんるい]。"
+        },
+        {
+          "label": "[空中|くうちゅう]で[虫|むし]を[捕|と]り、[枝|えだ]へ[戻|もど]る",
+          "explanation": "[飛|と]んでいる[虫|むし]を[狙|ねら]う[行動|こうどう]。"
+        }
+      ],
+      "correct": 0,
+      "source": {
+        "title": "サントリー「カワセミ」",
+        "url": "https://www.suntory.co.jp/eco/birds/encyclopedia/detail/1408.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k094",
+      "category": "食べ物・採食",
+      "level": 3,
+      "prompt": "ミサゴに[典型的|てんけいてき]なえさのとり[方|かた]は？",
+      "options": [
+        {
+          "label": "[幹|みき]を[下|した]から[上|うえ]へ[登|のぼ]り、[隙間|すきま]を[探|さぐ]る",
+          "explanation": "[樹皮|じゅひ]にひそむ[虫|むし]などを[探|さが]す。"
+        },
+        {
+          "label": "[空中|くうちゅう]から[急降下|きゅうこうか]して[足|あし]でつかむ",
+          "explanation": "ミサゴは[魚食|ぎょしょく]の[猛禽類|もうきんるい]。"
+        },
+        {
+          "label": "[空中|くうちゅう]で[虫|むし]を[捕|と]り、[枝|えだ]へ[戻|もど]る",
+          "explanation": "[飛|と]んでいる[虫|むし]を[狙|ねら]う[行動|こうどう]。"
+        },
+        {
+          "label": "[水|みず]に[飛|と]び[込|こ]み、くちばしで[捕|と]る",
+          "explanation": "カワセミは[水中|すいちゅう]の[魚|さかな]などを[口|くち]でくわえる。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "サントリー「ミサゴ」",
+        "url": "https://www.suntory.co.jp/eco/birds/encyclopedia/detail/1496.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k095",
+      "category": "食べ物・採食",
+      "level": 3,
+      "prompt": "コサメビタキに[典型的|てんけいてき]なえさのとり[方|かた]は？",
+      "options": [
+        {
+          "label": "[空中|くうちゅう]で[虫|むし]を[捕|と]り、[枝|えだ]へ[戻|もど]る",
+          "explanation": "[飛|と]んでいる[虫|むし]を[狙|ねら]う[行動|こうどう]。"
+        },
+        {
+          "label": "[空中|くうちゅう]から[急降下|きゅうこうか]して[足|あし]でつかむ",
+          "explanation": "ミサゴは[魚食|ぎょしょく]の[猛禽類|もうきんるい]。"
+        },
+        {
+          "label": "[幹|みき]を[下|した]から[上|うえ]へ[登|のぼ]り、[隙間|すきま]を[探|さぐ]る",
+          "explanation": "[樹皮|じゅひ]にひそむ[虫|むし]などを[探|さが]す。"
+        },
+        {
+          "label": "[水|みず]に[飛|と]び[込|こ]み、くちばしで[捕|と]る",
+          "explanation": "カワセミは[水中|すいちゅう]の[魚|さかな]などを[口|くち]でくわえる。"
+        }
+      ],
+      "correct": 0,
+      "source": {
+        "title": "サントリー「コサメビタキ」",
+        "url": "https://www.suntory.co.jp/eco/birds/encyclopedia/detail/1521.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k096",
+      "category": "食べ物・採食",
+      "level": 3,
+      "prompt": "キバシリが[林|はやし]でえさを[探|さが]すときの[典型的|てんけいてき]な[行動|こうどう]は？",
+      "options": [
+        {
+          "label": "[空中|くうちゅう]から[急降下|きゅうこうか]して[足|あし]でつかむ",
+          "explanation": "ミサゴは[魚食|ぎょしょく]の[猛禽類|もうきんるい]。"
+        },
+        {
+          "label": "[水|みず]に[飛|と]び[込|こ]み、くちばしで[捕|と]る",
+          "explanation": "カワセミは[水中|すいちゅう]の[魚|さかな]などを[口|くち]でくわえる。"
+        },
+        {
+          "label": "[幹|みき]を[下|した]から[上|うえ]へ[登|のぼ]り、[隙間|すきま]を[探|さぐ]る",
+          "explanation": "[樹皮|じゅひ]にひそむ[虫|むし]などを[探|さが]す。"
+        },
+        {
+          "label": "[空中|くうちゅう]で[虫|むし]を[捕|と]り、[枝|えだ]へ[戻|もど]る",
+          "explanation": "[飛|と]んでいる[虫|むし]を[狙|ねら]う[行動|こうどう]。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "サントリー「キバシリ」",
+        "url": "https://www.suntory.co.jp/eco/birds/encyclopedia/detail/1413.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k105",
+      "category": "形態・部位",
+      "level": 4,
+      "prompt": "[羽弁|うべん]の[中央|ちゅうおう]を[先端|せんたん]まで[縦|たて]に[走|はし]る[部分|ぶぶん]は？",
+      "options": [
+        {
+          "label": "[羽小枝|うしょうし]",
+          "explanation": "[羽枝|うし]に[付|つ]く[細|ほそ]い[枝|えだ]で、かぎをもつものもある。"
+        },
+        {
+          "label": "[羽軸|うじく]",
+          "explanation": "[羽|はね]の[主|おも]な[軸|じく]で、[羽枝|うし]が[並|なら]ぶ。"
+        },
+        {
+          "label": "[羽弁|うべん]",
+          "explanation": "[羽枝|うし]と[羽小枝|うしょうし]がつくる[面|めん]。"
+        },
+        {
+          "label": "[羽枝|うし]",
+          "explanation": "[羽軸|うじく]から[分|わ]かれる[構造|こうぞう]。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "[平凡社|へいぼんしゃ]・[日本大百科全書|にっぽんだいひゃっかぜんしょ]ほか「[羽毛|うもう]」",
+        "url": "https://kotobank.jp/word/%E7%BE%BD%E6%AF%9B-35254",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k106",
+      "category": "形態・部位",
+      "level": 4,
+      "prompt": "[一本|いっぽん]の[羽軸|うじく]から[左右|さゆう]へ[枝分|えだわ]かれする[部分|ぶぶん]は？",
+      "options": [
+        {
+          "label": "[羽軸|うじく]",
+          "explanation": "[羽|はね]の[主|おも]な[軸|じく]で、[羽枝|うし]が[並|なら]ぶ。"
+        },
+        {
+          "label": "[羽弁|うべん]",
+          "explanation": "[羽枝|うし]と[羽小枝|うしょうし]がつくる[面|めん]。"
+        },
+        {
+          "label": "[羽小枝|うしょうし]",
+          "explanation": "[羽枝|うし]に[付|つ]く[細|ほそ]い[枝|えだ]で、かぎをもつものもある。"
+        },
+        {
+          "label": "[羽枝|うし]",
+          "explanation": "[羽軸|うじく]から[分|わ]かれる[構造|こうぞう]。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "[平凡社|へいぼんしゃ]・[日本大百科全書|にっぽんだいひゃっかぜんしょ]ほか「[羽毛|うもう]」",
+        "url": "https://kotobank.jp/word/%E7%BE%BD%E6%AF%9B-35254",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k107",
+      "category": "形態・部位",
+      "level": 4,
+      "prompt": "[羽枝|うし]からさらに[細|こま]かく[枝分|えだわ]かれする[構造|こうぞう]は？",
+      "options": [
+        {
+          "label": "[羽弁|うべん]",
+          "explanation": "[羽枝|うし]と[羽小枝|うしょうし]がつくる[面|めん]。"
+        },
+        {
+          "label": "[羽枝|うし]",
+          "explanation": "[羽軸|うじく]から[分|わ]かれる[構造|こうぞう]。"
+        },
+        {
+          "label": "[羽小枝|うしょうし]",
+          "explanation": "[羽枝|うし]に[付|つ]く[細|ほそ]い[枝|えだ]で、かぎをもつものもある。"
+        },
+        {
+          "label": "[羽軸|うじく]",
+          "explanation": "[羽|はね]の[主|おも]な[軸|じく]で、[羽枝|うし]が[並|なら]ぶ。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "[平凡社|へいぼんしゃ]・[日本大百科全書|にっぽんだいひゃっかぜんしょ]ほか「[羽毛|うもう]」",
+        "url": "https://kotobank.jp/word/%E7%BE%BD%E6%AF%9B-35254",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k108",
+      "category": "形態・部位",
+      "level": 4,
+      "prompt": "[羽軸|うじく]の[両側|りょうがわ]に[広|ひろ]がる、[平|たい]らな[羽|はね]の[面|めん]は？",
+      "options": [
+        {
+          "label": "[羽小枝|うしょうし]",
+          "explanation": "[羽枝|うし]に[付|つ]く[細|ほそ]い[枝|えだ]で、かぎをもつものもある。"
+        },
+        {
+          "label": "[羽枝|うし]",
+          "explanation": "[羽軸|うじく]から[分|わ]かれる[構造|こうぞう]。"
+        },
+        {
+          "label": "[羽軸|うじく]",
+          "explanation": "[羽|はね]の[主|おも]な[軸|じく]で、[羽枝|うし]が[並|なら]ぶ。"
+        },
+        {
+          "label": "[羽弁|うべん]",
+          "explanation": "[羽枝|うし]と[羽小枝|うしょうし]がつくる[面|めん]。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "[平凡社|へいぼんしゃ]・[日本大百科全書|にっぽんだいひゃっかぜんしょ]ほか「[羽毛|うもう]」",
+        "url": "https://kotobank.jp/word/%E7%BE%BD%E6%AF%9B-35254",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k109",
+      "category": "形態・部位",
+      "level": 4,
+      "prompt": "[体|からだ]の[表面|ひょうめん]を[覆|おお]う、しっかりした[形|かたち]をもつ[羽|はね]の[種類|しゅるい]は？",
+      "options": [
+        {
+          "label": "[綿羽|めんう]",
+          "explanation": "[羽枝|うし]が[柔|やわ]らかく、[密|みつ]に[結合|けつごう]していない。"
+        },
+        {
+          "label": "[糸状羽|しじょうう]",
+          "explanation": "[羽毛|うもう]の[位置|いち]を[感|かん]じ[取|と]る[働|はたら]きがある。"
+        },
+        {
+          "label": "[正羽|せいう]",
+          "explanation": "[羽弁|うべん]が[整|ととの]った[羽|はね]で、[風切羽|かざきりばね]なども[含|ふく]む。"
+        },
+        {
+          "label": "[半綿羽|はんめんう]",
+          "explanation": "[発達|はったつ]した[羽軸|うじく]とふわふわの[羽枝|うし]をもつ。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "[京都市動物園|きょうとしどうぶつえん]「[鳥|とり]って[不思議|ふしぎ]３ [羽|はね]」",
+        "url": "https://zoo.city.kyoto.lg.jp/zoo/enjoy/blog/rescue-blog/20200327-38994.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k110",
+      "category": "形態・部位",
+      "level": 4,
+      "prompt": "[正羽|せいう]の[下|した]にあり、[空気|くうき]をためて[保温|ほおん]する[羽|はね]は？",
+      "options": [
+        {
+          "label": "[半綿羽|はんめんう]",
+          "explanation": "[発達|はったつ]した[羽軸|うじく]とふわふわの[羽枝|うし]をもつ。"
+        },
+        {
+          "label": "[糸状羽|しじょうう]",
+          "explanation": "[羽毛|うもう]の[位置|いち]を[感|かん]じ[取|と]る[働|はたら]きがある。"
+        },
+        {
+          "label": "[正羽|せいう]",
+          "explanation": "[羽弁|うべん]が[整|ととの]った[羽|はね]で、[風切羽|かざきりばね]なども[含|ふく]む。"
+        },
+        {
+          "label": "[綿羽|めんう]",
+          "explanation": "[羽枝|うし]が[柔|やわ]らかく、[密|みつ]に[結合|けつごう]していない。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "Cornell Lab – Everything You Need To Know About Feathers",
+        "url": "https://academy.allaboutbirds.org/feathers-article/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k111",
+      "category": "形態・部位",
+      "level": 4,
+      "prompt": "[正羽|せいう]に[似|に]た[長|なが]い[羽軸|うじく]をもち、[羽枝|うし]は[互|たが]いにかみ[合|あ]わずふわふわしている[羽|はね]は？",
+      "options": [
+        {
+          "label": "[糸状羽|しじょうう]",
+          "explanation": "[羽毛|うもう]の[位置|いち]を[感|かん]じ[取|と]る[働|はたら]きがある。"
+        },
+        {
+          "label": "[綿羽|めんう]",
+          "explanation": "[羽枝|うし]が[柔|やわ]らかく、[密|みつ]に[結合|けつごう]していない。"
+        },
+        {
+          "label": "[正羽|せいう]",
+          "explanation": "[羽弁|うべん]が[整|ととの]った[羽|はね]で、[風切羽|かざきりばね]なども[含|ふく]む。"
+        },
+        {
+          "label": "[半綿羽|はんめんう]",
+          "explanation": "[発達|はったつ]した[羽軸|うじく]とふわふわの[羽枝|うし]をもつ。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "Cornell Lab – Everything You Need To Know About Feathers",
+        "url": "https://academy.allaboutbirds.org/feathers-article/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k112",
+      "category": "形態・部位",
+      "level": 4,
+      "prompt": "ほかの[羽|はね]の[根元|ねもと]のそばに[生|は]え、[羽|はね]の[動|うご]きを[感|かん]じ[取|と]るのに[役立|やくだ]つのは？",
+      "options": [
+        {
+          "label": "[正羽|せいう]",
+          "explanation": "[羽弁|うべん]が[整|ととの]った[羽|はね]で、[風切羽|かざきりばね]なども[含|ふく]む。"
+        },
+        {
+          "label": "[糸状羽|しじょうう]",
+          "explanation": "[羽毛|うもう]の[位置|いち]を[感|かん]じ[取|と]る[働|はたら]きがある。"
+        },
+        {
+          "label": "[綿羽|めんう]",
+          "explanation": "[羽枝|うし]が[柔|やわ]らかく、[密|みつ]に[結合|けつごう]していない。"
+        },
+        {
+          "label": "[半綿羽|はんめんう]",
+          "explanation": "[発達|はったつ]した[羽軸|うじく]とふわふわの[羽枝|うし]をもつ。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "Cornell Lab – Everything You Need To Know About Feathers",
+        "url": "https://academy.allaboutbirds.org/feathers-article/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k113",
+      "category": "形態・部位",
+      "level": 4,
+      "prompt": "[水|みず]かきがなく、[枝|えだ]をつかむときに１[本|ぽん]だけが[後|うし]ろを[向|む]く[足|あし]の[型|かた]は？",
+      "options": [
+        {
+          "label": "[弁足|べんそく]",
+          "explanation": "カイツブリなどの[指|ゆび]の[側面|そくめん]に[膜|まく]がある。"
+        },
+        {
+          "label": "[三前趾足|さんぜんしそく]",
+          "explanation": "[多|おお]くの[小鳥|ことり]で[見|み]られ、[枝|えだ]をつかみやすい。"
+        },
+        {
+          "label": "[蹼足|ぼくそく]",
+          "explanation": "[水|みず]をかく[面|めん]を[広|ひろ]くする。"
+        },
+        {
+          "label": "[全蹼足|ぜんぼくそく]",
+          "explanation": "ウの[仲間|なかま]などに[見|み]られる。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "[京都市動物園|きょうとしどうぶつえん]「[鳥|とり]の[足指|あしゆび]は[何本|なんぼん]？」",
+        "url": "https://zoo.city.kyoto.lg.jp/zoo/enjoy/blog/rescue-blog/20180109-28185.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k114",
+      "category": "形態・部位",
+      "level": 4,
+      "prompt": "[後|うし]ろの[指|ゆび]が[独立|どくりつ]し、[前|まえ]の３[本|ぼん]の[間|あいだ]だけに[水|みず]かきがある[足|あし]は？",
+      "options": [
+        {
+          "label": "[全蹼足|ぜんぼくそく]",
+          "explanation": "ウの[仲間|なかま]などに[見|み]られる。"
+        },
+        {
+          "label": "[三前趾足|さんぜんしそく]",
+          "explanation": "[多|おお]くの[小鳥|ことり]で[見|み]られ、[枝|えだ]をつかみやすい。"
+        },
+        {
+          "label": "[弁足|べんそく]",
+          "explanation": "カイツブリなどの[指|ゆび]の[側面|そくめん]に[膜|まく]がある。"
+        },
+        {
+          "label": "[蹼足|ぼくそく]",
+          "explanation": "[水|みず]をかく[面|めん]を[広|ひろ]くする。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "[京都市動物園|きょうとしどうぶつえん]「[鳥|とり]の[足指|あしゆび]は[何本|なんぼん]？」",
+        "url": "https://zoo.city.kyoto.lg.jp/zoo/enjoy/blog/rescue-blog/20180109-28185.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k115",
+      "category": "形態・部位",
+      "level": 4,
+      "prompt": "４[本|ほん]すべての[指|ゆび]が[水|みず]かきでつながる[足|あし]は？",
+      "options": [
+        {
+          "label": "[三前趾足|さんぜんしそく]",
+          "explanation": "[多|おお]くの[小鳥|ことり]で[見|み]られ、[枝|えだ]をつかみやすい。"
+        },
+        {
+          "label": "[蹼足|ぼくそく]",
+          "explanation": "[水|みず]をかく[面|めん]を[広|ひろ]くする。"
+        },
+        {
+          "label": "[全蹼足|ぜんぼくそく]",
+          "explanation": "ウの[仲間|なかま]などに[見|み]られる。"
+        },
+        {
+          "label": "[弁足|べんそく]",
+          "explanation": "カイツブリなどの[指|ゆび]の[側面|そくめん]に[膜|まく]がある。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "[世界大百科事典|せかいだいひゃっかじてん]「[全蹼足|ぜんぼくそく]」",
+        "url": "https://kotobank.jp/word/%E5%85%A8%E8%B9%BC%E8%B6%B3-1354525",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k116",
+      "category": "形態・部位",
+      "level": 4,
+      "prompt": "[指|ゆび]の１[本|ぽん]１[本|ぽん]に[葉|は]のような[水|みず]かきがある[足|あし]は？",
+      "options": [
+        {
+          "label": "[全蹼足|ぜんぼくそく]",
+          "explanation": "ウの[仲間|なかま]などに[見|み]られる。"
+        },
+        {
+          "label": "[弁足|べんそく]",
+          "explanation": "カイツブリなどの[指|ゆび]の[側面|そくめん]に[膜|まく]がある。"
+        },
+        {
+          "label": "[三前趾足|さんぜんしそく]",
+          "explanation": "[多|おお]くの[小鳥|ことり]で[見|み]られ、[枝|えだ]をつかみやすい。"
+        },
+        {
+          "label": "[蹼足|ぼくそく]",
+          "explanation": "[水|みず]をかく[面|めん]を[広|ひろ]くする。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "[京都市動物園|きょうとしどうぶつえん]「[鳥|とり]の[足指|あしゆび]は[何本|なんぼん]？」",
+        "url": "https://zoo.city.kyoto.lg.jp/zoo/enjoy/blog/rescue-blog/20180109-28185.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "k012",
+      "category": "換羽・羽衣",
+      "level": 4,
+      "prompt": "[繁殖期|はんしょくき]のあと、[多|おお]くのカモのオスがメスに[似|に]た[地味|じみ]な[姿|すがた]になる。この[時期|じき]の[羽衣|うい]を[特|とく]にどう[呼|よ]ぶ？",
+      "options": [
+        {
+          "label": "[夏羽|なつばね]",
+          "explanation": "[一般|いっぱん]に[繁殖期|はんしょくき]に[対応|たいおう]する[姿|すがた]。その[時期|じき]は[種|しゅ]で[異|こと]なる。"
+        },
+        {
+          "label": "[幼羽|ようう]",
+          "explanation": "ひなの[綿毛|わたげ]の[後|あと]などに[現|あらわ]れる[初期|しょき]の[羽衣|うい]。"
+        },
+        {
+          "label": "[成鳥羽|せいちょうう]",
+          "explanation": "[成鳥|せいちょう]の[特徴|とくちょう]をもつ[羽衣|うい]。"
+        },
+        {
+          "label": "エクリプス",
+          "explanation": "[繁殖羽|はんしょくう]と[異|こと]なる[地味|じみ]な[羽衣|うい]。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "いきもののわ「カモはどう１[年|ねん]を[過|す]ごしてるの？」",
+        "url": "https://midori-ikimono.com/2024/02/09/kamo-no-sekai-2/",
+        "checked": "2026-12-17"
+      }
+    },
+    {
+      "id": "v8k121",
+      "category": "生態・行動",
+      "level": 4,
+      "prompt": "[呼吸|こきゅう]のたびにふくらんだりしぼんだりして、[肺|はい]に[空気|くうき]を[送|おく]るのは？",
+      "options": [
+        {
+          "label": "[鳴管|めいかん]",
+          "explanation": "[鳥|とり]の[発声器官|はっせいきかん]。ヒトの[喉頭|こうとう]とは[位置|いち]が[異|こと]なる。"
+        },
+        {
+          "label": "[気管|きかん]",
+          "explanation": "[空気|くうき]の[通|とお]り[道|みち]で、ふいごの[役割|やくわり]はない。"
+        },
+        {
+          "label": "[気嚢|きのう]",
+          "explanation": "[肺|はい]に[空気|くうき]を[流|なが]す[仕組|しく]みの[一部|いちぶ]。"
+        },
+        {
+          "label": "そのう（[嗉嚢|そのう]）",
+          "explanation": "[消化|しょうか]より、[食物|しょくもつ]の[一時的|いちじてき]な[貯蔵|ちょぞう]を[担|にな]うことが[多|おお]い。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "OpenStax – Concepts of Biology: Vertebrates",
+        "url": "https://openstax.org/books/concepts-biology/pages/15-6-vertebrates",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k122",
+      "category": "生態・行動",
+      "level": 4,
+      "prompt": "[羽|はね]をつくる[主|おも]なタンパク[質|しつ]は？",
+      "options": [
+        {
+          "label": "コラーゲン",
+          "explanation": "[腱|けん]などを[構成|こうせい]するタンパク[質|しつ]。"
+        },
+        {
+          "label": "ケラチン",
+          "explanation": "[羽毛|うもう]やくちばしの[表面|ひょうめん]などに[含|ふく]まれる。"
+        },
+        {
+          "label": "ヘモグロビン",
+          "explanation": "[血液|けつえき]の[中|なか]で[酸素|さんそ]を[運|はこ]ぶ。"
+        },
+        {
+          "label": "ミオグロビン",
+          "explanation": "[筋肉|きんにく]の[中|なか]で[酸素|さんそ]を[結合|けつごう]・[貯蔵|ちょぞう]する。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "OpenStax – Concepts of Biology: Vertebrates",
+        "url": "https://openstax.org/books/concepts-biology/pages/15-6-vertebrates",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "k014",
+      "category": "繁殖・子育て",
+      "level": 4,
+      "prompt": "ホトトギスがウグイスなどの[巣|す]に[卵|たまご]を[産|う]み、[相手|あいて]にひなを[育|そだ]てさせる[習性|しゅうせい]は？",
+      "options": [
+        {
+          "label": "[貯食|ちょしょく]",
+          "explanation": "[食物|しょくもつ]を[蓄|たくわ]えておくこと。"
+        },
+        {
+          "label": "[集団繁殖|しゅうだんはんしょく]",
+          "explanation": "[多|おお]くの[個体|こたい]が[近|ちか]い[場所|ばしょ]で[繁殖|はんしょく]すること。"
+        },
+        {
+          "label": "[托卵|たくらん]",
+          "explanation": "[別|べつ]の[個体|こたい]の[巣|す]へ[産卵|さんらん]し、[育雛|いくすう]を[任|まか]せる。"
+        },
+        {
+          "label": "[共同繁殖|きょうどうはんしょく]",
+          "explanation": "[繁殖|はんしょく]に[複数|ふくすう]の[個体|こたい]が[協力|きょうりょく]する[仕組|しく]み。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "サントリー「ホトトギス」",
+        "url": "https://www.suntory.co.jp/eco/birds/encyclopedia/detail/1490.html",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "k027",
+      "category": "識別・比較",
+      "level": 4,
+      "prompt": "[成鳥|せいちょう]のハクセキレイとセグロセキレイを[見分|みわ]けるとき、ハクセキレイの[典型的|てんけいてき]な[顔|かお]の[特徴|とくちょう]は？",
+      "options": [
+        {
+          "label": "[目|め]の[周|まわ]りに[赤|あか]い[輪|わ]がある",
+          "explanation": "[赤|あか]い[輪|わ]はこの２[種|しゅ]の[典型的|てんけいてき]な[識別点|しきべつてん]ではない。"
+        },
+        {
+          "label": "[耳羽|じう]は[黒|くろ]く[眉斑|びはん]だけが[白|しろ]い",
+          "explanation": "セグロセキレイに[近|ちか]い[特徴|とくちょう]。"
+        },
+        {
+          "label": "[顔|かお]が[黄色|きいろ]い",
+          "explanation": "[典型的|てんけいてき]な[成鳥|せいちょう]の[顔|かお]は[黄色|きいろ]くない。"
+        },
+        {
+          "label": "[耳羽|じう]も[白|しろ]い",
+          "explanation": "セグロセキレイより[顔|かお]の[白|しろ]い[範囲|はんい]が[広|ひろ]い。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "BIRD FAN「[野鳥|やちょう]の[見分|みわ]け[方|かた]」",
+        "url": "https://www.birdfan.net/identification/",
+        "checked": "2026-12-17"
+      }
+    },
+    {
+      "id": "k023",
+      "category": "形態・部位",
+      "level": 5,
+      "prompt": "[次列風切羽|じれつかざきりばね]が[主|おも]に[付着|ふちゃく]している[前腕|ぜんわん]の[骨|ほね]は？",
+      "options": [
+        {
+          "label": "[上腕骨|じょうわんこつ]",
+          "explanation": "[肩|かた]とひじの[間|あいだ]にある。"
+        },
+        {
+          "label": "[叉骨|さこつ]",
+          "explanation": "[羽|は]ばたき[時|じ]に[肩|かた]を[支|ささ]える[骨|ほね]。"
+        },
+        {
+          "label": "[竜骨突起|りゅうこつとっき]",
+          "explanation": "[胸骨|きょうこつ]の[腹側|はらがわ]に[突出|とっしゅつ]する[部分|ぶぶん]。"
+        },
+        {
+          "label": "[尺骨|しゃっこつ]",
+          "explanation": "[前腕|ぜんわん]の[尺骨|しゃっこつ]につく。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "エキゾチックアニマル[情報室|じょうほうしつ]「[鳥|とり]の[羽毛|うもう]」",
+        "url": "https://www.exoinfo.jp/health/4757/",
+        "checked": "2026-12-17"
+      }
+    },
+    {
+      "id": "v8k133",
+      "category": "形態・部位",
+      "level": 5,
+      "prompt": "[大|おお]きな[飛翔筋|ひしょうきん]の[付着面|ふちゃくめん]を[広|ひろ]げる[胸骨|きょうこつ]の[突起|とっき]を[何|なん]という？",
+      "options": [
+        {
+          "label": "[叉骨|さこつ]",
+          "explanation": "[羽|は]ばたき[時|じ]に[肩|かた]を[支|ささ]える[骨|ほね]。"
+        },
+        {
+          "label": "[竜骨突起|りゅうこつとっき]",
+          "explanation": "[胸骨|きょうこつ]の[腹側|はらがわ]に[突出|とっしゅつ]する[部分|ぶぶん]。"
+        },
+        {
+          "label": "[上腕骨|じょうわんこつ]",
+          "explanation": "[肩|かた]とひじの[間|あいだ]にある。"
+        },
+        {
+          "label": "[尺骨|しゃっこつ]",
+          "explanation": "[前腕|ぜんわん]の[尺骨|しゃっこつ]につく。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "OpenStax – Biology 2e: Birds",
+        "url": "https://openstax.org/books/biology-2e/pages/29-5-birds",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k134",
+      "category": "形態・部位",
+      "level": 5,
+      "prompt": "[左右|さゆう]の[鎖骨|さこつ]が[融合|ゆうごう]してできた、V[字形|じがた]の[弾力|だんりょく]のある[骨|ほね]は？",
+      "options": [
+        {
+          "label": "[上腕骨|じょうわんこつ]",
+          "explanation": "[肩|かた]とひじの[間|あいだ]にある。"
+        },
+        {
+          "label": "[尺骨|しゃっこつ]",
+          "explanation": "[前腕|ぜんわん]の[尺骨|しゃっこつ]につく。"
+        },
+        {
+          "label": "[竜骨突起|りゅうこつとっき]",
+          "explanation": "[胸骨|きょうこつ]の[腹側|はらがわ]に[突出|とっしゅつ]する[部分|ぶぶん]。"
+        },
+        {
+          "label": "[叉骨|さこつ]",
+          "explanation": "[羽|は]ばたき[時|じ]に[肩|かた]を[支|ささ]える[骨|ほね]。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "OpenStax – Biology 2e: Birds",
+        "url": "https://openstax.org/books/biology-2e/pages/29-5-birds",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k151",
+      "category": "形態・部位",
+      "level": 5,
+      "prompt": "[飛翔筋|ひしょうきん]で[酸素|さんそ]を[蓄|たくわ]える[役割|やくわり]をもつタンパク[質|しつ]は？",
+      "options": [
+        {
+          "label": "ケラチン",
+          "explanation": "[羽毛|うもう]やくちばしの[表面|ひょうめん]などに[含|ふく]まれる。"
+        },
+        {
+          "label": "コラーゲン",
+          "explanation": "[腱|けん]などを[構成|こうせい]するタンパク[質|しつ]。"
+        },
+        {
+          "label": "ミオグロビン",
+          "explanation": "[筋肉|きんにく]の[中|なか]で[酸素|さんそ]を[結合|けつごう]・[貯蔵|ちょぞう]する。"
+        },
+        {
+          "label": "ヘモグロビン",
+          "explanation": "[血液|けつえき]の[中|なか]で[酸素|さんそ]を[運|はこ]ぶ。"
+        }
+      ],
+      "correct": 2,
+      "source": {
+        "title": "OpenStax – Biology 2e: Birds",
+        "url": "https://openstax.org/books/biology-2e/pages/29-5-birds",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k145",
+      "category": "換羽・羽衣",
+      "level": 5,
+      "prompt": "[遺伝的|いでんてき]にメラニンを[作|つく]るしくみが[損|そこ]なわれ、[目|め]の[色|いろ]にも[影響|えいきょう]が[出|で]る[状態|じょうたい]は？",
+      "options": [
+        {
+          "label": "アルビニズム",
+          "explanation": "メラニンの[産生|さんせい]に[異常|いじょう]がある。[他|ほか]の[色素|しきそ]は[残|のこ]ることもある。"
+        },
+        {
+          "label": "リューシズム",
+          "explanation": "[羽毛|うもう]の[色素|しきそ]の[欠乏|けつぼう]。[見|み]た[目|め]だけでは[原因|げんいん]を[確定|かくてい]できない[場合|ばあい]もある。"
+        },
+        {
+          "label": "メラニズム",
+          "explanation": "[暗色|あんしょく]の[色素|しきそ]が[増|ふ]えた[状態|じょうたい]。"
+        },
+        {
+          "label": "キサントクロミズム",
+          "explanation": "[遺伝的|いでんてき]な[要因|よういん]や[食物|しょくもつ]が[関係|かんけい]することがある。"
+        }
+      ],
+      "correct": 0,
+      "source": {
+        "title": "Cornell Lab – What can cause birds to show weird color variations?",
+        "url": "https://www.allaboutbirds.org/news/what-can-cause-birds-to-show-weird-color-variations-such-as-being-all-or-partly-white-or-unusually-dark/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k146",
+      "category": "換羽・羽衣",
+      "level": 5,
+      "prompt": "[羽|はね]に[白|しろ]い[斑|まだら]が[現|あらわ]れても[目|め]の[色|いろ]が[通常|つうじょう]のことがある[状態|じょうたい]は？",
+      "options": [
+        {
+          "label": "メラニズム",
+          "explanation": "[暗色|あんしょく]の[色素|しきそ]が[増|ふ]えた[状態|じょうたい]。"
+        },
+        {
+          "label": "キサントクロミズム",
+          "explanation": "[遺伝的|いでんてき]な[要因|よういん]や[食物|しょくもつ]が[関係|かんけい]することがある。"
+        },
+        {
+          "label": "アルビニズム",
+          "explanation": "メラニンの[産生|さんせい]に[異常|いじょう]がある。[他|ほか]の[色素|しきそ]は[残|のこ]ることもある。"
+        },
+        {
+          "label": "リューシズム",
+          "explanation": "[羽毛|うもう]の[色素|しきそ]の[欠乏|けつぼう]。[見|み]た[目|め]だけでは[原因|げんいん]を[確定|かくてい]できない[場合|ばあい]もある。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "Cornell Lab – What can cause birds to show weird color variations?",
+        "url": "https://www.allaboutbirds.org/news/what-can-cause-birds-to-show-weird-color-variations-such-as-being-all-or-partly-white-or-unusually-dark/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k147",
+      "category": "換羽・羽衣",
+      "level": 5,
+      "prompt": "[羽色|はいろ]が[通常|つうじょう]より[暗|くら]くなる、[暗色|あんしょく]の[色素|しきそ]が[過剰|かじょう]な[状態|じょうたい]は？",
+      "options": [
+        {
+          "label": "アルビニズム",
+          "explanation": "メラニンの[産生|さんせい]に[異常|いじょう]がある。[他|ほか]の[色素|しきそ]は[残|のこ]ることもある。"
+        },
+        {
+          "label": "リューシズム",
+          "explanation": "[羽毛|うもう]の[色素|しきそ]の[欠乏|けつぼう]。[見|み]た[目|め]だけでは[原因|げんいん]を[確定|かくてい]できない[場合|ばあい]もある。"
+        },
+        {
+          "label": "キサントクロミズム",
+          "explanation": "[遺伝的|いでんてき]な[要因|よういん]や[食物|しょくもつ]が[関係|かんけい]することがある。"
+        },
+        {
+          "label": "メラニズム",
+          "explanation": "[暗色|あんしょく]の[色素|しきそ]が[増|ふ]えた[状態|じょうたい]。"
+        }
+      ],
+      "correct": 3,
+      "source": {
+        "title": "Cornell Lab – What can cause birds to show weird color variations?",
+        "url": "https://www.allaboutbirds.org/news/what-can-cause-birds-to-show-weird-color-variations-such-as-being-all-or-partly-white-or-unusually-dark/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k148",
+      "category": "換羽・羽衣",
+      "level": 5,
+      "prompt": "[本来|ほんらい][赤色|あかいろ]の[部分|ぶぶん]が[黄色|きいろ]やオレンジに[変|か]わる[色彩変異|しきさいへんい]は？",
+      "options": [
+        {
+          "label": "メラニズム",
+          "explanation": "[暗色|あんしょく]の[色素|しきそ]が[増|ふ]えた[状態|じょうたい]。"
+        },
+        {
+          "label": "キサントクロミズム",
+          "explanation": "[遺伝的|いでんてき]な[要因|よういん]や[食物|しょくもつ]が[関係|かんけい]することがある。"
+        },
+        {
+          "label": "アルビニズム",
+          "explanation": "メラニンの[産生|さんせい]に[異常|いじょう]がある。[他|ほか]の[色素|しきそ]は[残|のこ]ることもある。"
+        },
+        {
+          "label": "リューシズム",
+          "explanation": "[羽毛|うもう]の[色素|しきそ]の[欠乏|けつぼう]。[見|み]た[目|め]だけでは[原因|げんいん]を[確定|かくてい]できない[場合|ばあい]もある。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "Cornell Lab – What can cause birds to show weird color variations?",
+        "url": "https://www.allaboutbirds.org/news/what-can-cause-birds-to-show-weird-color-variations-such-as-being-all-or-partly-white-or-unusually-dark/",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k137",
+      "category": "食べ物・採食",
+      "level": 5,
+      "prompt": "[飲|の]み[込|こ]んだ[食物|しょくもつ]を[一時的|いちじてき]に[蓄|たくわ]えるために、[食道|しょくどう]の[一部|いちぶ]がふくらんだ[器官|きかん]は？",
+      "options": [
+        {
+          "label": "[砂嚢|さのう]",
+          "explanation": "[筋肉質|きんにくしつ]の[胃|い]で[機械的|きかいてき]な[消化|しょうか]をする。"
+        },
+        {
+          "label": "そのう（[嗉嚢|そのう]）",
+          "explanation": "[消化|しょうか]より、[食物|しょくもつ]の[一時的|いちじてき]な[貯蔵|ちょぞう]を[担|にな]うことが[多|おお]い。"
+        },
+        {
+          "label": "[気嚢|きのう]",
+          "explanation": "[肺|はい]に[空気|くうき]を[流|なが]す[仕組|しく]みの[一部|いちぶ]。"
+        },
+        {
+          "label": "[腺胃|せんい]",
+          "explanation": "[前胃|ぜんい]ともいい、[食物|しょくもつ]を[化学的|かがくてき]に[消化|しょうか]する。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "[百科事典|ひゃっかじてん]マイペディア「そ[嚢|のう]」",
+        "url": "https://kotobank.jp/word/%E3%81%9D%E5%9A%A2-848333",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k138",
+      "category": "食べ物・採食",
+      "level": 5,
+      "prompt": "[酸|さん]や[消化酵素|しょうかこうそ]を[分泌|ぶんぴつ]する、[鳥類|ちょうるい]の[胃|い]の[前半部|ぜんはんぶ]は？",
+      "options": [
+        {
+          "label": "[腺胃|せんい]",
+          "explanation": "[前胃|ぜんい]ともいい、[食物|しょくもつ]を[化学的|かがくてき]に[消化|しょうか]する。"
+        },
+        {
+          "label": "そのう（[嗉嚢|そのう]）",
+          "explanation": "[消化|しょうか]より、[食物|しょくもつ]の[一時的|いちじてき]な[貯蔵|ちょぞう]を[担|にな]うことが[多|おお]い。"
+        },
+        {
+          "label": "[気嚢|きのう]",
+          "explanation": "[肺|はい]に[空気|くうき]を[流|なが]す[仕組|しく]みの[一部|いちぶ]。"
+        },
+        {
+          "label": "[砂嚢|さのう]",
+          "explanation": "[筋肉質|きんにくしつ]の[胃|い]で[機械的|きかいてき]な[消化|しょうか]をする。"
+        }
+      ],
+      "correct": 0,
+      "source": {
+        "title": "[日本大百科全書|にっぽんだいひゃっかぜんしょ]「[砂囊|さのう]」",
+        "url": "https://kotobank.jp/word/%E7%A0%82%E5%9B%8A-1169229",
+        "checked": "2026-12-25"
+      }
+    },
+    {
+      "id": "v8k139",
+      "category": "食べ物・採食",
+      "level": 5,
+      "prompt": "[飲|の]み[込|こ]んだ[小石|こいし]なども[利用|りよう]して、かたい[食物|しょくもつ]をすりつぶす[器官|きかん]は？",
+      "options": [
+        {
+          "label": "そのう（[嗉嚢|そのう]）",
+          "explanation": "[消化|しょうか]より、[食物|しょくもつ]の[一時的|いちじてき]な[貯蔵|ちょぞう]を[担|にな]うことが[多|おお]い。"
+        },
+        {
+          "label": "[砂嚢|さのう]",
+          "explanation": "[筋肉質|きんにくしつ]の[胃|い]で[機械的|きかいてき]な[消化|しょうか]をする。"
+        },
+        {
+          "label": "[腺胃|せんい]",
+          "explanation": "[前胃|ぜんい]ともいい、[食物|しょくもつ]を[化学的|かがくてき]に[消化|しょうか]する。"
+        },
+        {
+          "label": "[気嚢|きのう]",
+          "explanation": "[肺|はい]に[空気|くうき]を[流|なが]す[仕組|しく]みの[一部|いちぶ]。"
+        }
+      ],
+      "correct": 1,
+      "source": {
+        "title": "[日本大百科全書|にっぽんだいひゃっかぜんしょ]「[砂囊|さのう]」",
+        "url": "https://kotobank.jp/word/%E7%A0%82%E5%9B%8A-1169229",
+        "checked": "2026-12-25"
+      }
+    }
+  ]
+}
