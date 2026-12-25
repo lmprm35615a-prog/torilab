@@ -83,7 +83,138 @@ body:has(.landing8) #bookBtn{display:block}body:has(.landing8) #homeBtn{display:
 .pic .focus81~.answer-mark{float:right}
 .pic .focus81~.letter{color:#214b3b;background:white}
 @media(max-width:700px){.pic .focus81~.letter,.pic .focus81~.answer-mark{font-size:12px;line-height:17px;margin:3px 4px;padding:2px 6px}}
-</style></head><body><header><div class="bar"><div class="brand">🐦 野鳥識別検定 トリラボ<small>TORILAB · v8.1</small></div><nav><button id="homeBtn">ホーム</button><button id="bookBtn">識別メモ</button><button id="onlineBtn">友達と遊ぶ</button></nav></div></header><main class="wrap" id="app"></main><dialog id="zoom"><button class="ghost" id="closeZoom">閉じる ×</button><img id="zoomImg" alt="拡大写真"><div class="credit" id="zoomCredit"></div></dialog><script>
+</style><style>
+/* During a photo question only, reserve the available viewport for choices. */
+body:has(.playing82){display:flex;flex-direction:column;height:100vh;height:100dvh}
+body:has(.playing82) header{flex:none}
+body:has(.playing82) .bar{padding:5px 12px;flex-wrap:nowrap}
+body:has(.playing82) .brand{font-size:clamp(13px,4vw,18px)}
+body:has(.playing82) :is(.brand small,#bookBtn,#onlineBtn){display:none}
+body:has(.playing82) #homeBtn{padding:5px 10px;font-size:12px}
+#app:has(.playing82){display:flex;flex:1;flex-direction:column;min-height:0;width:100%;padding:5px clamp(7px,2vw,18px) max(5px,env(safe-area-inset-bottom));margin:auto}
+#app:has(.playing82)>:not(.playing82){flex:none}
+#app:has(.playing82) :is(.ready,footer,.question .eyebrow,.question p:not(#netStatus)){display:none}
+#app:has(.playing82) .quizhead{font-size:clamp(11px,3vw,14px);gap:4px;flex-wrap:nowrap;line-height:1.3}
+#app:has(.playing82) :is(.pill,#score82){white-space:nowrap;color:var(--green);background:#e4efe4;border-radius:10px;padding:5px 9px}
+#app:has(.playing82) #score82{border:1px solid #9dbba9;padding:6px 9px}
+#app:has(.playing82) .progress{margin:4px 0 0;height:4px}
+#app:has(.playing82) .question{margin:4px 0 7px}
+#app:has(.playing82) .question h2{margin:0;line-height:1.28;font-size:clamp(19px,5.2vw,32px);text-wrap:balance}
+#app:has(.playing82) #netStatus{font-size:13px;line-height:1.4}
+.grid.playing82{flex:1;min-height:120px;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(0,1fr);gap:clamp(5px,1.2vh,12px)}
+.playing82 .card{min-height:0;border-radius:14px;box-shadow:none}
+.playing82 .card:has(.answer-mark){border-color:#26724a}
+.grid.playing82 .pic{height:100%;display:flex;align-items:center;flex-wrap:wrap;align-content:flex-start;background:#fff;text-align:left}
+.grid.playing82 .pic:focus-visible{outline:3px solid var(--green);outline-offset:-4px}
+.grid.playing82 .pic .photoSlot{display:block;width:100%;height:calc(100% - 32px);min-height:0;background:#eaf0e5;overflow:hidden}
+.grid.playing82 .pic .photoSlot:not(.focus81) img{height:100%;width:100%;object-fit:contain}
+.grid.playing82 .pic .letter,.grid.playing82 .pic .answer-mark{position:static;margin:4px 0 4px 5px;padding:0 7px;line-height:24px;box-shadow:none;font-size:14px;background:#e5efe6;color:#17543b;border-radius:7px}
+.grid.playing82 .pic .answer-mark{font-size:11px;color:white;background:var(--green);padding:0 4px}
+.playing82 .tools{padding:0;position:absolute;bottom:0;right:0}
+.playing82 .tools button{font-size:12px;min-height:32px;padding:0 10px;background:white;color:var(--green)}
+#app:has(.playing82)>:is(.actions,.quiz-actions){margin:7px 0 0;gap:5px;justify-content:center;flex-wrap:nowrap}
+#app:has(.playing82)>:is(.actions,.quiz-actions) button{font-size:clamp(12px,3.3vw,14px);padding:6px clamp(6px,2vw,15px);min-height:35px;background:#e6ece2;color:#354e3e}
+#app:has(.playing82)>:is(.actions,.quiz-actions) button:hover,.playing82 .tools button:hover{background:#d4e5d6}
+.sheet82{width:min(640px,95vw);max-height:88dvh;padding:0 16px 16px}
+.title82,.roomHeader82,.name82,.member82,.manage82,.identity82{display:flex;align-items:center;gap:8px}
+.title82,.roomHeader82,.member82{justify-content:space-between}
+.title82{position:sticky;top:0;background:white;padding:12px 0;border-bottom:1px solid var(--line)}
+.credit82{display:grid;grid-template-columns:1fr auto;align-items:center;border-bottom:1px solid var(--line);padding:10px 0}
+.credit82 .credit{grid-column:1;font-size:12px;padding:4px 6px 0 0}
+.credit82 button{grid-column:2;grid-row:1/3;font-size:13px;padding:8px;color:#8e3b32;background:#fff1ed}
+.sheet82 #board8 .people8{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:510px){.sheet82 #board8 .people8{grid-template-columns:1fr}}
+@media(max-width:365px),(max-height:500px){.grid.playing82 .pic .answer-mark{font-size:0}.grid.playing82 .pic .answer-mark:before{content:'✓';font-size:12px}.playing82 .tools button{padding:0 5px}}
+@media(max-height:550px) and (min-aspect-ratio:5/4){
+ body:has(.playing82) header{display:none}
+ .grid.playing82{grid-template-columns:repeat(var(--cards82),minmax(0,1fr))}
+ #app:has(.playing82) .question{display:flex;gap:10px;justify-content:center;align-items:center;margin:3px 0}
+ #app:has(.playing82) .question h2{font-size:20px}
+ #app:has(.playing82) .progress{display:none}
+}
+@media(max-width:550px) and (min-aspect-ratio:2/5) and (max-aspect-ratio:3/4){
+ .grid.playing82:has(>:nth-child(2):last-child){grid-template-columns:1fr}
+}
+
+/* Room */
+.lobby82{max-width:760px;margin:auto}
+.roomHeader82{flex-wrap:wrap}
+.roomHeader82 h2{margin:0;font-size:clamp(17px,4vw,23px)}
+.roomHeader82 b{color:var(--green);letter-spacing:.06em}
+.lobby82 .ghost{padding:9px 12px;font-size:14px}
+.name82{margin:14px 0}
+.name82 input{flex:1;min-width:0;padding:9px 10px;border:1px solid #b5cabb;border-radius:10px;color:var(--ink);font-size:16px}
+#rules72{border:0;padding:0;margin:12px 0;background:transparent}
+#rules72>summary{display:flex;align-items:center;gap:10px;list-style:none;background:#166449;color:#fff;border-radius:14px;padding:15px 18px;font-size:18px;cursor:pointer;box-shadow:0 3px 0 #103f2f}
+#rules72>summary::-webkit-details-marker{display:none}
+#rules72>summary:hover{background:#104c37}
+#rules72 svg{width:23px;height:23px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;fill:none}
+#rules72 summary i{margin-left:auto;margin-right:4px;width:11px;height:11px;border:solid white;border-width:0 2px 2px 0;transform:translateY(-3px) rotate(45deg)}
+#rules72[open] summary i{transform:translateY(3px) rotate(225deg)}
+.set82{padding:12px;background:#f6f8f5;border-radius:0 0 12px 12px}
+.set82 .field{min-width:min(180px,100%)}
+.set82 #closeRules82{margin-top:8px;width:100%}
+#members8 .group82{border-top:1px solid var(--line);margin-top:15px}
+#members8 .group82 h3{margin:10px 0 6px}
+.group82 h3 span,.identity82 small{font-size:12px;color:#496654}
+.group82 h3 span{padding-left:5px}
+.member82{background:#f3f6f2;padding:9px 12px;border-radius:10px;margin-bottom:5px;flex-wrap:wrap}
+.member82.self82{background:#e0f2e6}
+.identity82{flex-wrap:wrap;gap:4px 7px;overflow-wrap:anywhere}
+.identity82 .ok82{font-weight:bold;color:#126444}
+.manage82{margin-left:auto}
+.manage82 select{font-size:14px;padding:7px;width:84px}
+.manage82 button{white-space:nowrap}
+.lobby82 #current8{font-size:14px;line-height:1.65;background:#f5f6ef;border-radius:10px;padding:10px 12px}
+.lobby82 .actions{margin:12px 0;gap:6px;flex-wrap:wrap}
+.lobby82 .actions .primary{flex:auto;padding:12px 10px}
+.lobby82 .actions .primary[hidden]{display:none}
+.lobby82 #netStart{background:#f5c86d;color:#533918}
+.role82{padding:14px;background:#edf5ee;border-radius:15px}
+.role82 h3{font-size:16px;margin-bottom:9px}
+.role82 p{margin-top:8px;font-size:13px}
+.switch82{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.switch82 button{padding:10px 4px;background:white;border:1px solid #a7bead;color:#1b5b41;overflow-wrap:anywhere}
+.switch82 [aria-pressed=true]{background:#176346;color:white;border-color:#176346;opacity:1}
+@media(max-width:490px){
+ .panel.lobby82{padding:12px}
+ .lobby82 #invite82{font-size:12px;padding:8px}
+ .member82{padding:8px;font-size:14px}
+ .manage82{gap:5px}.roomHeader82{gap:5px}
+ .role82{padding:10px}
+}
+/* Review */
+.mistake82{margin:8px 0;border:1px solid var(--line);padding:12px;border-radius:13px}
+.mistake82 summary{cursor:pointer;line-height:1.9}
+.mistake82 small{display:block;padding-left:18px;color:var(--red)}
+.no82{font-size:12px;padding:4px 8px;background:#e8efe6;color:#295941;border-radius:8px}
+.reviewGrid82,.alt82{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+.reviewGrid82>section{min-width:0;display:flex;flex-direction:column}
+.caption82{font-weight:bold;color:var(--muted);font-size:13px}
+.caption82.right82{color:#11673f}.caption82.wrong82{color:#a7372e}
+.reviewGrid82 h3{margin:3px 0 6px;overflow-wrap:anywhere;font-size:clamp(14px,3vw,19px)}
+.reviewGrid82 p{font-size:14px;margin:4px 0}
+.study82{position:relative;overflow:hidden;display:block;aspect-ratio:4/3;width:100%;height:auto;padding:0;background:#eaf0e5;font-size:12px;color:var(--green);cursor:zoom-in}
+.study82:not(.focus81) img{display:block;width:100%;height:100%;object-fit:contain}
+.more82{border-top:1px solid var(--line);padding-top:14px}
+.more82 h3{font-size:15px}
+.more82 .switch82{font-size:14px;margin:8px 0 12px}
+.alt82{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:0}
+.alt82 .study82{aspect-ratio:1}
+[data-recap] .credit{font-size:10px;padding:5px 0;line-height:1.4}
+@media(max-width:500px){.mistake82{padding:9px}.reviewGrid82,.alt82{gap:6px}.reviewGrid82 p{font-size:13px}.reviewGrid82 .study82{aspect-ratio:1}}
+.sample82 [hidden]{display:none}
+
+.tap82{color:var(--muted);font-size:12px;margin:10px 0 2px}
+.mistake82,details:has([data-recap]),#rules72{scroll-margin-top:110px}
+@media(max-width:700px){
+  .grid.playing82:has(>:nth-child(3):last-child) .card:last-child{grid-column:1/-1;width:calc(50% - 3px);justify-self:center}
+}
+@media(max-height:550px) and (min-aspect-ratio:5/4){
+  .grid.playing82:has(>:nth-child(3):last-child) .card:last-child{grid-column:auto;width:100%}
+}
+
+</style></head><body><header><div class="bar"><div class="brand">🐦 野鳥識別検定 トリラボ<small>TORILAB · v8.2</small></div><nav><button id="homeBtn">ホーム</button><button id="bookBtn">識別メモ</button><button id="onlineBtn">友達と遊ぶ</button></nav></div></header><main class="wrap" id="app"></main><dialog id="zoom"><button class="ghost" id="closeZoom">閉じる ×</button><img id="zoomImg" alt="拡大写真"><div class="credit" id="zoomCredit"></div></dialog><script>
 const birds=[{"n":"スズメ","tax":"Passer montanus","lv":1,"cat":"街・草地","tip":"茶色い頭、白い頬に黒い斑点。喉にも黒い部分がある。"},{"n":"ハシブトガラス","tax":"Corvus macrorhynchos","lv":1,"cat":"街・草地","tip":"太く曲がった嘴と盛り上がった額。ハシボソより嘴が大きい傾向。"},{"n":"ハシボソガラス","tax":"Corvus corone","lv":2,"cat":"街・草地","tip":"額が比較的平らで、嘴がハシブトより細め。横顔を比較する。"},{"n":"キジバト","tax":"Streptopelia orientalis","lv":1,"cat":"街・草地","tip":"翼に赤褐色の鱗模様、首の側面に青灰色と黒の縞。幼鳥では首の縞が不明瞭。"},{"n":"カワラバト（ドバト）","tax":"Columba livia","lv":1,"cat":"街・草地","tip":"典型的な灰色個体では翼に黒い帯が2本。色彩変異が非常に多い。"},{"n":"メジロ","tax":"Zosterops japonicus","lv":1,"cat":"森林・公園","tip":"目を囲む白い輪と黄緑色の背。喉は黄色みがある。"},{"n":"シジュウカラ","tax":"Parus minor","lv":1,"cat":"森林・公園","tip":"白い頬、黒い頭と胸から腹への黒い縦線。"},{"n":"ヤマガラ","tax":"Sittiparus varius,Poecile varius","lv":2,"cat":"森林・公園","tip":"赤褐色の腹と背、淡い頬、黒い頭。シジュウカラのような腹の黒い縦線はない。"},{"n":"ヒガラ","tax":"Periparus ater","lv":3,"cat":"森林・公園","tip":"黒い喉と白い後頭部、翼の白帯。小さな冠羽が見えることもある。"},{"n":"コガラ","tax":"Poecile montanus","lv":3,"cat":"森林・公園","tip":"黒い頭頂、白い頬、黒い小さな喉斑。ヒガラのような後頭部の白斑はない。"},{"n":"ハシブトガラ","tax":"Poecile palustris","lv":5,"cat":"森林・公園","tip":"コガラに酷似。嘴の形や頭の光沢、翼の淡色部などを総合し、声も重要。"},{"n":"エナガ","tax":"Aegithalos caudatus","lv":2,"cat":"森林・公園","tip":"小さく丸い体に対して尾がとても長い。頭の模様には地域差がある。"},{"n":"ヒヨドリ","tax":"Hypsipetes amaurotis","lv":1,"cat":"森林・公園","tip":"灰褐色で頭の羽がやや立ち、耳羽に茶色い部分。尾が長め。"},{"n":"ムクドリ","tax":"Spodiopsar cineraceus,Sturnus cineraceus","lv":1,"cat":"街・草地","tip":"オレンジ色の嘴と脚、白っぽい頬。飛ぶと腰の白が目立つ。"},{"n":"コムクドリ","tax":"Agropsar philippensis,Sturnia philippensis","lv":3,"cat":"街・草地","tip":"淡い頭と腹、黒っぽい翼。雄では頬に赤褐色の斑がある。"},{"n":"モズ","tax":"Lanius bucephalus","lv":2,"cat":"街・草地","tip":"太い過眼線と先が鉤状の嘴、長めの尾。雌では下面に細かい模様が出る。"},{"n":"ツグミ","tax":"Turdus eunomus","lv":2,"cat":"街・草地","tip":"明瞭な眉斑、胸腹の暗色斑、赤褐色を帯びる翼。"},{"n":"シロハラ","tax":"Turdus pallidus","lv":3,"cat":"森林・公園","tip":"灰褐色の頭や背、白っぽい腹。ツグミほど腹の斑が目立たない。"},{"n":"アカハラ","tax":"Turdus chrysolaus","lv":3,"cat":"森林・公園","tip":"胸から脇の赤橙色と腹中央の白。雌や若鳥では色が淡いことがある。"},{"n":"クロツグミ","tax":"Turdus cardis","lv":3,"cat":"森林・公園","tip":"雄は黒い上面と斑のある白い腹、黄色い嘴。雌は褐色で脇が赤褐色。"},{"n":"ジョウビタキ","tax":"Phoenicurus auroreus","lv":2,"cat":"街・草地","tip":"雌雄とも翼の白斑と橙色系の尾が目印。雄は黒い顔と銀灰色の頭。"},{"n":"ルリビタキ","tax":"Tarsiger cyanurus","lv":3,"cat":"森林・公園","tip":"脇の橙色と青みのある尾。成雄は青い上面、雌や若鳥は褐色系。"},{"n":"キビタキ","tax":"Ficedula narcissina","lv":3,"cat":"森林・公園","tip":"成雄は黄色い眉斑と喉、黒い上面。雌は地味なオリーブ褐色で識別が難しい。"},{"n":"オオルリ","tax":"Cyanoptila cyanomelana","lv":3,"cat":"森林・公園","tip":"成雄は青い上面と黒い顔・喉、白い腹。雌は褐色で白っぽい腹。"},{"n":"コサメビタキ","tax":"Muscicapa dauurica","lv":4,"cat":"森林・公園","tip":"大きな目と淡いアイリング、比較的無地の淡い下面。嘴基部が淡色のことが多い。"},{"n":"サメビタキ","tax":"Muscicapa sibirica","lv":5,"cat":"森林・公園","tip":"下面は灰褐色みがあり、胸の斑はぼやける傾向。翼や嘴も確認する。"},{"n":"エゾビタキ","tax":"Muscicapa griseisticta","lv":4,"cat":"森林・公園","tip":"白っぽい下面に比較的明瞭な縦斑、長めの翼。写真の角度も考慮。"},{"n":"ウグイス","tax":"Horornis diphone","lv":2,"cat":"森林・公園","tip":"オリーブ褐色の背と淡い眉斑、丸みのある翼。メジロの白いアイリングはない。"},{"n":"センダイムシクイ","tax":"Phylloscopus coronatus","lv":5,"cat":"森林・公園","tip":"淡い頭央線と眉斑、黄緑色の上面。鳴き声も重要な識別材料。"},{"n":"メボソムシクイ","tax":"Phylloscopus xanthodryas","lv":5,"cat":"森林・公園","tip":"淡色の眉斑と翼帯。近縁種との識別は外見だけでは難しく、声が重要。"},{"n":"エゾムシクイ","tax":"Phylloscopus borealoides","lv":5,"cat":"森林・公園","tip":"明瞭な淡い眉斑、頭が褐色を帯びる傾向。近縁種とは声も確認。"},{"n":"キクイタダキ","tax":"Regulus regulus","lv":3,"cat":"森林・公園","tip":"頭頂の黄色い冠羽と白い翼帯。非常に小さい鳥。"},{"n":"コゲラ","tax":"Yungipicus kizuki,Dendrocopos kizuki","lv":2,"cat":"森林・公園","tip":"褐色の背に白い横縞。小型のキツツキ。"},{"n":"アカゲラ","tax":"Dendrocopos major","lv":3,"cat":"森林・公園","tip":"黒白の体、肩の大きな白斑、赤い下尾筒。雄は後頭部も赤い。"},{"n":"アオゲラ","tax":"Picus awokera","lv":3,"cat":"森林・公園","tip":"緑色系の背、頭部の赤い模様、腹に横斑。"},{"n":"ハクセキレイ","tax":"Motacilla alba","lv":1,"cat":"街・草地","tip":"白い顔に黒い過眼線、長い尾。背の色には亜種・年齢・季節差がある。"},{"n":"セグロセキレイ","tax":"Motacilla grandis","lv":3,"cat":"街・草地","tip":"黒い顔に白い眉斑。白い顔が広いハクセキレイと比較する。"},{"n":"キセキレイ","tax":"Motacilla cinerea","lv":2,"cat":"河川・池","tip":"灰色の背と黄色い下面、非常に長い尾。"},{"n":"ビンズイ","tax":"Anthus hodgsoni","lv":4,"cat":"森林・公園","tip":"胸に縦斑、オリーブ色の背。耳羽後方の淡色斑が手掛かりになる。"},{"n":"タヒバリ","tax":"Anthus japonicus,Anthus rubescens","lv":4,"cat":"街・草地","tip":"胸の縦斑、比較的灰褐色の背。繁殖期は下面の斑が減ることもある。"},{"n":"カワラヒワ","tax":"Chloris sinica","lv":2,"cat":"街・草地","tip":"翼と尾の黄色い部分、太い淡色の嘴。飛翔時も黄色が目立つ。"},{"n":"マヒワ","tax":"Spinus spinus","lv":3,"cat":"森林・公園","tip":"黄色と黒の翼模様、細かい縦斑。雄は頭頂が黒い。"},{"n":"アトリ","tax":"Fringilla montifringilla","lv":3,"cat":"森林・公園","tip":"橙色の肩や胸、白い腰。雄の頭は夏羽で黒くなる。"},{"n":"シメ","tax":"Coccothraustes coccothraustes","lv":2,"cat":"森林・公園","tip":"非常に太い円錐形の嘴、褐色系の頭と黒い喉元。"},{"n":"イカル","tax":"Eophona personata","lv":2,"cat":"森林・公園","tip":"大きな黄色い嘴と黒い頭、灰色の体。翼は黒く白斑がある。"},{"n":"ホオジロ","tax":"Emberiza cioides","lv":2,"cat":"街・草地","tip":"雄は白と黒の顔模様、下面は赤褐色。雌は模様が淡い。"},{"n":"カシラダカ","tax":"Emberiza rustica","lv":4,"cat":"街・草地","tip":"淡い腹と胸の褐色斑、冠羽を立てることがある。ホオジロより腹が白っぽい。"},{"n":"アオジ","tax":"Emberiza spodocephala","lv":3,"cat":"街・草地","tip":"黄緑色を帯びる下面に暗い縦斑。雄の頭は緑灰色。"},{"n":"オオジュリン","tax":"Emberiza schoeniclus","lv":4,"cat":"街・草地","tip":"冬羽では褐色系、太めの嘴。夏の雄は黒い頭と白い頸輪。葦原で見られる。"},{"n":"カワセミ","tax":"Alcedo atthis","lv":1,"cat":"河川・池","tip":"青い背と橙色の下面、長い直線的な嘴。"},{"n":"カルガモ","tax":"Anas zonorhyncha","lv":1,"cat":"河川・池","tip":"嘴の先が黄色く、顔に暗い線が2本。雌雄はよく似る。"},{"n":"マガモ","tax":"Anas platyrhynchos","lv":1,"cat":"河川・池","tip":"繁殖羽の雄は緑色の頭と黄色い嘴。雌は褐色の斑と青紫の翼鏡。"},{"n":"コガモ","tax":"Anas crecca","lv":2,"cat":"河川・池","tip":"小型。繁殖羽の雄は赤褐色の頭に緑色の帯。雌は褐色で緑色の翼鏡。"},{"n":"オナガガモ","tax":"Anas acuta","lv":2,"cat":"河川・池","tip":"細長い首と尖った尾。繁殖羽の雄は褐色の頭、首の側面に白線。"},{"n":"ヒドリガモ","tax":"Mareca penelope,Anas penelope","lv":2,"cat":"河川・池","tip":"繁殖羽の雄は赤褐色の頭と淡い額。雌は短い青灰色系の嘴が手掛かり。"},{"n":"オカヨシガモ","tax":"Mareca strepera,Anas strepera","lv":3,"cat":"河川・池","tip":"繁殖羽の雄は灰色系で尻が黒い。雌雄とも白い翼鏡が目印になる。"},{"n":"ハシビロガモ","tax":"Spatula clypeata,Anas clypeata","lv":2,"cat":"河川・池","tip":"先端に向かって幅広くなるしゃもじ形の嘴。雌雄とも特徴的。"},{"n":"ヨシガモ","tax":"Mareca falcata,Anas falcata","lv":4,"cat":"河川・池","tip":"繁殖羽の雄は緑色の頭と鎌状に伸びる三列風切。雌は地味な褐色系。"},{"n":"キンクロハジロ","tax":"Aythya fuligula","lv":2,"cat":"河川・池","tip":"雄は黒い体と白い脇、後頭部の冠羽。雌も冠羽が短く見えることがある。"},{"n":"スズガモ","tax":"Aythya marila","lv":3,"cat":"海岸","tip":"雄は灰白色の背と白い脇、冠羽なし。雌は嘴の付け根に白い部分が目立つことが多い。"},{"n":"ホシハジロ","tax":"Aythya ferina","lv":2,"cat":"河川・池","tip":"繁殖羽の雄は赤褐色の頭、黒い胸と灰色の背。雌は褐色系。"},{"n":"ホオジロガモ","tax":"Bucephala clangula","lv":4,"cat":"海岸","tip":"雄は黒っぽい頭に丸い白斑、白い体。雌は茶色い頭と灰色系の体。"},{"n":"ミコアイサ","tax":"Mergellus albellus","lv":3,"cat":"河川・池","tip":"繁殖羽の雄は白黒の模様。雌は赤褐色の頭と白い頬、灰色の体。"},{"n":"カワアイサ","tax":"Mergus merganser","lv":3,"cat":"河川・池","tip":"細長い赤い嘴。雌は赤褐色の頭と白い喉・胸の境界が比較的明瞭。"},{"n":"ウミアイサ","tax":"Mergus serrator","lv":4,"cat":"海岸","tip":"細い赤い嘴とぼさぼさした冠羽。雌の頭と胸の境界はカワアイサより不明瞭な傾向。"},{"n":"オオバン","tax":"Fulica atra","lv":1,"cat":"河川・池","tip":"黒い体と白い嘴・額板。幼鳥は額板が目立たないこともある。"},{"n":"バン","tax":"Gallinula chloropus","lv":2,"cat":"河川・池","tip":"成鳥は赤い額板と黄色い嘴先、脇に白線。幼鳥は褐色。"},{"n":"カイツブリ","tax":"Tachybaptus ruficollis","lv":2,"cat":"河川・池","tip":"小さく丸い体、短い嘴。繁殖羽では首の側面が赤褐色。"},{"n":"カンムリカイツブリ","tax":"Podiceps cristatus","lv":2,"cat":"河川・池","tip":"細長い白っぽい首と長めの嘴。繁殖羽では頭に飾り羽がある。"},{"n":"ハジロカイツブリ","tax":"Podiceps nigricollis","lv":4,"cat":"海岸","tip":"赤い目と上に反ったように見える細い嘴。冬羽は首に灰色みがある。"},{"n":"ミミカイツブリ","tax":"Podiceps auritus","lv":5,"cat":"海岸","tip":"冬羽では白い頬と黒い頭頂の境界が明瞭な傾向。嘴は比較的直線的。"},{"n":"アオサギ","tax":"Ardea cinerea","lv":1,"cat":"河川・池","tip":"灰色の翼と白い首、黒い頭部の模様。大きなサギ。"},{"n":"ダイサギ","tax":"Ardea alba","lv":2,"cat":"河川・池","tip":"大型で首が長い。口角の線が目の後方まで伸びる傾向。"},{"n":"チュウサギ","tax":"Ardea intermedia,Egretta intermedia,Mesophoyx intermedia","lv":4,"cat":"河川・池","tip":"ダイサギより嘴が短めで口角線が目の後ろへ大きく伸びない傾向。"},{"n":"コサギ","tax":"Egretta garzetta","lv":2,"cat":"河川・池","tip":"黒い嘴と黒い脚、黄色い足指が典型的。季節で色が変化することも。"},{"n":"アマサギ","tax":"Ardea coromanda,Bubulcus coromandus,Bubulcus ibis","lv":3,"cat":"河川・池","tip":"短めの首と嘴。繁殖羽は頭・胸・背が橙褐色。非繁殖羽は白い。"},{"n":"ゴイサギ","tax":"Nycticorax nycticorax","lv":2,"cat":"河川・池","tip":"成鳥は黒い頭頂と背、灰色の翼、赤い目。幼鳥は褐色に白斑。"},{"n":"カワウ","tax":"Phalacrocorax carbo","lv":2,"cat":"河川・池","tip":"黒い体と鉤状の嘴。口角の黄色部の形などをウミウと比較する。"},{"n":"ウミウ","tax":"Phalacrocorax capillatus","lv":5,"cat":"海岸","tip":"口角の黄色い裸出部が後方に尖る傾向。カワウと似ており横顔が重要。"},{"n":"ユリカモメ","tax":"Chroicocephalus ridibundus,Larus ridibundus","lv":2,"cat":"海岸","tip":"成鳥は赤系の嘴と脚。冬は白い頭に黒っぽい耳斑、夏は暗褐色の頭。"},{"n":"ウミネコ","tax":"Larus crassirostris","lv":2,"cat":"海岸","tip":"成鳥の尾に黒帯。黄色い嘴先に赤と黒の模様がある。"},{"n":"セグロカモメ","tax":"Larus vegae","lv":4,"cat":"海岸","tip":"成鳥は灰色の背、ピンク色系の脚、黄色い嘴に赤斑。幼鳥の識別は難しい。"},{"n":"オオセグロカモメ","tax":"Larus schistisagus","lv":4,"cat":"海岸","tip":"成鳥はセグロカモメより濃い灰色の背、ピンク色の脚。翼端の模様も確認。"},{"n":"カモメ","tax":"Larus canus","lv":4,"cat":"海岸","tip":"大型カモメより小柄で丸い頭、細めの嘴。成鳥は黄緑色系の脚。"},{"n":"シロチドリ","tax":"Anarhynchus alexandrinus,Charadrius alexandrinus","lv":4,"cat":"海岸","tip":"淡い上面と白い下面。胸の両側に暗色斑があり、中央でつながらない。"},{"n":"コチドリ","tax":"Charadrius dubius","lv":3,"cat":"河川・池","tip":"黄色いアイリングと黒い胸帯、細い嘴。幼鳥では模様が淡い。"},{"n":"イカルチドリ","tax":"Charadrius placidus","lv":4,"cat":"河川・池","tip":"コチドリより嘴・脚が長めで、アイリングは目立たない傾向。"},{"n":"ダイゼン","tax":"Pluvialis squatarola","lv":4,"cat":"海岸","tip":"ずんぐりした体と太めの嘴。飛翔時の脇羽の黒が重要な識別点。"},{"n":"ムナグロ","tax":"Pluvialis fulva","lv":4,"cat":"海岸","tip":"上面に金色系の斑、細めの嘴。ダイゼンのような黒い脇羽はない。"},{"n":"ハマシギ","tax":"Calidris alpina","lv":4,"cat":"海岸","tip":"やや下に曲がった嘴。夏羽では腹の黒斑が目立つ。冬羽は灰褐色。"},{"n":"ミユビシギ","tax":"Calidris alba","lv":4,"cat":"海岸","tip":"冬羽は白っぽく、肩に暗い部分が目立つ。嘴は比較的短く直線的。"},{"n":"トウネン","tax":"Calidris ruficollis","lv":5,"cat":"海岸","tip":"非常に小型で黒い脚、短めの嘴。夏羽では頭から胸に赤褐色が出る。"},{"n":"ヒバリシギ","tax":"Calidris subminuta","lv":5,"cat":"海岸","tip":"黄緑色系の脚と長い趾、上面の細かな模様。トウネンより脚や趾が長い。"},{"n":"オジロトウネン","tax":"Calidris temminckii","lv":5,"cat":"海岸","tip":"短めの嘴と黄緑色系の脚、地味な灰褐色の上面。外側尾羽が白い。"},{"n":"イソシギ","tax":"Actitis hypoleucos","lv":3,"cat":"河川・池","tip":"翼の前に白い部分が肩へ食い込む。尾を上下に振る習性。"},{"n":"キアシシギ","tax":"Tringa brevipes","lv":4,"cat":"海岸","tip":"黄色い脚と直線的な嘴。夏羽は下面に細かい横斑。"},{"n":"アオアシシギ","tax":"Tringa nebularia","lv":4,"cat":"海岸","tip":"長い緑灰色系の脚とやや上に反った嘴。"},{"n":"タカブシギ","tax":"Tringa glareola","lv":5,"cat":"河川・池","tip":"黄緑色系の脚、背の白い斑点と目の上の淡い眉斑。"},{"n":"タシギ","tax":"Gallinago gallinago","lv":4,"cat":"河川・池","tip":"非常に長い直線的な嘴と背の縦縞。近縁のジシギ類とは飛翔時の特徴も重要。"},{"n":"トビ","tax":"Milvus migrans","lv":1,"cat":"海岸","tip":"長い翼と浅い凹みのある尾。尾を広げると凹みが目立たないことも。","habitats":["海岸","河川・池","街・草地"]},{"n":"ノスリ","tax":"Buteo japonicus","lv":3,"cat":"街・草地","tip":"幅広い翼と比較的短い尾。飛翔時は翼角の暗色斑や腹の模様が手掛かり。","habitats":["街・草地","森林・公園"]},{"n":"オオタカ","tax":"Astur gentilis,Accipiter gentilis","lv":4,"cat":"森林・公園","tip":"成鳥は太い白い眉斑と下面の細い横斑、がっしりした体格。幼鳥の下面は縦斑。","habitats":["森林・公園","街・草地"]},{"n":"ハイタカ","tax":"Accipiter nisus","lv":5,"cat":"森林・公園","tip":"細長い尾と比較的細い体。オオタカやツミと大きさ・翼形・顔模様を総合比較。","habitats":["森林・公園","街・草地"]},{"n":"ツミ","tax":"Tachyspiza gularis,Accipiter gularis","lv":5,"cat":"森林・公園","tip":"小型で比較的短い翼、細い脚。雌雄や年齢で色彩が異なり、ハイタカと似る。","habitats":["森林・公園","街・草地"]},{"n":"チョウゲンボウ","tax":"Falco tinnunculus","lv":3,"cat":"街・草地","tip":"尖った翼と長い尾。赤褐色の背に暗色斑があり、雄の頭は灰色系。","habitats":["街・草地"]},{"n":"ハヤブサ","tax":"Falco peregrinus","lv":3,"cat":"海岸","tip":"尖った翼と太く黒い頬のひげ模様。成鳥は灰色系の上面、幼鳥は褐色系。","habitats":["海岸","街・草地"]},{"n":"ミサゴ","tax":"Pandion haliaetus","lv":2,"cat":"海岸","tip":"白い頭に黒い過眼線、白い下面と翼角の暗色斑。飛翔時の翼は長い。","habitats":["海岸","河川・池"]},{"n":"ミヤマガラス","tax":"Corvus frugilegus","lv":3,"cat":"街・草地","tip":"成鳥は嘴の基部が裸出して白っぽい。若鳥では羽毛が残るので注意。","world":false},{"n":"コクマルガラス","tax":"Coloeus dauuricus,Corvus dauuricus","lv":3,"cat":"街・草地","tip":"小型で嘴が短い。淡色型では首から腹が白っぽく、暗色型は黒っぽい。","world":false},{"n":"ワタリガラス","tax":"Corvus corax","lv":4,"cat":"街・草地","tip":"太く長い嘴、喉の長い羽毛。飛翔時は尾がくさび形に見える。","world":false},{"n":"ツメナガセキレイ","tax":"Motacilla tschutschensis","lv":4,"cat":"街・草地","tip":"黄味のある下面と緑褐色系の背。頭部の模様に地域差があり、雌や若鳥は地味。","world":false},{"n":"キガシラセキレイ","tax":"Motacilla citreola","lv":5,"cat":"街・草地","tip":"繁殖羽の雄は頭が黄色く、翼に白帯。雌や非繁殖羽は顔の模様や翼帯を確認。","world":false},{"n":"ショウジョウコウカンチョウ","tax":"Cardinalis cardinalis","lv":1,"cat":"街・草地","tip":"雄は鮮赤色で黒い顔と冠羽。雌は褐色系で翼や尾に赤み。","world":true},{"n":"アオカケス","tax":"Cyanocitta cristata","lv":1,"cat":"森林・公園","tip":"青い冠羽と白い下面、首の黒い帯。翼に黒白の模様。","world":true},{"n":"アメリカコマツグミ","tax":"Turdus migratorius","lv":1,"cat":"街・草地","tip":"赤橙色の胸と灰褐色の背。目の周囲に白い模様。","world":true},{"n":"オウゴンヒワ","tax":"Spinus tristis","lv":2,"cat":"街・草地","tip":"繁殖羽の雄は黄色と黒。雌や冬羽は淡い色で翼の白帯が目立つ。","world":true},{"n":"ルリノジコ","tax":"Passerina cyanea","lv":3,"cat":"街・草地","tip":"繁殖羽の雄は鮮やかな青。雌は褐色で嘴は太め。","world":true},{"n":"ムラサキノジコ","tax":"Passerina ciris","lv":2,"cat":"街・草地","tip":"雄は青い頭、緑の背、赤い下面。雌は黄緑色系。","world":true},{"n":"ルリイカル","tax":"Passerina caerulea","lv":4,"cat":"街・草地","tip":"雄は青く、翼に赤褐色の帯がある。太く大きな嘴。","world":true},{"n":"ミヤマシトド","tax":"Zonotrichia leucophrys","lv":3,"cat":"街・草地","tip":"成鳥の頭に黒白の縦縞。若鳥では褐色と淡色の縞。","world":true},{"n":"ノドジロシトド","tax":"Zonotrichia albicollis","lv":4,"cat":"街・草地","tip":"白い喉と目先の黄色い斑。頭の縞は白または淡褐色。","world":true},{"n":"ズグロシトド","tax":"Zonotrichia atricapilla","lv":4,"cat":"街・草地","tip":"頭頂に黄色い斑と黒い側線。冬や若鳥では頭の模様が淡い。","world":true},{"n":"ユキヒメドリ","tax":"Junco hyemalis","lv":3,"cat":"街・草地","tip":"淡い桃色の嘴と白い腹、外側の白い尾羽。体色に地域差。","world":true},{"n":"カリフォルニアカケス","tax":"Aphelocoma californica","lv":4,"cat":"森林・公園","tip":"青い頭・翼・尾、灰褐色の背と淡い喉。冠羽がない。","world":true},{"n":"ステラーカケス","tax":"Cyanocitta stelleri","lv":3,"cat":"森林・公園","tip":"黒っぽい頭と冠羽、青い体。アオカケスより頭が暗い。","world":true},{"n":"ハイイロカケス","tax":"Perisoreus canadensis","lv":3,"cat":"森林・公園","tip":"灰色の体、淡い顔と暗色の後頭部。若鳥は全体に暗い。","world":true},{"n":"ワライカワセミ","tax":"Dacelo novaeguineae","lv":1,"cat":"森林・公園","tip":"大きな嘴と頭、白っぽい頭部に褐色の過眼線。","world":true},{"n":"アオバネワライカワセミ","tax":"Dacelo leachii","lv":3,"cat":"森林・公園","tip":"翼や腰の青が鮮やか。頭部は淡色で目の周囲の暗色帯が弱い。","world":true},{"n":"オニオオハシ","tax":"Ramphastos toco","lv":1,"cat":"森林・公園","tip":"巨大な橙色の嘴と先端の黒斑、黒い体と白い喉。","world":true},{"n":"サンショクキムネオオハシ","tax":"Ramphastos sulfuratus","lv":3,"cat":"森林・公園","tip":"緑を基調とした多色の嘴と黄色い喉。","world":true},{"n":"シロムネオオハシ","tax":"Ramphastos tucanus","lv":4,"cat":"森林・公園","tip":"大きな嘴は暗赤色系などで、喉は白い。地域による嘴の色の違いに注意。","world":true},{"n":"アオハシヒムネオオハシ","tax":"Ramphastos dicolorus","lv":3,"cat":"森林・公園","tip":"緑の嘴、黄色い喉、赤い胸腹部が特徴的。","world":true},{"n":"コンゴウインコ","tax":"Ara macao","lv":1,"cat":"森林・公園","tip":"赤い体、翼に黄色と青の帯、長い尾。","world":true},{"n":"ベニコンゴウインコ","tax":"Ara chloropterus","lv":3,"cat":"森林・公園","tip":"赤い体と翼の緑色の帯。白い顔に赤い羽の細線。","world":true},{"n":"ルリコンゴウインコ","tax":"Ara ararauna","lv":1,"cat":"森林・公園","tip":"青い上面と黄色い下面、白い顔に黒い羽の細線。","world":true},{"n":"スミレコンゴウインコ","tax":"Anodorhynchus hyacinthinus","lv":2,"cat":"森林・公園","tip":"全身が濃い青で、目の周囲と嘴基部が黄色い。","world":true},{"n":"モモイロインコ","tax":"Eolophus roseicapilla","lv":1,"cat":"街・草地","tip":"桃色の胸と顔、灰色の翼、淡い冠羽。","world":true},{"n":"クルマサカオウム","tax":"Lophochroa leadbeateri","lv":2,"cat":"街・草地","tip":"淡い桃色の体と赤・黄の冠羽。翼は白っぽい。","world":true},{"n":"オカメインコ","tax":"Nymphicus hollandicus","lv":1,"cat":"街・草地","tip":"細長い冠羽と橙色の頬。野生型の体は灰色。","world":true},{"n":"アカオクロオウム","tax":"Calyptorhynchus banksii","lv":3,"cat":"森林・公園","tip":"黒っぽい体と尾の赤い帯。雌には黄色い斑点や縞がある。","world":true},{"n":"エミュー","tax":"Dromaius novaehollandiae","lv":1,"cat":"街・草地","tip":"長い首と脚、灰褐色の羽毛。大型で翼は小さい。","world":true},{"n":"ヒクイドリ","tax":"Casuarius casuarius","lv":1,"cat":"森林・公園","tip":"青い首と赤い肉垂、頭の角質の突起。黒い体。","world":true},{"n":"ダチョウ","tax":"Struthio camelus","lv":1,"cat":"街・草地","tip":"非常に長い裸出した首と脚。雄は黒白、雌は灰褐色。","world":true},{"n":"コンドル","tax":"Vultur gryphus","lv":2,"cat":"山地・岩場","tip":"黒い体、白い首の襟羽と翼の白斑。成雄は頭に肉冠。","world":true,"habitats":["山地・岩場","海岸"]},{"n":"カリフォルニアコンドル","tax":"Gymnogyps californianus","lv":3,"cat":"山地・岩場","tip":"黒い体と裸出した頭。飛翔時は翼下面に大きな白斑。","world":true,"habitats":["山地・岩場"]},{"n":"ヒメコンドル","tax":"Cathartes aura","lv":4,"cat":"街・草地","tip":"成鳥は赤い裸出した頭。翼下面の風切は銀灰色に見える。","world":true,"habitats":["街・草地","森林・公園","山地・岩場"]},{"n":"クロコンドル","tax":"Coragyps atratus","lv":4,"cat":"街・草地","tip":"黒灰色の裸出した頭、短い尾。翼下面の白斑は翼端寄り。","world":true,"habitats":["街・草地","森林・公園"]},{"n":"オウサマペンギン","tax":"Aptenodytes patagonicus","lv":2,"cat":"海岸","tip":"細長い嘴、耳周辺と胸の鮮やかな橙黄色。成鳥の体は銀灰色の背と白い腹。","world":true},{"n":"コウテイペンギン","tax":"Aptenodytes forsteri","lv":3,"cat":"海岸","tip":"大型で、耳周辺の淡い黄色が胸に向かってぼやける。","world":true},{"n":"アデリーペンギン","tax":"Pygoscelis adeliae","lv":2,"cat":"海岸","tip":"黒い頭と白いアイリング、白い腹。","world":true},{"n":"ヒゲペンギン","tax":"Pygoscelis antarcticus","lv":2,"cat":"海岸","tip":"白い顔の顎下に細い黒線が入る。","world":true},{"n":"ジェンツーペンギン","tax":"Pygoscelis papua","lv":2,"cat":"海岸","tip":"頭頂を横切る白帯と橙赤色の嘴。","world":true},{"n":"マゼランペンギン","tax":"Spheniscus magellanicus","lv":4,"cat":"海岸","tip":"胸に黒帯が通常2本。頭部に白い帯。","world":true},{"n":"フンボルトペンギン","tax":"Spheniscus humboldti","lv":4,"cat":"海岸","tip":"胸の黒帯は通常1本。嘴の基部に広い桃色の裸出部。","world":true},{"n":"ケープペンギン","tax":"Spheniscus demersus","lv":4,"cat":"海岸","tip":"胸に黒帯1本。目の上に桃色の裸出部があり腹に黒斑が散る。","world":true},{"n":"ハシビロコウ","tax":"Balaeniceps rex","lv":1,"cat":"河川・池","tip":"大きな靴形の嘴と灰色の体。頭に短い冠羽。","world":true},{"n":"ホオジロカンムリヅル","tax":"Balearica regulorum","lv":2,"cat":"河川・池","tip":"金色の冠羽、白い頬、赤い喉の肉垂と灰色の体。","world":true},{"n":"カンムリヅル","tax":"Balearica pavonina","lv":3,"cat":"河川・池","tip":"金色の冠羽と黒っぽい体。頬の赤い部分が目立つ。","world":true},{"n":"ベニイロフラミンゴ","tax":"Phoenicopterus ruber","lv":2,"cat":"河川・池","tip":"鮮やかな赤桃色、長い脚と曲がった嘴。若鳥は灰色系。","world":true},{"n":"コフラミンゴ","tax":"Phoeniconaias minor","lv":3,"cat":"河川・池","tip":"小型で嘴が全体に暗色系。成鳥の体は桃色。","world":true}];
 const groups = [
 [3,'カラ類・小鳥','シジュウカラ ヤマガラ ヒガラ コガラ エナガ キクイタダキ'],
@@ -216,16 +347,82 @@ function prefetch(){if(!game||game.ended||pending||bufferError)return;pruneBuffe
 function updateReady(){let el=$('readyStatus'),load=$('bufferStatus');let target=bufferTarget(),n=ready.length;let msg=target?`先読み：${n} / ${target}問 準備済み${pending?' ・ 読み込み中…':bufferError?' ・ 再取得待ち':n>=target?' ✓':''}`:'';if(el)el.textContent=msg;if(load)load.textContent=msg;}
 function headText(g,done=false){return `${scopeLabel(g)} ・ ${levels[g.level-1][0]} ／ 第 ${g.done+(done?0:1)}${Number.isFinite(g.count)?' / '+g.count:''} 問`}
 function loading(){app.classList.remove('has-dock');app.innerHTML=`<div class="quizhead"><span>${esc(headText(game))}</span><span class="pill">${game.correct} 正解</span></div><div class="load"><div class="loadbird">🐥</div><h2>鳥たちを探しているよ…</h2><div class="spinner"></div><p class="sub">次の問題も先読みしています。</p><p class="sub" id="bufferStatus" aria-live="polite"></p><p class="sub" id="photoStatus" role="status">${esc(qualityPhase)}</p><div class="actions" style="justify-content:center"><button class="ghost" id="cancel">ホームへ</button></div></div>`;$('cancel').onclick=home;updateReady();}
-async function next(initial=false){if(!game||advancing)return;if(game.ended||game.done>=game.count){finish();return;}let token=generation,g=game;advancing=true;q=null;pruneBuffer();clearTimeout(retryTimer);retryTimer=null;bufferError=null;let need=1;try{if(ready.length<need){loading();while(token===generation&&ready.length<need){prefetch();let p=pending;if(!p)break;await p;if(token!==generation)return;pruneBuffer();if(bufferError){if(ready.length)break;throw bufferError;}}}if(token!==generation)return;let item=ready.shift();if(!validItem(item))throw bufferError||Error('使用できる写真が揃いませんでした。');q=item;bufferError=null;renderQuestion();prefetch();updateReady();window.scrollTo(0,0);}catch(e){if(token===generation)showError(e.message);}finally{if(token===generation)advancing=false;}}
+async function next(initial=false){document.querySelector('.verdict-flash')?.remove();if(!game||advancing)return;if(game.ended||game.done>=game.count){finish();return;}let token=generation,g=game;advancing=true;q=null;pruneBuffer();clearTimeout(retryTimer);retryTimer=null;bufferError=null;let need=1;try{if(ready.length<need){loading();while(token===generation&&ready.length<need){prefetch();let p=pending;if(!p)break;await p;if(token!==generation)return;pruneBuffer();if(bufferError){if(ready.length)break;throw bufferError;}}}if(token!==generation)return;let item=ready.shift();if(!validItem(item))throw bufferError||Error('使用できる写真が揃いませんでした。');q=item;bufferError=null;renderQuestion();prefetch();updateReady();window.scrollTo(0,0);}catch(e){if(token===generation)showError(e.message);}finally{if(token===generation)advancing=false;}}
 function showError(reason){app.classList.remove('has-dock');app.innerHTML=`<section class="panel"><h2>🐥 写真が見つからなかったよ</h2><p>${esc(reason)}</p><p class="sub">通信環境や写真サービスの状態を確認してください。記録は減りません。</p><div class="actions"><button class="primary" id="retry">もう一度探す</button><button class="ghost" id="finishErr">ここまでの結果</button><button class="ghost" id="back">ホームへ</button></div></section>`;$('retry').onclick=()=>next();$('finishErr').onclick=finish;$('back').onclick=home;}
-function credit(p){let l=licenses[p.license];return `${esc(p.credit)} · <a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a> · <a href="https://www.inaturalist.org/photos/${encodeURIComponent(p.id)}" target="_blank" rel="noopener">写真の出典</a>`}
-function renderQuestion(){let done=q.answer!==null,correct=q.opts[q.answer]===q.target,g=game;let cards=q.opts.map((b,i)=>{let p=q.photos[i],cl=done?(b===q.target?'good':i===q.answer?'bad':''):'';return `<article class="card ${cl}"><button class="pic" data-choice="${i}" ${done?'disabled':''} aria-label="写真 ${'ABCD'[i]} を選ぶ"><span class="photoSlot" data-photo="${i}"></span><span class="letter">${done&&b===q.target?'✓ ':''}${'ABCD'[i]}</span>${done&&(b===q.target||i===q.answer)?`<span class="answer-mark ${b===q.target?'yes':'no'}">${b===q.target?'○ 正解':'× 不正解'}</span>`:''}</button><div class="credit">${credit(p)}</div><div class="tools"><button data-zoom="${i}">🔍 拡大</button><button data-report="${i}" ${rejected.has(p.id)?'disabled':''}>${rejected.has(p.id)?'除外済み':'写真を除外'}</button></div>${done?`<div class="info"><div class="tag">${b===q.target?'✓ 正解の鳥':i===q.answer?'あなたの回答':'見比べてみよう'}</div><h3>${esc(b.n)}</h3><div>${tipHTML(b.tip)}</div></div>`:''}</article>`}).join('');app.innerHTML=`<div class="quizhead"><span>${esc(headText(g,done))}</span><span class="pill">${g.mode==='survival'?'🔥 '+(g.ended?g.maxStreak:g.streak)+'連続':'🌱 '+g.correct+'正解'}</span></div>${Number.isFinite(g.count)?`<div class="progress"><span style="width:${100*g.done/g.count}%"></span></div>`:''}<div class="question"><div class="eyebrow">${esc(modes.find(m=>m[0]===g.mode)[1])} ・ ${q.opts.length}択</div><h2><strong>${esc(q.target.n)}</strong> はどれ？</h2><p class="sub">${done?'写真と見分け方を比べてみよう！':'正しい鳥の写真をタップしてね。'}</p></div>${done?`<div class="result ${correct?'':'wrong'}" role="status"><span class="spark">${correct?'○':'×'}</span> <b>${correct?'正解！':'不正解！'+(g.mode==='survival'?' チャレンジ終了':'')}</b><p>正解は ${esc(q.target.n)}（${'ABCD'[q.opts.indexOf(q.target)]}）${g.newRecord?' ・ 🏆 最高記録更新！':''}</p></div>`:''}<div class="grid">${cards}</div><div class="ready" id="readyStatus"></div><div class="quiz-actions">${done?'':g.mode!=='survival'?'<button class="ghost" id="skip">問題をスキップ</button>':''}<button class="ghost" id="endGame">${g.mode==='endless'?'終了して結果を見る':'ここで終了'}</button></div>${footer()}${done?`<div class="next-dock"><div class="next-inner"><span class="dock-verdict ${correct?'yes':'no'}" role="status">${correct?'○ 正解！':'× 不正解！'}</span><button class="primary" id="next">${g.ended||g.done>=g.count?'結果を見る':'次の問題へ'} →</button></div></div>`:''}`;
+function credit(p){let l=licenses[p.license];return `${esc(p.credit.replaceAll('&amp;','&'))} · <a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a> · <a href="https://www.inaturalist.org/photos/${encodeURIComponent(p.id)}" target="_blank" rel="noopener">写真の出典</a>`}
+function renderQuestion(){let done=q.answer!==null,correct=q.opts[q.answer]===q.target,g=game;let cards=q.opts.map((b,i)=>{let p=q.photos[i],cl=done?(b===q.target?'good':i===q.answer?'bad':''):'';return `<article class="card ${cl}"><button class="pic" data-choice="${i}" ${done?'disabled':''} aria-label="写真 ${'ABCD'[i]} を選ぶ"><span class="photoSlot" data-photo="${i}"></span><span class="letter">${done&&b===q.target?'✓ ':''}${'ABCD'[i]}</span>${done&&(b===q.target||i===q.answer)?`<span class="answer-mark ${b===q.target?'yes':'no'}">${b===q.target?'○ 正解':'× 不正解'}</span>`:''}</button><div class="credit">${credit(p)}</div><div class="tools"><button data-zoom="${i}">🔍 拡大</button><button data-report="${i}" ${rejected.has(p.id)?'disabled':''}>${rejected.has(p.id)?'除外済み':'写真を除外'}</button></div>${done?`<div class="info"><div class="tag">${b===q.target?'✓ 正解の鳥':i===q.answer?'あなたの回答':'見比べてみよう'}</div><h3>${esc(b.n)}</h3><div>${tipHTML(b.tip)}</div></div>`:''}</article>`}).join('');app.innerHTML=`<div class="quizhead"><span>${esc(headText(g,done))}</span><span class="pill">${g.mode==='survival'?'🔥 '+(g.ended?g.maxStreak:g.streak)+'連続':'🌱 '+g.correct+'正解'}</span></div>${Number.isFinite(g.count)?`<div class="progress"><span style="width:${100*g.done/g.count}%"></span></div>`:''}<div class="question"><div class="eyebrow">${esc(modes.find(m=>m[0]===g.mode)[1])} ・ ${q.opts.length}択</div><h2><strong>${esc(q.target.n)}</strong> はどれ？</h2><p class="sub">${done?'写真と見分け方を比べてみよう！':'正しい鳥の写真をタップしてね。'}</p></div>${done?`<div class="result ${correct?'':'wrong'}" role="status"><span class="spark">${correct?'○':'×'}</span> <b>${correct?'正解！':'不正解！'+(g.mode==='survival'?' チャレンジ終了':'')}</b><p>正解は ${esc(q.target.n)}（${'ABCD'[q.opts.indexOf(q.target)]}）${g.newRecord?' ・ 🏆 最高記録更新！':''}</p></div>`:''}<div class="grid${done?'':' playing82'}">${cards}</div><div class="ready" id="readyStatus"></div><div class="quiz-actions">${done?'':g.mode!=='survival'?'<button class="ghost" id="skip">問題をスキップ</button>':''}<button class="ghost" id="endGame">${g.mode==='endless'?'終了して結果を見る':'ここで終了'}</button></div>${footer()}${done?`<div class="next-dock"><div class="next-inner"><span class="dock-verdict ${correct?'yes':'no'}" role="status">${correct?'○ 正解！':'× 不正解！'}</span><button class="primary" id="next">${g.ended||g.done>=g.count?'結果を見る':'次の問題へ'} →</button></div></div>`:''}`;
 app.classList.toggle('has-dock',done);
-app.querySelectorAll('[data-photo]').forEach(el=>{let i=+el.dataset.photo,p=q.photos[i];let img=p.img;img.alt=done?q.opts[i].n:'野鳥の写真 '+('ABCD'[i]);mount81(el,img,p.view81)});app.querySelectorAll('[data-choice]').forEach(x=>x.onclick=()=>answer(+x.dataset.choice));app.querySelectorAll('[data-zoom]').forEach(x=>x.onclick=()=>zoom(+x.dataset.zoom));app.querySelectorAll('[data-report]').forEach(x=>x.onclick=()=>report(+x.dataset.report));if($('next'))$('next').onclick=()=>next();if($('skip'))$('skip').onclick=()=>{next()};$('endGame').onclick=()=>{if(g.mode==='endless'||g.ended||confirm('ここまでの結果を表示しますか？'))finish()};updateReady();}
-function answer(i){if(!q||q.answer!==null||!game||!Number.isInteger(i)||i<0||i>=q.opts.length)return;let g=game;q.answer=i;let good=q.opts[i]===q.target;g.done++;g.newRecord=false;if(good){g.correct++;g.streak++;g.maxStreak=Math.max(g.maxStreak,g.streak);if(g.mode==='survival'&&g.streak>(records[bestKey(g)]||0)){records[bestKey(g)]=g.streak;g.newRecord=true;}}else{g.miss.push(q.target.n);let wrong=q.opts[i].n;let row=conflicts[q.target.n]||(conflicts[q.target.n]={});row[wrong]=(row[wrong]||0)+1;g.streak=0;if(g.mode==='survival')g.ended=true;}let h=history[q.target.n]||{ok:0,miss:0};h[good?'ok':'miss']++;history[q.target.n]=h;save();if(g.ended||g.done>=g.count){clearBuffer();}renderQuestion();flashVerdict(good);if(!g.ended)prefetch();updateReady();}
+app.querySelectorAll('[data-photo]').forEach(el=>{let i=+el.dataset.photo,p=q.photos[i];let img=p.img;img.alt=done?q.opts[i].n:'野鳥の写真 '+('ABCD'[i]);mount81(el,img,p.view81)});app.querySelectorAll('[data-choice]').forEach(x=>x.onclick=()=>answer(+x.dataset.choice));app.querySelectorAll('[data-zoom]').forEach(x=>x.onclick=()=>zoom(+x.dataset.zoom));app.querySelectorAll('[data-report]').forEach(x=>x.onclick=()=>report(+x.dataset.report));if($('next'))$('next').onclick=()=>next();if($('skip'))$('skip').onclick=()=>{next()};$('endGame').onclick=()=>{if(g.mode==='endless'||g.ended||confirm('ここまでの結果を表示しますか？'))finish()};if(!done)fitPhotos82(null);updateReady();}
+function answer(i){if(!q||q.answer!==null||!game||!Number.isInteger(i)||i<0||i>=q.opts.length)return;let g=game;q.answer=i;let good=q.opts[i]===q.target;g.done++;g.newRecord=false;if(good){g.correct++;g.streak++;g.maxStreak=Math.max(g.maxStreak,g.streak);if(g.mode==='survival'&&g.streak>(records[bestKey(g)]||0)){records[bestKey(g)]=g.streak;g.newRecord=true;}}else{g.miss.push(q.target.n);missedPhoto82(g,q,i);let wrong=q.opts[i].n;let row=conflicts[q.target.n]||(conflicts[q.target.n]={});row[wrong]=(row[wrong]||0)+1;g.streak=0;if(g.mode==='survival')g.ended=true;}let h=history[q.target.n]||{ok:0,miss:0};h[good?'ok':'miss']++;history[q.target.n]=h;save();if(g.ended||g.done>=g.count){clearBuffer();}renderQuestion();flashVerdict(good);if(!g.ended)prefetch();updateReady();}
 function report(i){if(!q||!q.photos[i]||!confirm('この写真を今後の出題から除外しますか？ 未回答の場合は別の問題に進みます。'))return;let p=q.photos[i],reason=prompt('除外理由（見づらい／誤同定など。個人情報は書かないでください）','見づらい');if(reason===null)return;rejected.add(p.id);reports[p.id]={id:p.id,bird:q.opts[i].n,reason:reason.slice(0,120),at:new Date().toISOString()};save();pruneBuffer();if(q.answer===null){next();}else{renderQuestion();prefetch();}}
 function zoom(i){let p=q.photos[i];$('zoomImg').onerror=()=>{$('zoomImg').onerror=null;$('zoomImg').src=p.url};$('zoomImg').src=p.url.replace(/\/medium\.(?=[a-z]+(?:\?|$))/i,'/large.');$('zoomCredit').innerHTML=credit(p);$('zoom').showModal();}
-function finish(){if(!game)return;app.classList.remove('has-dock');let g=game;clearBuffer();q=null;game=null;let rate=g.done?Math.round(g.correct/g.done*100):0;app.innerHTML=`<section class="hero"><div class="eyebrow">${esc(scopeLabel(g))} ・ おつかれさま！</div><h1>${g.mode==='survival'?'🏆 '+g.maxStreak+'連続正解':g.done?'🌸 '+rate+'% 正解':'また遊んでね！'}</h1><p>${g.done}問中 ${g.correct}問正解${g.mode==='survival'?' ／ 最高記録 '+(records[bestKey(g)]||0)+'連続':''}</p></section><section class="panel"><h2>🐤 おさらい</h2>${g.miss.length?[...new Set(g.miss)].map(n=>`<div class="entry"><b>${esc(n)}</b>${esc(byName.get(n)?.tip)}</div>`).join(''):g.done?'<p>全問正解！ すばらしいね。</p>':'<p>まだ回答していません。</p>'}<div class="actions"><button class="primary" id="again">もう一度遊ぶ</button><button class="ghost" id="back">ホームへ</button></div></section>${footer()}`;$('again').onclick=()=>{home();start(g.review&&weakness().length>0)};$('back').onclick=home;window.scrollTo(0,0);}
+// Store only photo metadata, never an image element or an expiring blob URL.
+function missedPhoto82(g,item,choice){
+ const correct=item.opts.indexOf(item.target);
+ const options=item.opts.map(({n,tip})=>({n,tip}));
+ (g.photoMiss??=[]).push({round:g.done,correct,choice,options,photos:wireQuestion(item).photos});
+}
+function misses82(g){
+ return (g.photoMiss||[]).map(({round,correct,choice,options},i)=>`<details class="mistake82">
+ <summary><span class="no82">第${round}問</span> ${esc(options[correct].n)}　<small>回答　${esc(options[choice].n)}</small></summary>
+ <div data-recap="${i}"></div></details>`).join('')
+}
+function bindReview82(rows,playerId){
+ app.querySelectorAll('[data-recap]').forEach(box=>{
+  const row=rows[+box.dataset.recap],outer=box.closest('details');
+  if(!row?.photos?.length||!outer)return;
+  outer.addEventListener('toggle',()=>{
+   if(!outer.open||box.childElementCount)return;
+   const answer=playerId?row.answers[playerId]?.i:row.choice;
+   const correct=row.correct;
+   let compare=[correct];
+   if(Number.isInteger(answer)&&answer!==correct)compare.push(answer);
+   else compare.push(...row.options.map((o,i)=>i).filter(i=>i!==correct));
+   const thumb=(j)=>`<section><div class="caption82 ${j===correct?'right82':j===answer?'wrong82':''}">${j===correct?'○ 正解':j===answer?'× あなたの回答':'選択肢 '+('ABCD'[j])}</div>
+    <h3>${esc(row.options[j].n)}</h3><div data-ref="${j}"></div><p>${tipHTML(row.options[j].tip||'')}</p></section>`;
+   box.innerHTML=`<p class="tap82">写真をタップすると拡大できます。</p><div class="reviewGrid82">${compare.map(thumb).join('')}</div>
+   <div class="more82"><h3>ほかの写真で見比べる</h3><div class="switch82">${compare.map(j=>`<button data-more="${j}">${esc(row.options[j].n)}</button>`).join('')}</div><div class="sample82"></div></div>`;
+   box.querySelectorAll('[data-ref]').forEach(ref=>studyPhoto82(ref,row.photos[+ref.dataset.ref],row.options[+ref.dataset.ref].n));
+   const refs=new Map();
+   const show=j=>{
+    box.querySelectorAll('[data-more]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.more===j));
+    const panel=box.querySelector('.sample82');
+    if(!refs.has(j)){
+     const holder=document.createElement('div');refs.set(j,holder);panel.append(holder);
+     const seen=new Set(row.photos.map(p=>String(p.id)));
+     const pool=shuffle([...(catalog.species[row.options[j].n]||[])]).filter(p=>!seen.has(String(p.id))&&!rejected.has(String(p.id))&&!blocked8(p)&&!failedPhotos.has(p.id)&&!net?.matchExcluded?.has(String(p.id)));
+     const examples=pool.slice(0,3);
+     if(!examples.length)holder.innerHTML='<p class="sub">この鳥の別の写真はまだありません。</p>';
+     else{
+      holder.className='alt82';
+      for(const p of examples){
+       let node=document.createElement('div');holder.append(node);studyPhoto82(node,p,row.options[j].n)
+      }
+     }
+    }
+    refs.forEach((node,index)=>node.hidden=index!==j)
+   };
+   box.querySelectorAll('[data-more]').forEach(b=>b.onclick=()=>show(+b.dataset.more));
+   show(correct)
+  })
+ })
+}
+function studyPhoto82(holder,p,name){
+ if(!photoValid(p)){holder.textContent='この写真は表示できません。';return}
+ holder.innerHTML=`<button class="study82" disabled aria-label="${esc(name)}の写真を拡大"><span>読み込み中…</span></button><div class="credit">${credit(p)}</div>`;
+ const btn=holder.querySelector('button');btn.dataset.photoId=p.id;
+ const get=async()=>{
+  btn.disabled=true;
+  const img=await loadPhoto(p.url).catch(()=>null);
+  btn.disabled=false;
+  if(!img){btn.textContent='もう一度読み込む';btn.onclick=get;return}
+  btn.replaceChildren();img.alt=name;
+  mount81(btn,img,p.view81);
+  btn.onclick=()=>{$('zoomImg').onerror=null;$('zoomImg').src=img.src;$('zoomCredit').innerHTML=credit(p);$('zoom').showModal()}
+ };get()
+}
+
+function finish(){document.querySelector('.verdict-flash')?.remove();if(!game)return;app.classList.remove('has-dock');let g=game;clearBuffer();q=null;game=null;let rate=g.done?Math.round(g.correct/g.done*100):0;app.innerHTML=`<section class="hero"><div class="eyebrow">${esc(scopeLabel(g))} ・ おつかれさま！</div><h1>${g.mode==='survival'?'🏆 '+g.maxStreak+'連続正解':g.done?'🌸 '+rate+'% 正解':'また遊んでね！'}</h1><p>${g.done}問中 ${g.correct}問正解${g.mode==='survival'?' ／ 最高記録 '+(records[bestKey(g)]||0)+'連続':''}</p></section><section class="panel"><h2>🐤 おさらい</h2>${g.miss.length?misses82(g):g.done?'<p>全問正解！ すばらしいね。</p>':'<p>まだ回答していません。</p>'}<div class="actions"><button class="primary" id="again">もう一度遊ぶ</button><button class="ghost" id="back">ホームへ</button></div></section>${footer()}`;bindReview82(g.photoMiss||[]);$('again').onclick=()=>{home();start(g.review&&weakness().length>0)};$('back').onclick=home;window.scrollTo(0,0);}
 function book(){stop();app.innerHTML=`<section class="panel"><h2>📖 野鳥の識別メモ</h2><p class="sub">${birds.length}種の名前と特徴。写真はクイズで確認できます。</p><div class="row"><div class="field"><label for="search">名前・特徴から検索</label><input type="search" id="search" placeholder="例：カモ、白い頬"></div><div class="field"><label for="bookscope">地域</label><select id="bookscope"><option value="all">すべて</option><option value="jp">日本</option><option value="world">海外</option></select></div><div class="field"><label for="bookcat">場所</label><select id="bookcat">${cats.map(c=>`<option>${c}</option>`).join('')}</select></div></div></section><div class="list" id="entries"></div>${footer()}`;let show=()=>{let s=$('search').value.trim().toLowerCase(),c=$('bookcat').value,w=$('bookscope').value;$('entries').innerHTML=birds.filter(b=>inHabitat(b,c)&&(w==='all'||!!b.world===(w==='world'))&&(b.n+b.tax+b.tip).toLowerCase().includes(s)).map(b=>`<article class="entry"><span class="badge">${b.world?'海外':'日本'} · ${esc((b.habitats||[b.cat]).join('、'))} · ${levels[b.lv-1][0]}</span><b>${esc(b.n)}</b><div class="sub">${esc(b.tax.split(',')[0])}</div><p>${tipHTML(b.tip)}</p>${history[b.n]?`<div class="sub">正解 ${history[b.n].ok} / 不正解 ${history[b.n].miss}</div>`:''}</article>`).join('')||'<p>該当する鳥はいません。</p>'};$('search').oninput=show;$('bookcat').onchange=show;$('bookscope').onchange=show;show();}
 function flashVerdict(good){document.querySelector('.verdict-flash')?.remove();let e=document.createElement('div');e.className='verdict-flash '+(good?'':'no');e.setAttribute('aria-hidden','true');e.textContent=good?'○ 正解！':'× 不正解！';document.body.append(e);setTimeout(()=>e.remove(),700);}
 // Online sessions: host-authoritative rules; spectators never block the game.
@@ -234,16 +431,15 @@ const netModes={accuracy:'正答数対決',speed:'早押し対決',survival:'サ
 const myName=()=>($('netName')?.value||'').trim().slice(0,20)||'ゲスト';
 function onlineClose(){let n=net;if(!n)return;if(!n.host)netSend(n.conn,{type:'leave8'});else broadcast(n,{type:'reject',reason:'ホストがルームを閉じました。'});net=null;generation++;clearTimeout(n.timer);clearTimeout(n.retry);clearTimeout(n.connectTimer);clearTimeout(n.rejoinTimer);clearTimeout(n.lostTimer);setTimeout(()=>{try{n.peer?.destroy()}catch{}},150);app.classList.remove('has-dock');}
 function netSend(c,m){if(c?.open)try{c.send(JSON.parse(JSON.stringify(m)))}catch{}}
-function broadcast(n,m){for(let c of n.links.values())if(c.role)netSend(c.conn,m);}
+function broadcast(n,m){for(let c of n.links.values())if(c.role&&(c.role!=='waiting'||['lobby','reject','state8'].includes(m.type)))netSend(c.conn,m);}
 function netStatus(t){let e=$('netStatus');if(e)e.textContent=t;}
-function onlineMenu(intent){stop();let code=new URLSearchParams(location.search).get('room')||'';app.innerHTML=`<section class="hero"><div class="eyebrow">TORILAB / ONLINE</div><h1>友達と遊ぶ</h1><p>2人で対戦したり、友達がひとりで遊ぶ様子を観戦できます。招待URLを送り合って遊ぼう。</p></section><section class="panel"><div class="field"><label for="netName">ニックネーム</label><input id="netName" type="text" maxlength="20" placeholder="名前を入力（任意）"></div><h2 style="margin-top:18px">友達を招待する</h2><div class="row"><div class="field"><label>遊び方</label><select id="netMode">${Object.entries(netModes).map(([v,l])=>`<option value="${v}">${l}</option>`).join('')}</select></div><div class="field" id="soloBox" hidden><label>観戦するプレイ</label><select id="soloMode">${modes.map(m=>`<option value="${m[0]}">${m[1]}</option>`).join('')}</select></div></div><div class="row"><div class="field"><label>出題範囲</label><select id="netScope">${scopes.map(s=>`<option value="${s[0]}" ${settings.scope===s[0]?'selected':''}>${s[1]}</option>`).join('')}</select></div><div class="field"><label id="netFilterLabel">鳥がいる場所</label><select id="netFilter"></select></div></div><div class="row"><div class="field"><label>難易度</label><select id="netLevel">${levels.map((l,i)=>`<option value="${i+1}" ${settings.level===i+1?'selected':''}>${l[0]}</option>`).join('')}</select></div><div class="field" id="netCountBox"><label>問題数</label><select id="netCount">${[5,10,20,30].map(v=>`<option ${v===settings.count?'selected':''}>${v}</option>`).join('')}</select></div></div><div class="actions"><button class="primary" id="createRoom">招待ルームを作る</button></div></section><section class="panel"><h2>友達の招待に参加</h2><div class="field"><label for="roomCode">6桁のルーム番号</label><input id="roomCode" inputmode="numeric" maxlength="6" value="${esc(/^\d{6}$/.test(code)?code:'')}" placeholder="123456"></div><div class="actions"><button class="primary" id="joinPlayer">対戦する</button><button class="ghost" id="joinWatch">観戦する</button></div><p class="sub" id="netStatus" role="status"></p></section><p class="sub">友達限定のP2P接続です。通信環境によって接続できない場合があります。相手にIPアドレスが伝わる可能性があります。</p>${footer()}`;
-let update=()=>{let s=$('netScope').value,t=s==='test';$('netFilterLabel').textContent=t?'検定の種類':'鳥がいる場所';$('netFilter').innerHTML=t?tests.map(x=>`<option value="${x.id}" ${settings.test===x.id?'selected':''}>${x.label}</option>`).join(''):cats.map(x=>`<option ${settings.cat===x?'selected':''}>${x}</option>`).join('');};update();$('netScope').onchange=update;let updateMode=()=>{let m=$('netMode').value;$('soloBox').hidden=m!=='watch';$('netCountBox').hidden=m==='survival'||(m==='watch'&&$('soloMode').value!=='normal');};if(intent==='watch')$('netMode').value='watch';$('netMode').onchange=updateMode;$('soloMode').onchange=updateMode;updateMode();$('createRoom').onclick=()=>{let mode=$('netMode').value,scope=$('netScope').value,solo=$('soloMode').value,cfg={scope,cat:scope==='test'?'すべて':$('netFilter').value,test:scope==='test'?$('netFilter').value:settings.test,level:+$('netLevel').value,mode:mode==='watch'?solo:'normal',count:+$('netCount').value,review:false,netMode:mode};if(mode==='survival'||(mode==='watch'&&solo!=='normal'))cfg.count=null;if(poolFor(cfg).length<2){netStatus('この条件では出題できません。');return}connectRoom(true,myName(),null,null,cfg)};$('joinPlayer').onclick=()=>join('player');$('joinWatch').onclick=()=>join('watch');function join(role){let c=$('roomCode').value.trim();if(!/^\d{6}$/.test(c)){netStatus('6桁の番号を入力してください。');return}connectRoom(false,myName(),c,role);}}
+let onlineMenu;
 let peerLoading=null;function loadPeer(){if(typeof Peer==='function')return Promise.resolve();if(!peerLoading)peerLoading=new Promise((ok,no)=>{let tag=document.createElement('script'),t=setTimeout(()=>{tag.remove();no(Error('timeout'))},12000);tag.src='https://cdn.jsdelivr.net/npm/peerjs@1.5.5/dist/peerjs.min.js';tag.onload=()=>{clearTimeout(t);typeof Peer==='function'?ok():no(Error('no Peer'))};tag.onerror=()=>{clearTimeout(t);tag.remove();no(Error('network'))};document.head.append(tag)}).catch(e=>{peerLoading=null;throw e});return peerLoading}
-async function connectRoom(host,name,code,role,cfg){if(net)return;let entry=$('netStatus');if(!entry||entry.dataset.connecting)return;entry.dataset.connecting='1';netStatus('対戦通信を準備中…');try{await loadPeer()}catch{if($('netStatus')===entry){delete entry.dataset.connecting;netStatus('通信ライブラリを読み込めません。もう一度お試しください。')}return}if($('netStatus')!==entry||net)return;delete entry.dataset.connecting;let n={host,name,code:code||String(100000+crypto.getRandomValues(new Uint32Array(1))[0]%900000),role:host?'host':role,cfg,links:new Map(),players:[],queue:new Map(),wire:new Map(),phase:'lobby',round:0,seq:0,answers:{},scores:{},nextId:1,playing:false,epoch:0};net=n;app.querySelectorAll('button').forEach(b=>b.disabled=true);netStatus('接続中…');try{n.peer=host?new Peer('torilab-v8-'+n.code):new Peer();}catch(e){onlineMenu();netStatus('接続を開始できませんでした。');return}
+async function connectRoom(host,name,code,role,cfg){if(net)return;let entry=$('netStatus');if(!entry||entry.dataset.connecting)return;entry.dataset.connecting='1';netStatus('対戦通信を準備中…');try{await loadPeer()}catch{if($('netStatus')===entry){delete entry.dataset.connecting;netStatus('通信ライブラリを読み込めません。もう一度お試しください。')}return}if($('netStatus')!==entry||net)return;delete entry.dataset.connecting;let n={host,name,code:code||String(100000+crypto.getRandomValues(new Uint32Array(1))[0]%900000),role:host?'host':role,cfg,links:new Map(),players:[],queue:new Map(),wire:new Map(),phase:'lobby',round:0,seq:0,answers:{},scores:{},nextId:1,playing:false,epoch:0};net=n;app.querySelectorAll('button').forEach(b=>b.disabled=true);netStatus('接続中…');try{n.peer=host?new Peer('torilab-v82-'+n.code):new Peer();}catch(e){onlineMenu();netStatus('接続を開始できませんでした。');return}
 const fail=t=>{if(net!==n)return;onlineMenu();netStatus(t);};n.connectTimer=setTimeout(()=>fail('接続がタイムアウトしました。番号や通信環境を確認してください。'),25000);
 n.peer.on('disconnected',()=>{if(net===n&&!n.peer.destroyed){netStatus('接続サービスへ再接続中…');try{n.peer.reconnect()}catch{}}});
 n.peer.on('error',e=>{if(net!==n)return;if(!n.host||!n.id)fail('接続エラー：'+(e.type==='unavailable-id'?'番号が重複しました。作り直してください。':e.type==='peer-unavailable'?'ルームが見つかりません。':e.type||'通信を確認してください。'));else netStatus('接続サービスに問題が発生しました。');});
-n.peer.on('open',id=>{if(net!==n)return;if(n.id&&n.id===id){netStatus('接続サービスに再接続しました。');return}n.id=id;if(host){clearTimeout(n.connectTimer);n.players=[{id,name}];n.peer.on('connection',c=>hostConnection(n,c));hostLobby(n);}else{let joinAgain=()=>{if(net!==n)return;let c;try{c=n.peer.connect('torilab-v8-'+n.code,{reliable:true,serialization:'binary'})}catch{schedule();return}n.conn=c;let timer=setTimeout(()=>{if(net===n&&n.conn===c&&!c.open)c.close()},6500);c.on('open',()=>{clearTimeout(timer);netSend(c,{type:'hello',role:n.role,name:n.name,version:8,resume:!!n.joined,excluded:[...rejected]})});c.on('data',m=>{if(net!==n||n.conn!==c)return;if(m.type==='welcome'){n.joined=true;n.rejoinDeadline=0;clearTimeout(n.rejoinTimer)}guestMessage(n,m)});c.on('close',()=>{clearTimeout(timer);if(net!==n||n.conn!==c)return;schedule()});c.on('error',()=>{if(net===n&&n.conn===c){try{c.close()}catch{}schedule()}})};let schedule=()=>{if(net!==n)return;if(!n.joined){fail('ホストと接続できませんでした。');return}if(!n.rejoinDeadline)n.rejoinDeadline=Date.now()+24000;if(Date.now()>=n.rejoinDeadline){fail('再接続できなかったため退出しました。');return}clearTimeout(n.timer);n.phase='reconnecting';netLoading(n,'通信が途切れました。再接続しています…');clearTimeout(n.rejoinTimer);n.rejoinTimer=setTimeout(joinAgain,1400)};joinAgain();}});}
+n.peer.on('open',id=>{if(net!==n)return;if(n.id&&n.id===id){netStatus('接続サービスに再接続しました。');return}n.id=id;if(host){clearTimeout(n.connectTimer);n.players=[{id,name}];n.peer.on('connection',c=>hostConnection(n,c));hostLobby(n);}else{let joinAgain=()=>{if(net!==n)return;let c;try{c=n.peer.connect('torilab-v82-'+n.code,{reliable:true,serialization:'binary'})}catch{schedule();return}n.conn=c;let timer=setTimeout(()=>{if(net===n&&n.conn===c&&!c.open)c.close()},6500);c.on('open',()=>{clearTimeout(timer);netSend(c,{type:'hello',role:n.role,name:n.name,version:82,resume:!!n.joined,excluded:[...rejected]})});c.on('data',m=>{if(net!==n||n.conn!==c)return;if(m.type==='welcome'){n.joined=true;n.rejoinDeadline=0;clearTimeout(n.rejoinTimer)}guestMessage(n,m)});c.on('close',()=>{clearTimeout(timer);if(net!==n||n.conn!==c)return;schedule()});c.on('error',()=>{if(net===n&&n.conn===c){try{c.close()}catch{}schedule()}})};let schedule=()=>{if(net!==n)return;if(!n.joined){fail('ホストと接続できませんでした。');return}if(!n.rejoinDeadline)n.rejoinDeadline=Date.now()+24000;if(Date.now()>=n.rejoinDeadline){fail('再接続できなかったため退出しました。');return}clearTimeout(n.timer);n.phase='reconnecting';netLoading(n,'通信が途切れました。再接続しています…');clearTimeout(n.rejoinTimer);n.rejoinTimer=setTimeout(joinAgain,1400)};joinAgain();}});}
 
 
 
@@ -259,7 +455,7 @@ function remoteLoad(n,id,w){if(!w||!Array.isArray(w.photos)||w.photos.length<2||
 async function guestReady(n,id){let epoch=n.epoch;let imgs=await n.queue.get(id);if(net!==n||n.epoch!==epoch||n.current!==id||n.phase==='finished')return;if(!imgs){netStatus('写真を取得できませんでした。再試行してください。');let b=$('netRetry');if(b){b.hidden=false;b.onclick=()=>{b.hidden=true;remoteLoad(n,id,n.wire.get(id));guestReady(n,id)}}if(!observing(n))netSend(n.conn,{type:'loadfail',epoch,id});return}n.images=imgs;if(n.phase==='reveal')renderNetQuestion(n,'reveal');else renderNetQuestion(n,n.phase==='answer'?'answer':'ready');if(!observing(n))netSend(n.conn,{type:'ready',epoch,id});}
 function guestMessage(n,m){if(net!==n||!m||typeof m.type!=='string')return;if(m.type==='reject'){onlineMenu();netStatus(m.reason);return}if(m.type==='welcome'){clearTimeout(n.connectTimer);n.cfg=m.cfg;n.players=m.players;n.epoch=m.epoch;n.id=m.id;guestLobby(n);return}if(m.type==='roster'){n.players=m.players;n.watchers=m.watchers;if(n.phase==='lobby')guestLobby(n);return}if(m.type==='lobby'){n.phase='lobby';n.cfg=m.cfg;n.players=m.players;guestLobby(n);return}if(m.type==='reset'){n.epoch=m.epoch;n.players=m.players;n.phase='loading';n.round=m.round||0;n.current=null;n.wire.clear();n.queue.clear();n.scores=m.scores||{};n.images=null;netLoading(n,'ホストが問題を準備しています…');return}if(m.epoch!==n.epoch)return;switch(m.type){case'pause':clearTimeout(n.timer);n.phase='paused';netLoading(n,'対戦者の再接続を待っています…');break;case'prefetch':remoteLoad(n,m.id,m.w);if(n.phase==='loading')netStatus(`先読み：${n.queue.size}問`);break;case'drop':n.queue.delete(m.id);n.wire.delete(m.id);break;case'question':n.phase='ready';n.current=m.id;n.round=m.round||m.id;n.localChoice=m.choice??null;n.images=null;n.goAt=null;n.lastReveal=null;netLoading(n,'写真を読み込んでいます…');guestReady(n,m.id);break;case'go':if(m.id!==n.current)return;n.phase='answer';n.round=m.round||n.round;n.goAt=performance.now()+Math.max(0,Math.min(3000,m.delay||0));if(n.images)renderNetQuestion(n,'answer');break;case'reveal':if(m.id!==n.current)return;n.phase='reveal';n.lastReveal=m;n.scores=m.scores;if(n.images)renderNetQuestion(n,'reveal');break;case'finish':n.phase='finished';n.lastFinish=m;renderNetFinish(n,m);break;}}
 
-function renderNetQuestion(n,phase){if(net!==n||!n.current||!n.wire.has(n.current))return;let w=n.wire.get(n.current),reveal=phase==='reveal',r=n.lastReveal,watch=observing(n)&&!r?.answers?.[n.id],imgs=n.host?n.queue.get(n.current)?.photos.map(p=>p.img):n.images;if(!imgs)return;let own=reveal?r.answers[n.id]:null,good=own?.i===r?.correct;app.classList.toggle('has-dock',reveal);app.innerHTML=`<div class="quizhead"><span>${esc(netModes[n.cfg.netMode])} ・ 第${n.round}問 ・ ${levels[n.cfg.level-1][0]}</span><span class="pill">${watch?'観戦中':'オンライン'}</span></div>${netScore(n)}<div class="question"><h2 id="netPrompt">${reveal||n.localChoice!==null?`<strong>${esc(w.prompt)}</strong> はどれ？`:'問題を準備中'}</h2><p id="netStatus" class="sub" role="status">${reveal?'見分け方を確認しよう':phase==='ready'?'対戦者の読み込みを待っています…':watch?'観戦中':n.localChoice!==null?'回答済み・相手を待っています':'3秒後に回答開始'}</p></div>${reveal?`<div class="result ${!watch&&!good?'wrong':''}"><b>${watch?'回答結果':good?'○ 正解！':'× 不正解！'}</b><p>正解は ${esc(w.prompt)}（${'ABCD'[r.correct]}）</p><p>${n.players.filter(p=>r.answers[p.id]).map(p=>`${esc(p.name)}：${'ABCD'[r.answers[p.id]?.i]||'－'} ${r.answers[p.id]?.i===r.correct?'○ 正解':'× 不正解'}${n.cfg.netMode==='speed'?' '+(r.points[p.id]||0)+'pt':''}`).join(' ／ ')}</p></div>`:''}<div id="netGrid" class="grid" ${reveal||n.localChoice!==null?'':'style="visibility:hidden"'}>${w.photos.map((p,i)=>{let cls=reveal?(i===r.correct?'good':own?.i===i?'bad':''):'';return `<article class="card ${cls}"><button class="pic" data-netchoice="${i}" disabled><span class="photoSlot" data-netphoto="${i}"></span><span class="letter">${'ABCD'[i]}</span>${!reveal&&n.localChoice===i?'<span class="answer-mark yes">選択済み</span>':''}${reveal&&(i===r.correct||own?.i===i)?`<span class="answer-mark ${i===r.correct?'yes':'no'}">${i===r.correct?'○ 正解':'× 不正解'}</span>`:''}</button><div class="credit">${credit(p)}</div><div class="tools"><button data-netzoom="${i}">🔍 拡大</button></div>${reveal?`<div class="info"><h3>${esc(r.opts[i]?.n)}</h3>${n.players.some(p=>r.answers[p.id]?.i===i)?`<div class="tag">回答：${n.players.filter(p=>r.answers[p.id]?.i===i).map(p=>esc(p.name)).join('、')}</div>`:''}<p>${tipHTML(r.opts[i]?.tip)}</p></div>`:''}</article>`}).join('')}</div><div class="actions"><button class="ghost" id="netExit">退出</button>${n.host&&!reveal?'<button class="ghost" id="netAbort">ここで終了</button>':''}</div>${footer()}${reveal?`<div class="next-dock"><div class="next-inner"><span class="next-note">${n.host?'識別ポイントを確認したら次へ':'ホストの進行を待っています'}</span>${n.host?`<button class="primary" id="netNext">${r.end?'結果を見る':'次の問題へ'} →</button>`:''}</div></div>`:''}`;
+function renderNetQuestion(n,phase){if(net!==n||!n.current||!n.wire.has(n.current))return;let w=n.wire.get(n.current),reveal=phase==='reveal',r=n.lastReveal,watch=observing(n)&&!r?.answers?.[n.id],imgs=n.host?n.queue.get(n.current)?.photos.map(p=>p.img):n.images;if(!imgs)return;let own=reveal?r.answers[n.id]:null,good=own?.i===r?.correct;app.classList.toggle('has-dock',reveal);app.innerHTML=`<div class="quizhead"><span>${esc(netModes[n.cfg.netMode])} ・ 第${n.round}問 ・ ${levels[n.cfg.level-1][0]}</span><span class="pill">${watch?'観戦中':'オンライン'}</span></div>${netScore(n)}<div class="question"><h2 id="netPrompt">${reveal||n.localChoice!==null?`<strong>${esc(w.prompt)}</strong> はどれ？`:'問題を準備中'}</h2><p id="netStatus" class="sub" role="status">${reveal?'見分け方を確認しよう':phase==='ready'?'対戦者の読み込みを待っています…':watch?'観戦中':n.localChoice!==null?'回答済み・相手を待っています':'3秒後に回答開始'}</p></div>${reveal?`<div class="result ${!watch&&!good?'wrong':''}"><b>${watch?'回答結果':good?'○ 正解！':'× 不正解！'}</b><p>正解は ${esc(w.prompt)}（${'ABCD'[r.correct]}）</p><p>${n.players.filter(p=>r.answers[p.id]).map(p=>`${esc(p.name)}：${'ABCD'[r.answers[p.id]?.i]||'－'} ${r.answers[p.id]?.i===r.correct?'○ 正解':'× 不正解'}${n.cfg.netMode==='speed'?' '+(r.points[p.id]||0)+'pt':''}`).join(' ／ ')}</p></div>`:''}<div id="netGrid" class="grid${reveal?'':' playing82'}" ${reveal||n.localChoice!==null?'':'style="visibility:hidden"'}>${w.photos.map((p,i)=>{let cls=reveal?(i===r.correct?'good':own?.i===i?'bad':''):'';return `<article class="card ${cls}"><button class="pic" data-netchoice="${i}" disabled><span class="photoSlot" data-netphoto="${i}"></span><span class="letter">${'ABCD'[i]}</span>${!reveal&&n.localChoice===i?'<span class="answer-mark yes">選択済み</span>':''}${reveal&&(i===r.correct||own?.i===i)?`<span class="answer-mark ${i===r.correct?'yes':'no'}">${i===r.correct?'○ 正解':'× 不正解'}</span>`:''}</button><div class="credit">${credit(p)}</div><div class="tools"><button data-netzoom="${i}">🔍 拡大</button></div>${reveal?`<div class="info"><h3>${esc(r.opts[i]?.n)}</h3>${n.players.some(p=>r.answers[p.id]?.i===i)?`<div class="tag">回答：${n.players.filter(p=>r.answers[p.id]?.i===i).map(p=>esc(p.name)).join('、')}</div>`:''}<p>${tipHTML(r.opts[i]?.tip)}</p></div>`:''}</article>`}).join('')}</div><div class="actions"><button class="ghost" id="netExit">退出</button>${n.host&&!reveal?'<button class="ghost" id="netAbort">ここで終了</button>':''}</div>${footer()}${reveal?`<div class="next-dock"><div class="next-inner"><span class="next-note">${n.host?'識別ポイントを確認したら次へ':'ホストの進行を待っています'}</span>${n.host?`<button class="primary" id="netNext">${r.end?'結果を見る':'次の問題へ'} →</button>`:''}</div></div>`:''}`;
 app.querySelectorAll('[data-netphoto]').forEach(e=>{let im=imgs[+e.dataset.netphoto];im.alt='野鳥の写真';mount81(e,im,w.photos[+e.dataset.netphoto].view81)});$('netExit').onclick=onlineMenu;if($('netAbort'))$('netAbort').onclick=()=>onlineEnd(n,'ホストが終了しました。',false);app.querySelectorAll('[data-netzoom]').forEach(b=>b.onclick=()=>{let p=w.photos[+b.dataset.netzoom];$('zoomImg').onerror=null;$('zoomImg').src=p.url;$('zoomCredit').innerHTML=credit(p);$('zoom').showModal()});if($('netNext'))$('netNext').onclick=()=>r.end?onlineEnd(n):hostNext(n);clearTimeout(n.timer);if(phase==='answer'&&n.localChoice===null){let id=n.current;let enable=()=>{if(net!==n||n.phase!=='answer'||n.current!==id||n.localChoice!==null)return;let left=Math.ceil((n.goAt-performance.now())/1000);if(left>0){netStatus(`${left}…`);n.timer=setTimeout(enable,Math.min(250,Math.max(10,n.goAt-performance.now())));return}$('netPrompt').innerHTML=`<strong>${esc(w.prompt)}</strong> はどれ？`;$('netGrid').style.visibility='visible';netStatus(watch?'観戦中':'回答スタート！');if(!watch)app.querySelectorAll('[data-netchoice]').forEach(b=>{b.disabled=false;b.onclick=()=>netAnswer(n,+b.dataset.netchoice)})};enable();}}
 function netAnswer(n,i){if(net!==n||n.phase!=='answer'||observing(n)||n.localChoice!==null||performance.now()<n.goAt)return;n.localChoice=i;let m={type:'answer',epoch:n.epoch,id:n.current,i,elapsed:Math.max(0,performance.now()-n.goAt)};renderNetQuestion(n,'answer');if(n.host)hostAnswer(n,n.id,m);else netSend(n.conn,m);}
 
@@ -314,13 +510,13 @@ renderQuestion=function(){if(q?.kind!=='knowledge'){oldRender();return}let g=gam
 const oldAnswer=answer;
 answer=function(i){if(q?.kind!=='knowledge'){oldAnswer(i);return}if(!game||q.answer!==null||!q.opts[i])return;let g=game;q.answer=i;let good=q.opts[i]===q.target;g.done++;if(good){g.correct++;g.streak++;g.maxStreak=Math.max(g.streak,g.maxStreak);if(g.mode==='survival'){let key=kRecord(g);records[key]=Math.max(records[key]||0,g.streak);save()}}else{g.streak=0;(g.kMiss??=[]).push({prompt:q.prompt,source:q.source,visual:q.visual,opts:q.opts,correct:q.opts.indexOf(q.target),choice:i});if(g.mode==='survival')g.ended=true}if(g.ended||g.done>=g.count)clearBuffer();renderQuestion();flashVerdict(good);if(!g.ended)prefetch()};
 const oldFinish=finish;
-finish=function(){if(!game||(!game.format||game.format==='photo')){oldFinish();return}let g=game;clearBuffer();game=null;q=null;app.classList.remove('has-dock');app.innerHTML=`<section class="hero"><h1>${g.correct} / ${g.done} 正解</h1><p>最高連続正解：${g.maxStreak}</p></section><section class="panel"><h2>おさらい</h2>${(g.kMiss||[]).map(x=>`<details><summary>${rubyHTML(x.prompt)}</summary>${visualHTML(x.visual)}${kCards(x.opts,x.correct,x.choice,true,'data-review')}${kSource(x)}</details>`).join('')}${[...new Set(g.miss)].map(n=>`<div class="entry"><b>${esc(n)}</b><p>${tipHTML(byName.get(n)?.tip)}</p></div>`).join('')}<div class="actions"><button id="back" class="primary">ホームへ</button><button id="again" class="ghost">もう一度</button></div></section>`;$('back').onclick=home;$('again').onclick=()=>{home();start(false)}};
-// Lobby: no name prompt before entering. Invite chooses player or spectator explicitly in URL.
+finish=function(){document.querySelector('.verdict-flash')?.remove();if(!game||(!game.format||game.format==='photo')){oldFinish();return}let g=game;clearBuffer();game=null;q=null;app.classList.remove('has-dock');app.innerHTML=`<section class="hero"><h1>${g.correct} / ${g.done} 正解</h1><p>最高連続正解：${g.maxStreak}</p></section><section class="panel"><h2>おさらい</h2>${(g.kMiss||[]).map(x=>`<details><summary>${rubyHTML(x.prompt)}</summary>${visualHTML(x.visual)}${kCards(x.opts,x.correct,x.choice,true,'data-review')}${kSource(x)}</details>`).join('')}${misses82(g)}<div class="actions"><button id="back" class="primary">ホームへ</button><button id="again" class="ghost">もう一度</button></div></section>`;$('back').onclick=home;bindReview82(g.photoMiss||[]);$('again').onclick=()=>{home();start(false)}};
+// Lobby: no name prompt before entering. Guests choose a role inside the room.
 const defaultCfg=intent=>({...settings,tag:"all",strict81:strict81,sudden:false,rev:0,netMode:intent==='watch'?'watch':'accuracy',mode:'normal',count:10,format:settings.format||'photo',ratio:settings.ratio??50,kcat:settings.kcat||'all',goalType:'fixed',goal:5,life:3,handicap:false,hostLife:3,guestLife:3,hostGoal:5,guestGoal:5,review:false});
 function savedName(){try{return localStorage.getItem('torilab-name')||''}catch{return ''}}
 function saveName(name){try{localStorage.setItem('torilab-name',name)}catch{}}
 let inviteStarted=false;
-onlineMenu=function(intent){stop();let params=new URLSearchParams(location.search),code=params.get('room')||'';app.innerHTML=`<section class="hero"><h1>友達と遊ぶ</h1><p>対戦は2〜8人、観戦は別に8人まで。途中からの観戦もできます。</p></section><section class="panel"><h2>部屋を作る</h2><div class="actions"><button class="primary" id="createRoom">対戦ルームを作る</button><button class="ghost" id="createWatch">観戦ルームを作る</button></div></section><section class="panel"><h2>友達の部屋に参加</h2><label for="roomCode">6桁の番号</label><input id="roomCode" inputmode="numeric" maxlength="6" value="${esc(/^\d{6}$/.test(code)?code:'')}"><div class="actions"><button class="primary" id="joinPlayer">対戦者として参加</button><button class="ghost" id="joinWatch">観戦者として参加</button></div><p id="netStatus" role="status" class="sub"></p></section><p class="sub">P2P通信：通信環境によって接続できない場合があります。相手にIPアドレスが伝わる可能性があります。</p>${footer()}`;function join(role){let c=$('roomCode').value.trim();if(!/^\d{6}$/.test(c)){netStatus('6桁の番号を入力してください。');return}connectRoom(false,savedName(),c,role)}$('createRoom').onclick=()=>connectRoom(true,savedName(),null,null,defaultCfg('fight'));$('createWatch').onclick=()=>connectRoom(true,savedName(),null,null,defaultCfg('watch'));$('joinPlayer').onclick=()=>join('player');$('joinWatch').onclick=()=>join('watch');if(intent==='invite'&&!inviteStarted&&/^\d{6}$/.test(code)){inviteStarted=true;join(params.get('role')==='watch'?'watch':'player')}};
+onlineMenu=function(intent){stop();let params=new URLSearchParams(location.search),code=params.get('room')||'';app.innerHTML=`<section class="hero"><h1>友達と遊ぶ</h1><p>対戦は2〜8人、観戦は別に8人まで。途中からの観戦もできます。</p></section><section class="panel"><h2>部屋を作る</h2><div class="actions"><button class="primary" id="createRoom">対戦ルームを作る</button><button class="ghost" id="createWatch">観戦ルームを作る</button></div></section><section class="panel"><h2>友達の部屋に参加</h2><label for="roomCode">6桁の番号</label><input id="roomCode" inputmode="numeric" maxlength="6" value="${esc(/^\d{6}$/.test(code)?code:'')}"><div class="actions"><button class="primary" id="join82">入室して参加方法を選ぶ</button></div><p id="netStatus" role="status" class="sub"></p></section><p class="sub">P2P通信：通信環境によって接続できない場合があります。相手にIPアドレスが伝わる可能性があります。</p>${footer()}`;function join(role){let c=$('roomCode').value.trim();if(!/^\d{6}$/.test(c)){netStatus('6桁の番号を入力してください。');return}connectRoom(false,savedName(),c,role)}$('createRoom').onclick=()=>connectRoom(true,savedName(),null,null,defaultCfg('fight'));$('createWatch').onclick=()=>connectRoom(true,savedName(),null,null,defaultCfg('watch'));$('join82').onclick=()=>join('waiting');$('roomCode').onkeydown=e=>{if(e.key==='Enter')join('waiting')};if(intent==='invite'&&!inviteStarted&&/^\d{6}$/.test(code)){inviteStarted=true;join('waiting')}};
 function readyMap(n){return n.lobbyReady??={}}
 function cleanName(v){return String(v||'').trim().slice(0,20)}
 
@@ -329,12 +525,12 @@ function lobbySettings(g){return `<div class="row"><div class="field"><label>対
 function cfgSummary(g){return `${g.strict81&&g.format!=='knowledge'?'大写し限定 ／ ':''}${netModes[g.netMode]} ／ ${formats[g.format||'photo']} ／ ${levels[g.level-1][0]}${g.netMode==='survival'?' ／ ライフ '+(g.handicap?g.hostLife+' / '+g.guestLife:g.life):g.goalType==='first'&&g.netMode==='accuracy'?' ／ '+(g.handicap?g.hostGoal+' / '+g.guestGoal:g.goal)+'正解先取':g.count?' ／ '+g.count+'問':''}${g.format!=='photo'?' ／ '+(g.kcat==='all'?'総合':g.kcat||'総合'):''}${g.format==='mix'?' ／ 写真 '+g.ratio+'%':''}${g.format!=='knowledge'?' ／ '+scopeLabel(g):''}`}
 
 
-function roomLinks(n){let u=new URL(location.href);u.search='';u.hash='';u.searchParams.set('room',n.code);let w=new URL(u);w.searchParams.set('role','watch');return [u.href,w.href]}
+function inviteURL82(n){let u=new URL(location.href);u.search='';u.hash='';u.searchParams.set('room',n.code);return u.href}
 function bindCopy(id,value){$(id).onclick=async()=>{try{await navigator.clipboard.writeText(value);netStatus('招待URLをコピーしました。')}catch{prompt('招待URLをコピーしてください。',value)}}}
 function bindSettings8(n,g){
  $('lphoto').insertAdjacentHTML('beforeend',strictField81());
  bindStrict81(()=>{resetReady(n);g.strict81=strict81;lobbySync(n)});
- let show=()=>{formatVisibility('l7');$('lphoto').hidden=g.format==='knowledge';$('laccuracy').hidden=g.netMode!=='accuracy';$('lcountBox').hidden=g.netMode==='survival'||(g.netMode==='accuracy'&&g.goalType==='first')||(g.netMode==='watch'&&g.mode!=='normal');$('lgoalBox').hidden=g.netMode!=='accuracy'||g.goalType!=='first';$('llifeBox').hidden=g.netMode!=='survival';$('lwatchBox').hidden=g.netMode!=='watch';$('lhandBox').hidden=!(g.netMode==='survival'||(g.netMode==='accuracy'&&g.goalType==='first'));$('lhandValues').hidden=!g.handicap};show();let fields=['lmode','llevel','l7format','l7ratio','l7kcat','lscope','lfilter','lgoalType','lcount','lgoal','llife','lwatchMode','lhand','lhostHand','lguestHand'];fields.forEach(id=>$(id).onchange=()=>{let mode=$('lmode').value;if(mode==='watch'&&n.players.length>1){netStatus('観戦ルームに変えるには対戦者が退出する必要があります。');$('lmode').value=g.netMode;return}let scope=$('lscope').value;let changeScope=scope!==g.scope;Object.assign(g,{netMode:mode,level:+$('llevel').value,format:$('l7format').value,ratio:+$('l7ratio').value,kcat:$('l7kcat').value,scope,cat:scope==='test'?'すべて':changeScope?'すべて':$('lfilter').value,test:scope==='test'?(changeScope?tests[0].id:$('lfilter').value):g.test,goalType:$('lgoalType').value,goal:+$('lgoal').value,life:+$('llife').value,mode:mode==='watch'?$('lwatchMode').value:'normal',count:+$('lcount').value,handicap:$('lhand').checked});if(id==='lhostHand'||id==='lguestHand'){if(mode==='survival'){g.hostLife=+$('lhostHand').value;g.guestLife=+$('lguestHand').value}else{g.hostGoal=+$('lhostHand').value;g.guestGoal=+$('lguestHand').value}}if(mode==='survival'||(mode==='accuracy'&&g.goalType==='first')||(mode==='watch'&&g.mode!=='normal'))g.count=null;if(changeScope)$('lfilter').innerHTML=g.scope==='test'?tests.map(t=>opt(t.id,t.label,g.test)).join(''):cats.map(c=>opt(c,c,g.cat)).join('');
+ let show=()=>{formatVisibility('l7');$('lphoto').hidden=g.format==='knowledge';$('laccuracy').hidden=g.netMode!=='accuracy';$('lcountBox').hidden=g.netMode==='survival'||(g.netMode==='accuracy'&&g.goalType==='first')||(g.netMode==='watch'&&g.mode!=='normal');$('lgoalBox').hidden=g.netMode!=='accuracy'||g.goalType!=='first';$('llifeBox').hidden=g.netMode!=='survival';$('lwatchBox').hidden=g.netMode!=='watch';$('lhandBox').hidden=!(g.netMode==='survival'||(g.netMode==='accuracy'&&g.goalType==='first'));$('lhandValues').hidden=!g.handicap};show();let fields=['lmode','llevel','l7format','l7ratio','l7kcat','lscope','lfilter','lgoalType','lcount','lgoal','llife','lwatchMode','lhand','lhostHand','lguestHand'];fields.forEach(id=>$(id).onchange=()=>{let mode=$('lmode').value;if(mode==='watch'&&n.players.length>1){netStatus('先にほかの対戦者を観戦か待機に変更してください。');$('lmode').value=g.netMode;return}let scope=$('lscope').value;let changeScope=scope!==g.scope;Object.assign(g,{netMode:mode,level:+$('llevel').value,format:$('l7format').value,ratio:+$('l7ratio').value,kcat:$('l7kcat').value,scope,cat:scope==='test'?'すべて':changeScope?'すべて':$('lfilter').value,test:scope==='test'?(changeScope?tests[0].id:$('lfilter').value):g.test,goalType:$('lgoalType').value,goal:+$('lgoal').value,life:+$('llife').value,mode:mode==='watch'?$('lwatchMode').value:'normal',count:+$('lcount').value,handicap:$('lhand').checked});if(id==='lhostHand'||id==='lguestHand'){if(mode==='survival'){g.hostLife=+$('lhostHand').value;g.guestLife=+$('lguestHand').value}else{g.hostGoal=+$('lhostHand').value;g.guestGoal=+$('lguestHand').value}}if(mode==='survival'||(mode==='accuracy'&&g.goalType==='first')||(mode==='watch'&&g.mode!=='normal'))g.count=null;if(changeScope)$('lfilter').innerHTML=g.scope==='test'?tests.map(t=>opt(t.id,t.label,g.test)).join(''):cats.map(c=>opt(c,c,g.cat)).join('');
  if(id==='lmode')for(let who of ['host','guest'])$('l'+who+'Hand').value=g[who+(mode==='survival'?'Life':'Goal')];
  show();resetReady(n);lobbySync(n)})};
 
@@ -350,7 +546,7 @@ wireQuestion=function(item){return item.kind==='knowledge'?{kind:'knowledge',pro
 const oldRemote=remoteLoad;
 remoteLoad=function(n,id,w){if(w?.kind==='knowledge'){if(!annotated(w.prompt)||!Array.isArray(w.options)||w.options.length!==4||!w.options.every(o=>annotated(o.label)))return;n.wire.set(id,w);if(w.visual&&!validVisual(w.visual))return;let t=w.visual?loadPhoto(w.visual.url).then(im=>im?[im]:null):Promise.resolve([]);n.queue.set(id,t);return t}return oldRemote(n,id,w)};
 const oldGuestMessage=guestMessage;
-guestMessage=function(n,m){if(m?.type==='lobbyNotice'){netStatus(m.text);return}if(m?.type==='roleChanged'){n.role=m.role;return}if(m?.type==='lobbyState'){n.cfg=m.cfg;n.players=m.players;n.lobbyReady=m.ready||{};n.watchers=m.watchers;if(n.phase==='lobby')guestLobby(n);return}if(m?.type==='lobby'){n.lobbyReady={}}if(m?.type==='reset'){n.lives=m.lives||{};n.goals=m.goals||{};n.reviewRows=[]}if(m?.type==='reveal'){n.lives=m.lives||n.lives;n.goals=m.goals||n.goals}oldGuestMessage(n,m)};
+guestMessage=function(n,m){if(m?.type==='lobbyNotice'){netStatus(m.text);return}if(m?.type==='roleChanged'){n.role=m.role;netStatus((m.byHost?'ホストが参加方法を変更しました。':'')+roles82[m.role]+'になりました。');return}if(m?.type==='lobbyState'){n.cfg=m.cfg;n.players=m.players;n.lobbyReady=m.ready||{};n.watchers=m.watchers;if(n.phase==='lobby')guestLobby(n);return}if(m?.type==='lobby'){n.lobbyReady={}}if(m?.type==='reset'){n.lives=m.lives||{};n.goals=m.goals||{};n.reviewRows=[]}if(m?.type==='reveal'){n.lives=m.lives||n.lives;n.goals=m.goals||n.goals}oldGuestMessage(n,m)};
 
 
 const oldNetRender=renderNetQuestion;
@@ -359,7 +555,7 @@ function dropExcluded(n){for(let [id,item] of n.queue){if(id===n.current)continu
 
 
 
-function renderNetFinish(n,m){window.scrollTo(0,0);n.hits=m.hits;n.scores=m.scores;n.lives=m.lives;n.goals=m.goals;let rows=m.rows||[];app.classList.remove('has-dock');let stat=(id,kind)=>{let a=rows.filter(x=>x.answers[id]&&(!kind||x.kind===kind)),hit=a.filter(x=>x.answers[id]?.i===x.correct).length;return a.length?`${hit}/${a.length} (${Math.round(hit/a.length*100)}%)`:'—'};app.innerHTML=`<section class="hero"><h1>${esc(m.title)}</h1><p>${m.answered}問 回答</p></section><section class="panel">${n.cfg.netMode==='watch'?'':podium8(n)}${netScore(n)}<h2>対戦の振り返り</h2><div class="room-list">${n.players.map(p=>`<div><b>${esc(p.name)}</b><p>総合 ${stat(p.id)}<br>写真 ${stat(p.id,'photo')}<br>知識 ${stat(p.id,'knowledge')}<br>平均回答 ${rows.some(x=>x.answers[p.id])?(rows.reduce((s,x)=>s+(x.answers[p.id]?.elapsed||0),0)/rows.filter(x=>x.answers[p.id]).length/1000).toFixed(2)+'秒':'—'}</p></div>`).join('')}</div>${rows.map((x,i)=>`<details><summary>第${i+1}問：${x.kind==='knowledge'?rubyHTML(x.prompt):esc(x.prompt)} ${n.players.map(p=>!x.answers[p.id]?'—':x.answers[p.id].i===x.correct?'○':'×').join(' / ')}</summary>${x.kind==='knowledge'?visualHTML(x.visual)+kCards(x.options,x.correct,x.answers[n.id]?.i,true,'data-review')+kSource(x):x.options.map((o,j)=>`<div class="entry"><b>${j===x.correct?'○ ':''}${esc(o.n)}</b><p>${tipHTML(o.tip)}</p></div>`).join('')}</details>`).join('')}<div class="actions">${n.host?'<button class="primary" id="rematch">部屋に戻る・再戦</button>':'<p class="sub">ホストが部屋に戻るのを待っています。</p>'}<button class="ghost" id="netExit">退出</button></div></section>`;$('netExit').onclick=()=>onlineMenu();bindKick(n);if($('rematch'))$('rematch').onclick=()=>rematch8(n)};
+function renderNetFinish(n,m){window.scrollTo(0,0);n.hits=m.hits;n.scores=m.scores;n.lives=m.lives;n.goals=m.goals;let rows=m.rows||[];app.classList.remove('has-dock');let stat=(id,kind)=>{let a=rows.filter(x=>x.answers[id]&&(!kind||x.kind===kind)),hit=a.filter(x=>x.answers[id]?.i===x.correct).length;return a.length?`${hit}/${a.length} (${Math.round(hit/a.length*100)}%)`:'—'};app.innerHTML=`<section class="hero"><h1>${esc(m.title)}</h1><p>${m.answered}問 回答</p></section><section class="panel">${n.cfg.netMode==='watch'?'':podium8(n)}${netScore(n)}<h2>対戦の振り返り</h2><div class="room-list">${n.players.map(p=>`<div><b>${esc(p.name)}</b><p>総合 ${stat(p.id)}<br>写真 ${stat(p.id,'photo')}<br>知識 ${stat(p.id,'knowledge')}<br>平均回答 ${rows.some(x=>x.answers[p.id])?(rows.reduce((s,x)=>s+(x.answers[p.id]?.elapsed||0),0)/rows.filter(x=>x.answers[p.id]).length/1000).toFixed(2)+'秒':'—'}</p></div>`).join('')}</div>${rows.map((x,i)=>`<details><summary>第${i+1}問：${x.kind==='knowledge'?rubyHTML(x.prompt):esc(x.prompt)} ${n.players.map(p=>!x.answers[p.id]?'—':x.answers[p.id].i===x.correct?'○':'×').join(' / ')}</summary>${x.kind==='knowledge'?visualHTML(x.visual)+kCards(x.options,x.correct,x.answers[n.id]?.i,true,'data-review')+kSource(x):`<div data-recap="${i}"></div>`+x.options.map((o,j)=>!Number.isInteger(x.answers[n.id]?.i)||x.answers[n.id]?.i===x.correct||j===x.correct||j===x.answers[n.id].i?"":`<div class="entry"><b>${j===x.correct?'○ ':''}${esc(o.n)}</b><p>${tipHTML(o.tip)}</p></div>`).join('')}</details>`).join('')}<div class="actions">${n.host?'<button class="primary" id="rematch">部屋に戻る・再戦</button>':'<p class="sub">ホストが部屋に戻るのを待っています。</p>'}<button class="ghost" id="netExit">退出</button></div></section>`;$('netExit').onclick=()=>onlineMenu();bindKick(n);bindReview82(rows,n.id);if($('rematch'))$('rematch').onclick=()=>rematch8(n)};
 
 const baseHome72=home;
 home=function(){
@@ -427,48 +623,101 @@ const observing=n=>n.role==='watch'||!!n.players.find(p=>p.id===n.id)?.out;
 const firstTo=g=>g.netMode==='accuracy'&&g.goalType==='first';
 function displayName(n,p){return esc(p.name||'名前未設定')+(p.id===n.id?'（自分）':'')}
 function snapshot(n){
- return {players:n.players,watchers:watchers(n),ready:readyMap(n),cfg:n.cfg,epoch:n.epoch,scores:n.scores,lives:n.lives,goals:n.goals,tieBreak:n.tieBreak,responded:Object.keys(n.answers||{}),loadedIds:[...(n.loaded||[])]}
+ return {waiting:waiting82(n),playing82:n.phase!=='lobby',finished82:n.phase==='finished',players:n.players,watchers:watchers(n),ready:readyMap(n),cfg:n.cfg,epoch:n.epoch,scores:n.scores,lives:n.lives,goals:n.goals,tieBreak:n.tieBreak,responded:Object.keys(n.answers||{}),loadedIds:[...(n.loaded||[])]}
 }
 function sync8(n){
  if(net!==n)return;
- const data=snapshot(n);Object.assign(n,{watchers:data.watchers,responded:data.responded,loadedIds:data.loadedIds});
+ const data=snapshot(n);Object.assign(n,{waiting:data.waiting,watchers:data.watchers,responded:data.responded,loadedIds:data.loadedIds});
  broadcast(n,{type:'state8',...data});
  if(n.phase==='lobby')updateLobby(n);else updateBoard(n)
 }
 function lobbySync(n){if(net===n&&n.host&&n.phase==='lobby')sync8(n)}
+const waiting82=n=>[...n.links].filter(([,l])=>l.role==='waiting').map(([id,l])=>({id,name:l.name,away:!!l.away}));
+const roles82={player:'対戦',watch:'観戦',waiting:'待機'};
+function roleProblem82(n,role){
+ if(!n.host&&n.finished82)return '対戦が終了しました。';
+ if(role==='player'){
+  if(n.phase!=='lobby'||n.playing82&&!n.host)return 'プレイ中は観戦のみ選べます。';
+  if(n.cfg.netMode==='watch')return '観戦専用のルームです。';
+  if(n.players.length>=8)return '対戦は満員です。'
+ }
+ if(role==='watch'&&n.watchers.length>=8)return '観戦は満員です。';
+ return ''
+}
+function liveJoin82(n,l){
+ let c=l.conn,id=c.peer;
+ for(const [key,w] of n.wire)netSend(c,{type:'prefetch',epoch:n.epoch,id:key,w});
+ if(n.current){
+  const base={epoch:n.epoch,id:n.current,round:n.round};
+  netSend(c,{type:'question',...base,choice:n.answers[id]?.i});
+  if(n.phase==='answer')netSend(c,{type:'go',...base,delay:Math.max(0,n.goAt-performance.now())});
+  if(n.phase==='reveal')netSend(c,n.lastReveal)
+ }
+ if(n.phase==='finished'&&n.lastFinish)netSend(c,n.lastFinish)
+}
+function setRole82(n,id,target,byHost){
+ const l=n.links.get(id);
+ if(!n.host||!l||l.away||target===l.role||!['waiting','player','watch'].includes(target))return;
+ const notify=text=>byHost?netStatus(text):netSend(l.conn,{type:'lobbyNotice',text});
+ if(n.phase!=='lobby'&&(l.role!=='waiting'||target!=='watch'||n.phase==='finished'))return notify('次の対戦の準備画面で変更できます。');
+ const issue=roleProblem82(n,target);if(issue)return notify(issue);
+ n.players=n.players.filter(p=>p.id!==id);
+ delete readyMap(n)[id];
+ l.role=target;
+ if(l.role==='player')n.players.push({id,name:l.name});
+ if(n.phase==='lobby')netSend(l.conn,{type:'roleChanged',role:target,byHost});
+ else{
+  netSend(l.conn,{type:'welcome',...snapshot(n),id,role:target,name:l.name,phase:n.phase});
+  liveJoin82(n,l)
+ }
+ sync8(n)
+}
 function roster8(n){
- const row=(p,isWatch)=>`<div class="person8"><span>${displayName(n,p)}</span><small>${p.away?'再接続中':isWatch?'観戦':readyMap(n)[p.id]?'✓ 準備完了':'準備中'}</small>${kickBtn(n,p)}</div>`;
- return `<h3>プレイヤー ${n.players.length} / ${n.cfg.netMode==='watch'?1:8}</h3><div class="people8">${n.players.map(p=>row(p,false)).join('')}</div><h3>観戦 ${n.watchers.length} / 8</h3><div class="people8">${n.watchers.map(p=>row(p,true)).join('')}</div>`
-}
-function kickBtn(n,p){return n.host&&p.id!==n.id&&!p.left?`<button class="remove8" data-kick="${esc(p.id)}">退出させる</button>`:''}
-function bindKick(n){
- app.querySelectorAll('[data-kick]').forEach(b=>b.onclick=()=>{
- let id=b.dataset.kick,l=n.links.get(id);
- if(!l||!confirm((l.name||'名前未設定')+' さんを退出させますか？'))return;
- (n.banned??=new Set()).add(id);deny(l.conn,'ホストが退出操作を行いました。');remove8(n,id)
- })
-}
-function validStart(n){
- return (n.cfg.netMode==='watch'?n.players.length===1:n.players.length>=2&&n.players.length<=8)&&n.players.every(p=>!p.away&&p.name&&readyMap(n)[p.id])&&!configIssue(n.cfg)
+ const group=(role,title,people)=>{
+  const rows=people.map(p=>{
+   const current=p.id===n.players[0]?.id,own=p.id===n.id;
+   const state=p.away?'再接続中':role==='player'?(readyMap(n)[p.id]?'準備完了':'準備中'):roles82[role];
+   return `<div class="member82 ${own?'self82':''}"><div class="identity82"><b>${displayName(n,p)}</b>${current?'<small>ホスト</small>':''}<small class="${state==='準備完了'?'ok82':''}">${state}</small></div>
+   ${n.host&&!current?`<div class="manage82"><select aria-label="${esc(p.name)} の参加方法" data-member="${esc(p.id)}" ${p.away?'disabled':''}>${Object.entries(roles82).map(([key,label])=>`<option value="${key}" ${key===role?'selected':roleProblem82(n,key)?'disabled':''}>${label}</option>`).join('')}</select>${kickBtn(n,p)}</div>`:''}</div>`
+  }).join('');
+  return `<div class="group82"><h3>${title} <span>${people.length}${role==='waiting'?'人':' / '+(role==='player'&&n.cfg.netMode==='watch'?1:8)}</span></h3>${rows||'<p class="sub">参加者なし</p>'}</div>`
+ };
+ return (n.waiting?.length?group('waiting','待機中',n.waiting):'')+group('player',n.cfg.netMode==='watch'?'プレイヤー':'対戦',n.players)+group('watch','観戦',n.watchers)
 }
 function updateLobby(n){
  if(!$('members8'))return;
  $('members8').innerHTML=roster8(n);bindKick(n);
+ $('members8').querySelectorAll('[data-member]').forEach(el=>el.onchange=()=>setRole82(n,el.dataset.member,el.value,true));
  $('current8').textContent=cfgSummary(n.cfg)+(n.cfg.netMode==='watch'?'':n.cfg.sudden?' ／ 同点はサドンデス':' ／ 同点は同率優勝');
- $('lobbyReady').hidden=n.role==='watch';$('lobbyReady').textContent=readyMap(n)[n.id]?'準備を取り消す':'準備完了';
+ $('lobbyReady').hidden=!n.host&&n.role!=='player';$('lobbyReady').textContent=readyMap(n)[n.id]?'準備を取り消す':'準備完了';
  if(n.host){
- $('netStart').disabled=!validStart(n);$('copyPlayer').hidden=n.cfg.netMode==='watch';
- $('tie8').hidden=n.cfg.netMode==='watch';
- netStatus(configIssue(n.cfg)||'全員が名前を保存し、準備完了を押すと開始できます。')
+  $('netStart').disabled=!validStart(n);
+  $('tie8').hidden=n.cfg.netMode==='watch';
+  netStatus(configIssue(n.cfg)||(n.cfg.netMode!=='watch'&&n.players.length<2?'対戦にはもう1人必要です。':validStart(n)?'準備ができました。待機中の人は開始後も観戦を選べます。':'プレイヤー全員が準備完了を押すと開始できます。'))
  }else{
- $('change8').hidden=n.cfg.netMode==='watch';$('change8').textContent=n.role==='watch'?'対戦に参加':'観戦に切替'
+  const waiting=n.role==='waiting';
+  $('status82').textContent=n.finished82?'対戦が終了しました':waiting?'待機中　参加方法を選んでください':roles82[n.role]+'で参加中';
+  for(let key of ['player','watch']){
+   const button=$(key+'82'),chosen=n.role===key,issue=roleProblem82(n,key);
+   button.setAttribute('aria-pressed',chosen);button.disabled=chosen||!!issue;
+   button.textContent=roles82[key]+(chosen?'　✓':issue?(issue.includes('満員')?'（満員）':'（不可）'):'する')
+  }
+  $('hint82').textContent=n.finished82?'ホストが準備画面に戻るまでお待ちください。':n.playing82?'進行中のため、今は観戦のみ参加できます。':n.cfg.netMode==='watch'?'ホストのプレイを観戦するルームです。':n.role==='player'?'名前を確認して準備完了を押してください。':n.role==='watch'?'そのまま開始をお待ちください。':'対戦・観戦のどちらにもまだ参加していません。';
  }
 }
 function showLobby(n){
  clearTimeout(n.timer);n.phase='lobby';app.classList.remove('has-dock');
- if(n.host)n.watchers=watchers(n);
+ if(n.host){n.watchers=watchers(n);n.waiting=waiting82(n)}
  let g=n.cfg;
- app.innerHTML=`<section class="panel"><h2>ルーム ${esc(n.code)}</h2><div class="row"><input id="lobbyName" maxlength="20" placeholder="表示する名前" aria-label="表示する名前"><button class="ghost" id="nameSave">名前を保存</button></div><p id="current8"></p>${n.host?`<details id="rules72"><summary>ルールを変更</summary>${lobbySettings(g)}<label id="tie8"><input type="checkbox" id="sudden8" ${g.sudden?'checked':''}> 同点ならサドンデス</label><p class="sub">同点の首位だけで延長します。全員不正解なら続行。ルール変更で準備完了が解除されます。</p></details><div class="actions"><button class="ghost" id="copyPlayer">対戦URLをコピー</button><button class="ghost" id="copyWatcher">観戦URLをコピー</button></div>`:'<button class="ghost" id="change8"></button>'}<div id="members8"></div><p id="netStatus" role="status" class="sub"></p><div class="actions"><button class="primary" id="lobbyReady"></button>${n.host?'<button class="primary" id="netStart">開始</button>':''}<button class="ghost" id="netExit">退出</button></div></section>`;
+ app.innerHTML=`<section class="panel lobby82">
+ <div class="roomHeader82"><h2>ルーム <b>${esc(n.code)}</b></h2>${n.host?'<button class="ghost" id="invite82">招待URLをコピー</button>':''}</div>
+ <div class="name82"><input id="lobbyName" maxlength="20" placeholder="表示する名前" aria-label="表示する名前"><button class="ghost" id="nameSave">名前を保存</button></div>
+ ${n.host?`<details id="rules72"><summary><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 6h4m4 0h12M2 12h12m4 0h4M2 18h6m4 0h10"/><circle cx="8" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="10" cy="18" r="2"/></svg><span>対戦ルールを変更</span><i></i></summary>
+ <div class="set82">${lobbySettings(g)}<label id="tie8"><input type="checkbox" id="sudden8" ${g.sudden?'checked':''}> 同点ならサドンデス</label><p class="sub">設定はすぐに反映され、全員の準備完了が解除されます。</p><button class="ghost" id="closeRules82">設定を閉じる</button></div></details>`:
+ '<div class="role82"><h3 id="status82"></h3><div class="switch82"><button id="player82">対戦する</button><button id="watch82">観戦する</button></div><p id="hint82" class="sub"></p></div>'}
+ <p id="current8"></p><p id="netStatus" role="status" class="sub"></p>
+ <div class="actions"><button class="primary" id="lobbyReady"></button>${n.host?'<button class="primary" id="netStart">開始</button>':''}<button class="ghost" id="netExit">退出</button></div>
+ ${n.host?'<p class="sub">名前の横のメニューで、対戦・観戦・待機を変更できます。</p>':''}<div id="members8"></div></section>`;
  $('netExit').onclick=()=>onlineMenu();
  $('lobbyName').value=n.name||'';
  $('nameSave').onclick=()=>{
@@ -484,12 +733,28 @@ function showLobby(n){
  let value=!readyMap(n)[n.id];if(n.host){n.lobbyReady[n.id]=value;lobbySync(n)}else netSend(n.conn,{type:'ready8',value,rev:n.cfg.rev||0})
  };
  if(n.host){
- let links=roomLinks(n);bindCopy('copyPlayer',links[0]);bindCopy('copyWatcher',links[1]);
+ bindCopy('invite82',inviteURL82(n));
+ $('closeRules82').onclick=()=>{$('rules72').open=false;$('rules72').querySelector('summary').focus()};
  $('netStart').onclick=()=>hostStart(n);
  $('sudden8').onchange=e=>{g.sudden=e.target.checked;resetReady(n);lobbySync(n)};
  bindSettings8(n,g);
- }else $('change8').onclick=()=>netSend(n.conn,{type:'change8'});
- updateLobby(n)
+ }else for(let role of ['player','watch'])$(role+'82').onclick=()=>{
+ if(n.name!==cleanName($('lobbyName').value)&&cleanName($('lobbyName').value))$('nameSave').click();
+ netSend(n.conn,{type:'change8',role})
+ };
+ updateLobby(n);window.scrollTo(0,0)
+}
+
+function kickBtn(n,p){return n.host&&p.id!==n.id&&!p.left?`<button class="remove8" data-kick="${esc(p.id)}">退出させる</button>`:''}
+function bindKick(n){
+ app.querySelectorAll('[data-kick]').forEach(b=>b.onclick=()=>{
+ let id=b.dataset.kick,l=n.links.get(id);
+ if(!l||!confirm((l.name||'名前未設定')+' さんを退出させますか？'))return;
+ (n.banned??=new Set()).add(id);deny(l.conn,'ホストが退出操作を行いました。');remove8(n,id)
+ })
+}
+function validStart(n){
+ return (n.cfg.netMode==='watch'?n.players.length===1:n.players.length>=2&&n.players.length<=8)&&n.players.every(p=>!p.away&&p.name&&readyMap(n)[p.id])&&!configIssue(n.cfg)
 }
 function hostLobby(n){showLobby(n)}
 function guestLobby(n){showLobby(n)}
@@ -513,43 +778,30 @@ function hostConnection(n,c){
  c.on('data',m=>{
  if(net!==n||!m||typeof m.type!=='string')return;
  if(!l){
- if(m.type!=='hello'||m.version!==8||n.banned?.has(id))return deny(c,'入室できません。バージョンを確認してください。');
- const old=n.links.get(id),role=old?.role||(m.role==='watch'?'watch':'player');
+ if(m.type!=='hello'||m.version!==82||n.banned?.has(id))return deny(c,'入室できません。バージョンを確認してください。');
+ const old=n.links.get(id),role=old?.role||'waiting';
  if(old&&!old.away)return deny(c,'すでに入室しています。');
  if(!old){
  if(n.players.some(x=>x.id===id))return deny(c,'再接続期限が過ぎました。');
- if(n.phase==='finished'||role==='player'&&(n.phase!=='lobby'||n.cfg.netMode==='watch'))return deny(c,'対戦には参加できません。観戦で入室してください。');
- if(role==='player'?n.players.length>=8:watchers(n).length>=8)return deny(c,role==='watch'?'観戦は8人までです。':'対戦は8人までです。')
+ if(n.phase==='finished')return deny(c,'対戦は終了しました。ホストが準備画面に戻ってから入室してください。');
+ if(n.links.size>=15)return deny(c,'満員です。ホストを含めて16人まで入室できます。')
  }
  clearTimeout(timeout);clearTimeout(old?.timeout);
  let name=old?.name||cleanName(m.name)||((role==='watch'?'観戦者':'参加者')+(n.serial=(n.serial||0)+1));
  l={role,name,conn:c,excluded:Array.isArray(m.excluded)?m.excluded.filter(x=>/^\d+$/.test(x)).slice(0,50000):[]};n.links.set(id,l);
  let p=n.players.find(p=>p.id===id);if(p)p.away=false;else if(role==='player')n.players.push({id,name});
- netSend(c,{type:'welcome',...snapshot(n),id,role,name,phase:n.phase});
- if(n.phase!=='lobby'){
- for(const [key,w] of n.wire)netSend(c,{type:'prefetch',epoch:n.epoch,id:key,w});
- if(n.current){
- const base={epoch:n.epoch,id:n.current,round:n.round};
- netSend(c,{type:'question',...base,choice:n.answers[id]?.i});
- if(n.phase==='answer')netSend(c,{type:'go',...base,delay:Math.max(0,n.goAt-performance.now())});
- if(n.phase==='reveal')netSend(c,n.lastReveal)
- }
- if(n.phase==='finished'&&n.lastFinish)netSend(c,n.lastFinish)
- }
+ netSend(c,{type:'welcome',...snapshot(n),id,role,name,phase:role==='waiting'?'lobby':n.phase});
+ if(n.phase!=='lobby'&&role!=='waiting')liveJoin82(n,l);
  sync8(n);return
  }
  if(n.links.get(id)!==l)return;if(m.type==='leave8'){remove8(n,id);return}
  const p=n.players.find(p=>p.id===id),notice=text=>netSend(c,{type:'lobbyNotice',text});
- if(n.phase==='lobby'){
+ if(m.type==='change8')return setRole82(n,id,m.role,false);
+ if(n.phase==='lobby'||l.role==='waiting'){
  if(m.type==='rename'&&cleanName(m.name)){l.name=cleanName(m.name);if(p)p.name=l.name}
  else if(m.type==='ready8'&&p&&p.name&&m.rev===(n.cfg.rev||0))readyMap(n)[id]=!!m.value;
- else if(m.type==='change8'&&n.cfg.netMode!=='watch'){
- if(p&&watchers(n).length>=8||!p&&n.players.length>=8)return notice('切替先が満員です。');
- l.role=p?'watch':'player';delete readyMap(n)[id];
- if(p)n.players=n.players.filter(x=>x!==p);else n.players.push({id,name:l.name});
- netSend(c,{type:'roleChanged',role:l.role})
- }else return;
- return lobbySync(n)
+ else return;
+ return sync8(n)
  }
  if(!p||p.out||m.epoch!==n.epoch)return;
  if(m.type==='exclude'&&n.lastReveal&&n.wire.get(n.current)?.photos.some(x=>x.id===m.id)){n.matchExcluded.add(m.id);dropExcluded(n);return}
@@ -583,12 +835,12 @@ function board8(n){
  return `<div class="sub">${n.tieBreak?'サドンデス ／ ':''}${mine?.out?'脱落・観戦中 ／ ':''}観戦者 ${(n.watchers||[]).length} 人</div><div class="people8">${ranking(n).map(({p,rank})=>{
  let id=p.id,flag=p.left?'退出':p.away?'再接続中':p.out?'観戦中':n.phase==='answer'?(n.responded?.includes(id)?'回答済':'考え中'):n.phase==='ready'?(n.loadedIds?.includes(id)?'準備済':'読込中'):'';
  return `<div class="person8 ${id===n.id?'mine8':''}"><b>${p.left?'–':rank}</b><span>${displayName(n,p)}</span><strong>${n.cfg.netMode==='survival'?'♥ '+n.lives[id]:n.scores[id]+(firstTo(n.cfg)?'/'+n.goals[id]:'pt')}</strong><small>${flag}</small></div>`
- }).join('')}</div><details id="list8"><summary>参加者一覧${n.host?'・退出操作':''}</summary>${[...n.players,...(n.watchers||[])].map(p=>`<div class="person8"><span>${displayName(n,p)}</span>${n.watchers?.includes(p)||p.out?'観戦':''}${kickBtn(n,p)}</div>`).join('')}</details>`
+ }).join('')}</div><details id="list8"><summary>参加者一覧${n.host?'・退出操作':''}</summary>${[...n.players,...(n.watchers||[]),...(n.waiting||[])].map(p=>`<div class="person8"><span>${displayName(n,p)}</span>${n.waiting?.includes(p)?'待機':n.watchers?.includes(p)||p.out?'観戦':''}${kickBtn(n,p)}</div>`).join('')}</details>`
 }
 function netScore(n){return '<div id="board8">'+board8(n)+'</div>'}
 function updateBoard(n){
  if(!$('board8'))return;
- const open=$('list8')?.open;$('board8').innerHTML=board8(n);$('list8').open=!!open;bindKick(n)
+ const open=$('list8')?.open;$('board8').innerHTML=board8(n);$('list8').open=!!open;bindKick(n);scoreButton82(n)
 }
 function hostAnswer(n,id,m){
  if(net!==n||n.phase!=='answer'||m.id!==n.current||m.epoch!==n.epoch||!competing(n).some(p=>p.id===id)||n.answers[id]||!Number.isInteger(m.i)||m.i<0||m.i>=n.queue.get(n.current).opts.length||!Number.isFinite(m.elapsed)||m.elapsed<0)return;
@@ -628,7 +880,7 @@ function resolve8(n){
  if(end&&g.netMode==='survival')for(let p of ps)if(!n.lives[p.id]&&!n.winners?.includes(p.id))p.out=n.round;
  if(!end&&n.tieBreak){g.count=null;n.g.count=Infinity}
  const isK=item.kind==='knowledge',r={type:'reveal',epoch:n.epoch,id:n.current,correct,opts:item.opts.map(({n,tip})=>({n,tip})),answers:n.answers,points,scores:{...n.scores},lives:{...n.lives},goals:{...n.goals},end,...(isK?{kopts:item.opts.map(({label,explanation})=>({label,explanation})),source:item.source}:{})};
- n.reviewRows.push({kind:isK?'knowledge':'photo',prompt:isK?item.prompt:item.target.n,options:isK?r.kopts:r.opts,source:item.source,visual:item.visual,correct,answers:{...n.answers}});
+ n.reviewRows.push({photos:isK?undefined:n.wire.get(n.current).photos,kind:isK?'knowledge':'photo',prompt:isK?item.prompt:item.target.n,options:isK?r.kopts:r.opts,source:item.source,visual:item.visual,correct,answers:{...n.answers}});
  n.lastReveal=r;n.phase='reveal';sync8(n);broadcast(n,r);renderNetQuestion(n,'reveal');
  if(end){generation++;clearTimeout(n.retry)}else fillOnline(n)
 }
@@ -637,7 +889,7 @@ function onlineEnd(n,reason='',normal=true){
  n.phase='finished';generation++;clearTimeout(n.retry);
  let title=reason||(n.cfg.netMode==='watch'?'プレイ終了':n.exhausted?'全問終了・暫定順位':n.winners?.length>1?'同率優勝！':'対戦終了！');
  let msg={type:'finish',...snapshot(n),title,round:n.round,normal,hits:n.hits||{},answered:n.answered||0,rows:n.reviewRows||[]};
- n.lastFinish=msg;broadcast(n,msg);renderNetFinish(n,msg)
+ n.lastFinish=msg;sync8(n);broadcast(n,msg);renderNetFinish(n,msg)
 }
 function rematch8(n){
  n.phase='lobby';n.queue.clear();n.wire.clear();n.current=null;n.cfg.count=n.originalCount;n.players=n.players.filter(p=>!p.left).map(({id,name,away})=>({id,name,away}));
@@ -653,19 +905,19 @@ guestMessage=function(n,m){
  clearTimeout(n.connectTimer);
  if(m.type==='welcome'){n.role=m.role;n.id=m.id;n.name=m.name}
  n.queue.clear();n.wire.clear();n.current=null;
- receive8(n,m);if(!m.phase||m.phase==='lobby')guestLobby(n);else{n.phase='loading';netLoading(n,'観戦・対戦データを取得中…')}return
+ receive8(n,m);if(m.type==='lobby'&&n.role==='waiting'&&$('members8')){updateLobby(n);return}if(!m.phase||m.phase==='lobby')guestLobby(n);else{n.phase='loading';netLoading(n,'観戦・対戦データを取得中…')}return
  }
- if(m.type==='state8'&&m.epoch===n.epoch){receive8(n,m);if(n.phase==='lobby')updateLobby(n);else updateBoard(n);return}
+ if(m.type==='state8'&&(m.epoch===n.epoch||n.role==='waiting'&&m.epoch>n.epoch)){receive8(n,m);if(n.phase==='lobby')updateLobby(n);else updateBoard(n);return}
  if(m.type==='finish'||m.type==='reset')receive8(n,m);
  guestPacket(n,m)
 };
 function receive8(n,m){
- for(let k of ['players','watchers','epoch','cfg','scores','lives','goals','tieBreak','responded','loadedIds','hits'])if(m[k]!==undefined)n[k]=m[k];
+ for(let k of ['waiting','playing82','finished82','players','watchers','epoch','cfg','scores','lives','goals','tieBreak','responded','loadedIds','hits'])if(m[k]!==undefined)n[k]=m[k];
  n.lobbyReady=m.ready||{}
 }
 const render8=renderNetQuestion;
 renderNetQuestion=function(n,phase){
- render8(n,phase);bindKick(n);if(phase==='ready'||phase==='reveal')window.scrollTo(0,0);
+ render8(n,phase);if(app.querySelector('.playing82'))fitPhotos82(n);bindKick(n);if(phase==='ready'||phase==='reveal')window.scrollTo(0,0);
  if(n.host&&phase!=='reveal'&&!$('netAbort')){
  let btn=document.createElement('button');btn.className='ghost';btn.textContent='ここで終了';btn.id='netAbort';btn.onclick=()=>onlineEnd(n,'途中終了',false);$('netExit')?.after(btn)
  }
@@ -823,6 +1075,45 @@ function scan8(){
  }
 }
 
-$('onlineBtn').onclick=()=>onlineMenu('fight');$('homeBtn').onclick=home;$('bookBtn').onclick=book;$('closeZoom').onclick=()=>$('zoom').close();document.addEventListener('keydown',e=>{if($('zoom').open||!q||e.repeat||['INPUT','SELECT','BUTTON'].includes(document.activeElement?.tagName))return;if(q.answer===null&&['1','2','3','4'].includes(e.key))answer(+e.key-1)});app.innerHTML='<section class="load"><div class="loadbird">🐥</div><p>写真データを確認しています…</p></section>';Promise.all([loadCatalog(),loadKnowledge()]).then(()=>{if(/^\d{6}$/.test(new URLSearchParams(location.search).get('room')||''))onlineMenu('invite');else home()});
+// Leave the whole viewport to the question and its photos. Keep secondary controls within reach.
+function scoreButton82(n){
+ const el=$('score82');if(!el)return;
+ const ps=competing(n),mine=ranking(n).find(({p})=>p.id===n.id);
+ const answered=ps.filter(p=>n.responded?.includes(p.id)).length;
+ el.textContent=(observing(n)?'観戦':mine?mine.rank+'位':'順位')+' ・ '+answered+'/'+ps.length+' 回答  〉'
+}
+function fitPhotos82(n){
+ const grid=app.querySelector('.playing82'),head=app.querySelector('.quizhead'),actions=app.querySelector(n?'.actions':'.quiz-actions');
+ if(!grid||!head||!actions)return;
+ grid.style.setProperty('--cards82',grid.children.length);
+ const sheet=(label,button)=>{
+  const dialog=document.createElement('dialog');dialog.className='sheet82';
+  dialog.setAttribute('aria-label',label);
+  dialog.innerHTML=`<div class="title82"><h3>${label}</h3><button class="ghost">閉じる</button></div>`;
+  app.append(dialog);dialog.querySelector('button').onclick=()=>dialog.close();
+  button.onclick=()=>dialog.showModal();button.setAttribute('aria-haspopup','dialog');
+  return dialog
+ };
+ if(n){
+  const btn=document.createElement('button');btn.id='score82';btn.setAttribute('aria-label','順位と回答状況を見る');
+  head.querySelector('.pill').replaceWith(btn);
+  sheet('順位と回答状況',btn).append($('board8'));scoreButton82(n)
+ }
+ const info=document.createElement('button');info.className='ghost';info.textContent=n?'写真の出典':'出典・除外';
+ actions.prepend(info);
+ const sources=sheet(n?'写真の出典':'写真の出典・除外',info);
+ Array.from(grid.children).forEach((card,i)=>{
+  const credit=card.querySelector('.credit'),report=card.querySelector('[data-report]');
+  const line=document.createElement('div');line.className='credit82';line.innerHTML=`<b>写真 ${ 'ABCD'[i] }</b>`;
+  line.append(credit);if(report)line.append(report);
+  sources.append(line);
+  card.querySelector('.pic').setAttribute('aria-label',`写真 ${'ABCD'[i]}${n&&observing(n)?'':' を選ぶ'}`)
+ });
+ if($('skip'))$('skip').textContent='スキップ';
+ if($('endGame'))$('endGame').textContent='終了して結果へ';
+ window.scrollTo(0,0)
+}
+
+$('onlineBtn').onclick=()=>onlineMenu('fight');$('homeBtn').onclick=home;$('bookBtn').onclick=book;$('closeZoom').onclick=()=>$('zoom').close();document.addEventListener('keydown',e=>{if(document.querySelector('dialog[open]')||!q||e.repeat||['INPUT','SELECT','BUTTON'].includes(document.activeElement?.tagName))return;if(q.answer===null&&['1','2','3','4'].includes(e.key))answer(+e.key-1)});app.innerHTML='<section class="load"><div class="loadbird">🐥</div><p>写真データを確認しています…</p></section>';Promise.all([loadCatalog(),loadKnowledge()]).then(()=>{if(/^\d{6}$/.test(new URLSearchParams(location.search).get('room')||''))onlineMenu('invite');else home()});
 
 </script></body></html>
